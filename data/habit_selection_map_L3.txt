@@ -1,0 +1,8 @@
+# habit_selection_map_L3 v1.0 (2026-10-15 01:21:05)
+# habit 索引: 1=EvansSnowAggregate_Id1 2=IconGraupel_Id29 3=GemGraupel_Id33 4=8ColumnAggregate_Id8
+seg2 var=T edges=[253.15] habit_below_above=[4 1] valid=[180 320] fallback=1
+seg4 var=Frime edges=[0.4         0.8] habit_low_mid_high=[1 3 2] valid=[0 1] fallback=2
+seg4 rho_rime secondary: thr=600, rho_rime<thr && Fr>=0.80 -> habit 3
+ensemble: seg2=[0.5         0.5]->habit[1 4], seg4=[0.5         0.5]->habit[3 2]
+# 不按观测亮温/最大散射降温选择; 规则依据 Level2_residual_risk.md 的 r 分层统计
+# 输入落在边界外: 显式打标 (selflag) 并采用预定义回退 habit, 不外推

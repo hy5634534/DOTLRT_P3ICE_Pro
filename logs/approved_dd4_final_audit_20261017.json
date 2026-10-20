@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "static_manifest_files_verified": 170,
+  "original_frozen_files_unchanged": 77,
+  "paused_production_process_states": {
+    "9779": "T",
+    "9781": "T",
+    "141171": "T"
+  },
+  "no_new_active_MATLAB_processes": true,
+  "production_remains_paused": true,
+  "default_backend": "mex_matlab_mrt_P3ICE_MPH_FAST_DD4_V1",
+  "optical_dd_um": 4,
+  "maximum_compute_processes": 12
+}

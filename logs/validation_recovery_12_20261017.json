@@ -1,0 +1,10 @@
+{
+  "phase": "waiting_for_atomic_prep",
+  "old_job": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_job_20261016T185519Z.json",
+  "old_pid": 9779,
+  "prep": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/data/p3_main_mph_prep_g1_5cb59a0495ba492e5e64cb7b202a7025.mat",
+  "num_workers": 12,
+  "started_utc": "2026-10-17T00:40:05.896024+00:00",
+  "status": "paused_by_user",
+  "paused_utc": "2026-10-17T01:02:42.684124+00:00"
+}

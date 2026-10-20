@@ -1,0 +1,23 @@
+{
+  "status": "paused_by_user",
+  "paused_utc": "2026-10-17T01:02:42.684124+00:00",
+  "groups": [
+    141171,
+    9779
+  ],
+  "processes": [
+    {
+      "pid": 141171,
+      "state": "T"
+    },
+    {
+      "pid": 9779,
+      "state": "T"
+    },
+    {
+      "pid": 9781,
+      "state": "T"
+    }
+  ],
+  "method": "SIGSTOP; memory and caches retained; do not SIGCONT before reviewing resource policy"
+}

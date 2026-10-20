@@ -1,0 +1,68 @@
+{
+  "status": "implemented_and_bounded_tests_passed",
+  "backup_directory": "/home/heym/backups/FY3G/before_scene_lifecycle_20261019T044846Z",
+  "modified": [
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+    "functions/p3_scene_store.m",
+    "functions/p3_scene_atmosphere.m",
+    "README.md"
+  ],
+  "added": [
+    "functions/p3_scene_workspace.m",
+    "functions/p3_compact_freeze.m",
+    "tests/test_scene_lifecycle.m",
+    "tests/test_scene_lifecycle_integration.m"
+  ],
+  "default_policy": {
+    "manage_scene_cache": true,
+    "cleanup_scene_cache": true,
+    "retain_run_diagnostics": false,
+    "cleanup_completed_checkpoints": true
+  },
+  "workspace": "data/scene_work/<scene>/<physics>/<run_identity>/{atmosphere,prep,tb_cache,checkpoints}",
+  "cleanup_trigger": "Verified complete non-preview full-grid result, nfail=0 and positive valid counts for all selected channels; not pinned",
+  "published_before_cleanup": true,
+  "provenance_retained": "Compact actual uint8 habit IDs, pixel indices, valid masks, physical/code input identifiers, rules, MAT/checksum and index",
+  "failed_interrupted_and_pinned_preserved": true,
+  "shared_and_legacy_assets_preserved": true,
+  "unknown_files_and_symlinks_defer_without_partial_deletion": true,
+  "complete_reuse_without_derived_caches": true,
+  "derived_cache_excluded_from_raw_identity": true,
+  "old_real_scene_max_delta_K": 0,
+  "compact_result_max_delta_K": 0,
+  "comparison_tolerance_K": 1e-08,
+  "full_cleanup_validation": "Synthetic product files only; no full-scene RT was launched",
+  "real_RT_validation": "One/two-column synthetic-scene previews and three-column original-scene previews; 26 channels and real interrupted resume",
+  "reports": {
+    "lifecycle": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/scene_lifecycle_tpf1288d16_fc9a_43c9_a109_de8b1cdeda68.json",
+    "legacy": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/scene_store_integration_tp042e9aa7_d812_4119_a8b8_7c9f113a9c32.json"
+  },
+  "logs": {
+    "baseline": "/tmp/fy3g_scene_lifecycle_prebaseline.log",
+    "unit": "/tmp/fy3g_scene_lifecycle_unit.log",
+    "integration": "/tmp/fy3g_scene_lifecycle_integration.log",
+    "paths": "/tmp/fy3g_scene_lifecycle_paths.log"
+  },
+  "configured_test_workers": 12,
+  "actual_workers_started": 0,
+  "full_scene_started": false,
+  "mex_compiled": false,
+  "production_default_workers_preserved": 32,
+  "production_pause_states": {
+    "141171": "T",
+    "9779": "T",
+    "9781": "T"
+  },
+  "verified_asset_hashes": {
+    "mex/mex_matlab_mrt_P3ICE_MPH.mexa64": "f4800b243020d82d62de8a5ed6f9892b",
+    "mex/mex_matlab_mrt_P3ICE_MPH_FAST_CACHE_V1.mexa64": "6c9ad939084539bb20d25235f5cf5b79",
+    "data/habit_lut_L4.mat": "fd774eeada333714ac32a8bdc137c43a",
+    "data/p3_seg4_freeze_v2.mat": "60116476458e773b7b0faab123417a3f",
+    "data/SSS_global_0.5.mat": "9ba84c70efddecd93787768bd60d8613"
+  },
+  "limits": [
+    "Legacy flat/mixed caches and frozen results are not automatically adopted or deleted",
+    "Other identities still failed/interrupted remain resumable",
+    "Cleanup defers on unknown contents/ownership/path failures and records the reason in the index"
+  ]
+}

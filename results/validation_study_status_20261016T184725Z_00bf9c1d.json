@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "phase": "radiative_transfer",
+  "matlab_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_20261016T184725Z_00bf9c1d.log",
+  "backend": "mex_matlab_mrt_P3ICE_MPH_LUT_V3",
+  "started_utc": "2026-10-16T18:47:25.384236+00:00",
+  "error": "Command '['/home/public/MATLAB/R2022b/bin/matlab', '-logfile', '/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_20261016T184725Z_00bf9c1d.log', '-batch', \"addpath('/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/tests'); run_full_validation('mex_matlab_mrt_P3ICE_MPH_LUT_V3');\"]' returned non-zero exit status 1.",
+  "finished_utc": "2026-10-16T18:48:05.519555+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "approved_small_sample_trial_pending",
+  "selection_profile": "fast8",
+  "selection_dd_um": 8,
+  "selection_refinement_dd_um": 2,
+  "optical_dd_um": 4,
+  "sample_max_delta_TB_K": 1,
+  "thresholds_unchanged": true,
+  "refinement_trigger_and_fallback_unchanged": true,
+  "production_remains_paused": true,
+  "workers_limit_this_trial": 12,
+  "compile_MEX": false,
+  "backup": "archive/before_fast8_20261018T091959Z",
+  "source_hashes_before": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m": "237791e2a8d05546b5be1c88b2cfadfb",
+    "DOTLRT_FY3G_MWRI_Main_Ver8_batch_speed123.m": "52a9369ffa9417306eeb5df16465212e",
+    "functions/p3_seg4_select_col_cached.m": "790bc7a14fcea459d341b9afdd83648f",
+    "functions/p3_refine_selection_cached.m": "6a929909f0f1c7c799fa534ebd952e0e",
+    "README.md": "44970c506fcdfec993f45865aff3f20b",
+    "manifest_prepopt_20261018.csv": "82183337443e13a4ffc20c8d46e483e7",
+    "manifest_prepopt_20261018.csv.md5": "f98aefafdd2fbb5fd9c3fbab3685bce4"
+  },
+  "approval": "2026-10-18 user selected maximum difference 1 K and approved expanded source inspection and small-sample tests; decide adoption after measurement"
+}

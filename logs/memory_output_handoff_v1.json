@@ -1,0 +1,93 @@
+{
+  "backup": "/home/heym/backups/FY3G/pro_memory_output_20261020T120209050607",
+  "files": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m": "4a88a2d347a8652a931a79d811dad8c8",
+    "functions/p3_cached_brightness.m": "4b872f04708297024adcc6e3d7fb260a",
+    "functions/p3_scene_atmosphere.m": "98f333c7cf9e97a8ee61df5b1d4a5439",
+    "README.md": "d2739176039402f77ddce45bd9f07ab8"
+  },
+  "state": "implemented_verified_small_sample",
+  "workers_limit": 12,
+  "whole_scene": false,
+  "reports": {
+    "unit": {
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_unit_tp9d971788_7e06_4f96_8e53_f95ba7ba1c83/report.json",
+      "metrics": {
+        "passed": true,
+        "stage": "unit",
+        "unit_cases": 4,
+        "temporary_files_remaining": 0,
+        "workers": 0
+      }
+    },
+    "serial": {
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_serial_tpe044c29d_5b1d_4f0e_8d7e_f9a2d32eb77c/report.json",
+      "metrics": {
+        "passed": true,
+        "stage": "serial",
+        "result": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tb_only_artifacts/e3281441e2381148a1020e58bb1faf58/DOTLRT_TB_20240113_1844_1150to1250_MPH_ARTS34.mat",
+        "max_abs_K": 0,
+        "native_calls": 74,
+        "cache_hits": 26,
+        "complete_reused": true,
+        "workers": 0
+      }
+    },
+    "parallel": {
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_parallel_tp8726b796_b709_44f3_b9f6_00ea95162687/report.json",
+      "metrics": {
+        "passed": true,
+        "stage": "parallel",
+        "result": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tb_only_artifacts/e4bb6d9f441b068f14e8a53b92ab9ef4/DOTLRT_TB_20240113_1844_1150to1250_MPH_ARTS34.mat",
+        "max_abs_K": 0,
+        "native_calls": 3,
+        "cache_hits": 3,
+        "workers": 2
+      }
+    },
+    "generic": {
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_generic_tpd2ae623d_0dbe_4b15_afe4_8bcbc83e0172/report.json",
+      "metrics": {
+        "passed": true,
+        "stage": "generic",
+        "scenes": [
+          "20240301_1200_0to1",
+          "20240302_1200_0to1"
+        ],
+        "results": [
+          "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_generic_tpd2ae623d_0dbe_4b15_afe4_8bcbc83e0172/synthetic/20240301_1200_0to1/DOTLRT_TB_20240301_1200_0to1_MPH_ARTS34.mat",
+          "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/memory_output_generic_tpd2ae623d_0dbe_4b15_afe4_8bcbc83e0172/synthetic/20240302_1200_0to1/DOTLRT_TB_20240302_1200_0to1_MPH_ARTS34.mat"
+        ],
+        "scene_cache_files": 0,
+        "new_products_per_scene": 1,
+        "workers": 0
+      }
+    }
+  },
+  "storage_layout": "single_mat_memory_v1",
+  "runtime_outputs_per_scene": 1,
+  "scene_disk_cache_files": 0,
+  "independent_freeze_files": 0,
+  "result_index_files": 0,
+  "duplicate_final_results": 0,
+  "numerical_max_abs_K": 0,
+  "max_test_workers": 2,
+  "mex_recompiled": false,
+  "shared_tables_preserved": true,
+  "existing_files_deleted": false,
+  "original_native_sources_unchanged": true,
+  "files_after": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m": "f1f273b7bf48ca2e0c70beb5283797fb",
+    "functions/p3_cached_brightness.m": "c10cbf8012944dbc9756bd56344c5bd9",
+    "functions/p3_scene_atmosphere.m": "4cebd8d9a816d5410d1d802eec2a1914",
+    "functions/p3_tb_product.m": "1cc9a05a97d4e7a95522a12875a4779e",
+    "tests/test_memory_output.m": "04818ffebe608003932b33ffd60ee551",
+    "tests/generic_scene_fixture.m": "1880a0b822f310b4559013549c6be7e6",
+    "README.md": "5ff0bd276e265e278a6209a6c9e2c0bd"
+  },
+  "remaining": [
+    "Real full-scene peak RAM and runtime not measured",
+    "Process interruption requires recalculation; no cross-process scene cache",
+    "Existing historical cache files are retained by authorization"
+  ]
+}

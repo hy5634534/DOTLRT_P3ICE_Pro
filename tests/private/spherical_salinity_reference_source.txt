@@ -1,0 +1,45 @@
+function  salinity = salinity_calc(SSS,Long_Salinity_start,Long_Salinity_end,Lat_Salinity_start,Lat_Salinity_end,Coordinate_Long,Coordinate_Lat)
+%   函数功能：将全球海表盐度分布数据SSS，插值到测试场景的经纬度网格Coordinate_Long,Coordinate_Lat，产生计算地表辐射率所需的海表盐度数据
+%            
+%   输入参数:
+%   SSS                        ：全球盐度分布数据
+%   Long_Salinity_start        ：盐度数据矩阵第一列的经度值
+%   Long_Salinity_end          ：盐度数据矩阵最后一列的经度值
+%   Lat_Salinity_start         ：盐度数据矩阵第一行的纬度值
+%   Lat_Salinity_end           ：盐度数据矩阵最后一行的纬度值
+%   Coordinate_Long            ：试验场景的经度坐标向量
+%   Coordinate_Lat             ：试验场景的纬度坐标向量
+
+%   输出参数：
+%   salinity                   ：插值后的对应试验场景经纬度网格坐标的海表盐度数据
+
+
+%   by 陈柯 2019.09.01  ******************************************************
+
+if isvector(Coordinate_Long)
+   [Longitude,Latitude] = meshgrid(Coordinate_Long,Coordinate_Lat); 
+else
+   Longitude =  Coordinate_Long;
+   Latitude = Coordinate_Lat;
+end
+
+%生成全球盐度分布的经纬度坐标网格
+Coordinate_Long_Salinity = linspace(Long_Salinity_start,Long_Salinity_end,size(SSS,2));
+Long_Salinity= zeros(size(SSS,1),size(SSS,2));
+for n=1: size(SSS,1)
+   Long_Salinity(n,:)=Coordinate_Long_Salinity; 
+end
+Coordinate_Lat_Salinity = linspace(Lat_Salinity_start,Lat_Salinity_end,size(SSS,1));
+Lat_Salinity= zeros(size(SSS,1),size(SSS,2));
+for n=1: size(SSS,2)
+   Lat_Salinity(:,n)=Coordinate_Lat_Salinity; 
+end
+%对全球盐度数据插值
+salinity = interp2(Long_Salinity,Lat_Salinity,SSS,Longitude,Latitude,'spline');
+salinity = salinity.'; %这是为了保证盐度数据的经纬度坐标顺序与WRF其它大气参数一致，非常重要，但是如果不是WRF导入的大气参数，需要修改。
+% figure;imagesc(salinity);
+
+
+
+
+   

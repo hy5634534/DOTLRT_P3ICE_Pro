@@ -1,0 +1,76 @@
+{
+  "status": "implemented_and_bounded_tests_passed",
+  "scope": "compatible FY3G L1 + P3 WRF scenes; fixed 60 DOTLRT levels; ocean surface",
+  "modified": [
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+    "README.md"
+  ],
+  "added": [
+    "functions/p3_scene_descriptor.m",
+    "functions/p3_scene_observation.m",
+    "functions/p3_scene_wrf_pixels.m",
+    "functions/p3_scene_salinity.m",
+    "functions/p3_scene_atmosphere.m",
+    "tests/generic_scene_fixture.m",
+    "tests/test_generic_scene.m"
+  ],
+  "backup_directory": "/home/heym/backups/FY3G/before_generic_scene_20261019T035246Z",
+  "new_scene_test_report": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/generic_scene_tp2c1f7c16_092e_4a36_a3fe_dc629daf7e01.json",
+  "legacy_regression_report": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/scene_store_integration_tp9b3f6e6b_04f1_4b62_b224_b3c63f8f7f18.json",
+  "new_scene_validation": "synthetic input fixtures only; two dates/ranges; native and paired-NCL paths; real HG/MPH RT",
+  "legacy_max_delta_K": 0,
+  "legacy_tolerance_K": 1e-08,
+  "generic_channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "corrupt_scene_cache_rejected": true,
+  "complete_reuse_and_real_resume": true,
+  "configured_workers_in_tests": 12,
+  "actual_workers_started": 0,
+  "production_default_workers_preserved": 32,
+  "production_pause_states": {
+    "141171": "T",
+    "9779": "T",
+    "9781": "T"
+  },
+  "full_scene_started": false,
+  "mex_compiled": false,
+  "salinity_policy": "Require a scene salinity MAT or explicit scalar; original legacy spatial salinity preserved",
+  "unchanged_existing_numerical_files": "Existing functions, vendor, src, MEX and frozen LUT/mapping files were not edited",
+  "logs": {
+    "prebaseline": "/tmp/fy3g_generic_prebaseline.log",
+    "generic": "/tmp/fy3g_generic_final_newscene.log",
+    "legacy": "/tmp/fy3g_generic_legacy_regression.log",
+    "paths": "/tmp/fy3g_generic_paths.log"
+  },
+  "limitations": [
+    "Other real P3 scenes not yet available/tested",
+    "No new full-scene or h-distribution accuracy validation",
+    "Requires one WRF time record with 59 mass/60 staggered levels; S1/S2 10+16 channels on equal FOV/scan dimensions"
+  ]
+}

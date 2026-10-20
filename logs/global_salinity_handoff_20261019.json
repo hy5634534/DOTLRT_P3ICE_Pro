@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "correction": "Generic scenes default to the original spherical global salinity instead of requiring extra scene salinity",
+  "source": "/home/heym/project/FY3G/DOTLRT_forward_model/SSS_global_0.5.mat",
+  "asset": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/data/SSS_global_0.5.mat",
+  "asset_md5": "9ba84c70efddecd93787768bd60d8613",
+  "asset_is_independent_copy": true,
+  "interpolation": "Original inclusive -180..180/-90..90 grids, interp2 spline, negative values clamped to zero; static 2D field",
+  "original_helper_source_md5": "a18971830c7c7cfb461d3341f0005934",
+  "original_helper_bitwise": true,
+  "frozen_S2_delta_PSU": 0,
+  "reports": {
+    "salinity": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/global_salinity_tp8d428953_709a_4388_9c56_29b4deef13d3.json",
+    "generic": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/generic_scene_tpff1c0809_7686_4e4e_a4c4_17d4ca116c54.json"
+  },
+  "modified": [
+    "functions/p3_scene_descriptor.m",
+    "functions/p3_scene_salinity.m",
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+    "tests/test_generic_scene.m",
+    "README.md"
+  ],
+  "added": [
+    "data/SSS_global_0.5.mat",
+    "tests/test_scene_global_salinity.m",
+    "tests/private/spherical_salinity_reference_source.txt"
+  ],
+  "backup_directory": "/home/heym/backups/FY3G/before_global_salinity_20261019T043646Z",
+  "actual_workers": 0,
+  "test_configured_workers": 12,
+  "full_scene_started": false,
+  "mex_compiled": false,
+  "ocean_surface_model_unchanged": true,
+  "vertical_levels": 60,
+  "production_pause_states": {
+    "141171": "T",
+    "9779": "T",
+    "9781": "T"
+  },
+  "test_reference_ascii_path": "Byte-identical snapshot avoids headless MATLAB non-UTF8 filesystem limitations; no original source edited",
+  "prior_handoff": "logs/generic_scene_handoff_20261019.json is the earlier implementation snapshot; this record supersedes its salinity policy"
+}

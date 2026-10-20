@@ -1,0 +1,28 @@
+{
+  "affected": "Initial FAST_V1 and FAST_V2 extra multi-frequency test only; production input unchanged",
+  "initial_test_instrspec": [
+    165.5,
+    0.75,
+    0,
+    1,
+    0.05
+  ],
+  "actual_extra_frequencies_GHz": [
+    165.49925,
+    165.50075
+  ],
+  "future_test_instrspec_corrected": [
+    165.5,
+    750,
+    0,
+    200,
+    0.05
+  ],
+  "production_monochromatic_regression_frequencies_GHz": [
+    89,
+    164.75,
+    166.25
+  ],
+  "initial_test_source_archive": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/before_speed_optimization_20261017T013450Z/test_native_shared_optics_initial.m",
+  "initial_test_source_md5": "d25fd1686d81b53652692c7575bf0509"
+}

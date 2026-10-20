@@ -1,0 +1,4484 @@
+{
+  "selector": {
+    "passed": true,
+    "workers": 8,
+    "n_coarse": 253794,
+    "coarse_seconds": 631.474633,
+    "refinement": {
+      "checked": 39333,
+      "unstable": 255,
+      "seconds": 420.688831
+    },
+    "final_table_bitwise": true,
+    "final_ids_bitwise": true,
+    "all_outputs_cases": 1915,
+    "source_prep_md5": "debca381b609bd1a15af4d2e15ee8e51",
+    "delta_TB_from_identical_RT_inputs_K": 0
+  },
+  "native": [
+    {
+      "passed": true,
+      "candidate": "mex_matlab_mrt_P3ICE_MPH_FAST_V1",
+      "candidate_md5": "fb1d3deaa9cd636b2491934ef227c9c2",
+      "reference_md5": "d97bdacb5682584265a0c7202167f5e2",
+      "records": [
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            221.87280582409335,
+            221.87280582409335
+          ],
+          "TB_HV_candidate": [
+            221.87280582409335,
+            221.87280582409335
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 177.293248,
+          "candidate_seconds": 173.973567,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            197.31895334892297,
+            197.31895334892297
+          ],
+          "TB_HV_candidate": [
+            197.31895334892297,
+            197.31895334892297
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 7.702746,
+          "candidate_seconds": 3.69133,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            205.12375439653658,
+            205.12375439653658
+          ],
+          "TB_HV_candidate": [
+            205.12375439653658,
+            205.12375439653658
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.791988,
+          "candidate_seconds": 3.228598,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            253.3692639024377,
+            253.5744250771214
+          ],
+          "TB_HV_candidate": [
+            253.3692639024377,
+            253.5744250771214
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.732084,
+          "candidate_seconds": 1.817913,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            236.53656036276013,
+            236.71507200692255
+          ],
+          "TB_HV_candidate": [
+            236.53656036276013,
+            236.71507200692255
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.076211,
+          "candidate_seconds": 1.834488,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            251.9934771609612,
+            252.19665207369195
+          ],
+          "TB_HV_candidate": [
+            251.9934771609612,
+            252.19665207369195
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.967861,
+          "candidate_seconds": 1.640989,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            210.71783444006007,
+            210.71783444452996
+          ],
+          "TB_HV_candidate": [
+            210.71783444006007,
+            210.71783444452996
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.834205,
+          "candidate_seconds": 3.823238,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            140.05827200764898,
+            140.05827200808923
+          ],
+          "TB_HV_candidate": [
+            140.05827200764898,
+            140.05827200808923
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.353675,
+          "candidate_seconds": 3.812566,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            174.79512165822047,
+            174.79512165898157
+          ],
+          "TB_HV_candidate": [
+            174.79512165822047,
+            174.79512165898157
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.754298,
+          "candidate_seconds": 3.201251,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.013011,
+          "candidate_seconds": 0.01022,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.018629,
+          "candidate_seconds": 0.013303,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.018855,
+          "candidate_seconds": 0.013907,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            263.5211028584856,
+            263.5270354609912
+          ],
+          "TB_HV_candidate": [
+            263.5211028584856,
+            263.5270354609912
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.760087,
+          "candidate_seconds": 1.355357,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            253.84288548094577,
+            253.84865597841906
+          ],
+          "TB_HV_candidate": [
+            253.84288548094577,
+            253.84865597841906
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.606313,
+          "candidate_seconds": 1.377662,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            253.7016835683888,
+            253.70739601460417
+          ],
+          "TB_HV_candidate": [
+            253.7016835683888,
+            253.70739601460417
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.17947,
+          "candidate_seconds": 1.534215,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            241.75914613395167,
+            262.6515839529174
+          ],
+          "TB_HV_candidate": [
+            241.75914613395167,
+            262.6515839529174
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.026262,
+          "candidate_seconds": 0.022036,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            241.7591854995089,
+            262.65211397544374
+          ],
+          "TB_HV_candidate": [
+            241.7591854995089,
+            262.65211397544374
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.037128,
+          "candidate_seconds": 0.02504,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            241.75916584064035,
+            262.6520925947534
+          ],
+          "TB_HV_candidate": [
+            241.75916584064035,
+            262.6520925947534
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.037131,
+          "candidate_seconds": 0.02626,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            178.51654378950505,
+            178.51654378950505
+          ],
+          "TB_HV_candidate": [
+            178.51654378950505,
+            178.51654378950505
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 166.00717,
+          "candidate_seconds": 166.400366,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            154.92392585710058,
+            154.92392585710058
+          ],
+          "TB_HV_candidate": [
+            154.92392585710058,
+            154.92392585710058
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.942924,
+          "candidate_seconds": 5.922691,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            159.44714890841445,
+            159.44714890841445
+          ],
+          "TB_HV_candidate": [
+            159.44714890841445,
+            159.44714890841445
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.775681,
+          "candidate_seconds": 5.061302,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            222.0747276476439,
+            222.0757647195354
+          ],
+          "TB_HV_candidate": [
+            222.0747276476439,
+            222.0757647195354
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.468039,
+          "candidate_seconds": 2.00679,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            180.91761471474354,
+            180.91853691833177
+          ],
+          "TB_HV_candidate": [
+            180.91761471474354,
+            180.91853691833177
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.505714,
+          "candidate_seconds": 2.130825,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            207.03880929135798,
+            207.03976920087962
+          ],
+          "TB_HV_candidate": [
+            207.03880929135798,
+            207.03976920087962
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.281713,
+          "candidate_seconds": 2.462201,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            157.09791749615772,
+            157.0979174962817
+          ],
+          "TB_HV_candidate": [
+            157.09791749615772,
+            157.0979174962817
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 11.300897,
+          "candidate_seconds": 5.82018,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            102.68453383830689,
+            102.68453383830865
+          ],
+          "TB_HV_candidate": [
+            102.68453383830689,
+            102.68453383830865
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.034911,
+          "candidate_seconds": 5.486018,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            117.555959827274,
+            117.55595982727624
+          ],
+          "TB_HV_candidate": [
+            117.555959827274,
+            117.55595982727624
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 12.226944,
+          "candidate_seconds": 5.178604,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.014798,
+          "candidate_seconds": 0.011233,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.019462,
+          "candidate_seconds": 0.01412,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.018942,
+          "candidate_seconds": 0.013319,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            265.1496030542859,
+            265.14964967549645
+          ],
+          "TB_HV_candidate": [
+            265.1496030542859,
+            265.14964967549645
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.844627,
+          "candidate_seconds": 2.458071,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            250.69195811046578,
+            250.6920081333685
+          ],
+          "TB_HV_candidate": [
+            250.69195811046578,
+            250.6920081333685
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.945629,
+          "candidate_seconds": 2.064632,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            249.8858220219752,
+            249.8858715988278
+          ],
+          "TB_HV_candidate": [
+            249.8858220219752,
+            249.8858715988278
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.947392,
+          "candidate_seconds": 2.030738,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            275.31091126519834,
+            275.55432269124026
+          ],
+          "TB_HV_candidate": [
+            275.31091126519834,
+            275.55432269124026
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.066596,
+          "candidate_seconds": 0.066535,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            275.3167708814455,
+            275.56019759394763
+          ],
+          "TB_HV_candidate": [
+            275.3167708814455,
+            275.56019759394763
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.073724,
+          "candidate_seconds": 0.028257,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            275.31648410315256,
+            275.55991038640866
+          ],
+          "TB_HV_candidate": [
+            275.31648410315256,
+            275.55991038640866
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.032525,
+          "candidate_seconds": 0.020502,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            177.90314502361912,
+            177.90314502361912
+          ],
+          "TB_HV_candidate": [
+            177.90314502361912,
+            177.90314502361912
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 170.328093,
+          "candidate_seconds": 158.828047,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            154.81802548556223,
+            154.81802548556223
+          ],
+          "TB_HV_candidate": [
+            154.81802548556223,
+            154.81802548556223
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.260156,
+          "candidate_seconds": 4.706566,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            159.32235340536656,
+            159.32235340536656
+          ],
+          "TB_HV_candidate": [
+            159.32235340536656,
+            159.32235340536656
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.899423,
+          "candidate_seconds": 4.745085,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            221.52233911198897,
+            221.52308588090995
+          ],
+          "TB_HV_candidate": [
+            221.52233911198897,
+            221.52308588090995
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.878337,
+          "candidate_seconds": 1.979873,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            181.2076315546662,
+            181.2083042852905
+          ],
+          "TB_HV_candidate": [
+            181.2076315546662,
+            181.2083042852905
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.820316,
+          "candidate_seconds": 1.903504,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            207.0828548089395,
+            207.08354903020046
+          ],
+          "TB_HV_candidate": [
+            207.0828548089395,
+            207.08354903020046
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.759374,
+          "candidate_seconds": 1.939056,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            156.53618453485376,
+            156.5361845349512
+          ],
+          "TB_HV_candidate": [
+            156.53618453485376,
+            156.5361845349512
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.246011,
+          "candidate_seconds": 4.779698,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            102.8652681653083,
+            102.86526816530966
+          ],
+          "TB_HV_candidate": [
+            102.8652681653083,
+            102.86526816530966
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.443518,
+          "candidate_seconds": 4.741335,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            117.72424231059895,
+            117.72424231060072
+          ],
+          "TB_HV_candidate": [
+            117.72424231059895,
+            117.72424231060072
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 11.416291,
+          "candidate_seconds": 4.597303,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.015228,
+          "candidate_seconds": 0.012029,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.022149,
+          "candidate_seconds": 0.015877,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.021122,
+          "candidate_seconds": 0.015502,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            265.0435103247805,
+            265.0435440946339
+          ],
+          "TB_HV_candidate": [
+            265.0435103247805,
+            265.0435440946339
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.017103,
+          "candidate_seconds": 2.578676,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            251.3147898346612,
+            251.3148263257567
+          ],
+          "TB_HV_candidate": [
+            251.3147898346612,
+            251.3148263257567
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 5.112738,
+          "candidate_seconds": 2.014012,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            250.51193624218593,
+            250.5119723963038
+          ],
+          "TB_HV_candidate": [
+            250.51193624218593,
+            250.5119723963038
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.14413,
+          "candidate_seconds": 2.454755,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            274.8084411049379,
+            274.96870612632574
+          ],
+          "TB_HV_candidate": [
+            274.8084411049379,
+            274.96870612632574
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.029291,
+          "candidate_seconds": 0.023122,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            274.8148659260139,
+            274.97514178614296
+          ],
+          "TB_HV_candidate": [
+            274.8148659260139,
+            274.97514178614296
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.030749,
+          "candidate_seconds": 0.019942,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            274.8145800421744,
+            274.9748556335413
+          ],
+          "TB_HV_candidate": [
+            274.8145800421744,
+            274.9748556335413
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.030775,
+          "candidate_seconds": 0.020299,
+          "cold_table": false
+        }
+      ],
+      "n_cases": 54,
+      "max_abs_delta_K": 0,
+      "all_eight_outputs_bitwise": true,
+      "multifrequency_bitwise": true,
+      "work": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/scratch/tpf9b35c51_aee4_479e_8276_9bb755bff9a6",
+      "warm_median_speedup": 1.8085806790904753,
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/native_shared_mex_matlab_mrt_P3ICE_MPH_FAST_V1.mat",
+      "warm_speedup_by_mode": {
+        "S1": 1.5578161040782166,
+        "S3": 1.8605085725047084,
+        "MPH": 1.8700182293253773
+      },
+      "substantial_warm_speedup_by_mode": {
+        "S1": {
+          "n": 9,
+          "reference_seconds_minimum": 0.1,
+          "median": 1.9416748279262843
+        },
+        "S3": {
+          "n": 12,
+          "reference_seconds_minimum": 0.1,
+          "median": 1.951399599457262
+        },
+        "MPH": {
+          "n": 12,
+          "reference_seconds_minimum": 0.1,
+          "median": 2.0080985920011116
+        }
+      }
+    },
+    {
+      "passed": true,
+      "candidate": "mex_matlab_mrt_P3ICE_MPH_FAST_V2",
+      "candidate_md5": "8f266737dd0253ddbaf118dd238f137d",
+      "reference_md5": "d97bdacb5682584265a0c7202167f5e2",
+      "records": [
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            221.87280582409335,
+            221.87280582409335
+          ],
+          "TB_HV_candidate": [
+            221.87280582409335,
+            221.87280582409335
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 175.231682,
+          "candidate_seconds": 168.881499,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            197.31895334892297,
+            197.31895334892297
+          ],
+          "TB_HV_candidate": [
+            197.31895334892297,
+            197.31895334892297
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 8.168749,
+          "candidate_seconds": 3.545487,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            205.12375439653658,
+            205.12375439653658
+          ],
+          "TB_HV_candidate": [
+            205.12375439653658,
+            205.12375439653658
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 8.395849,
+          "candidate_seconds": 3.489423,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            253.3692639024377,
+            253.5744250771214
+          ],
+          "TB_HV_candidate": [
+            253.3692639024377,
+            253.5744250771214
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.283742,
+          "candidate_seconds": 1.703434,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            236.53656036276013,
+            236.71507200692255
+          ],
+          "TB_HV_candidate": [
+            236.53656036276013,
+            236.71507200692255
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.344664,
+          "candidate_seconds": 1.312361,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            251.9934771609612,
+            252.19665207369195
+          ],
+          "TB_HV_candidate": [
+            251.9934771609612,
+            252.19665207369195
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.161407,
+          "candidate_seconds": 1.392314,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            210.71783444006007,
+            210.71783444452996
+          ],
+          "TB_HV_candidate": [
+            210.71783444006007,
+            210.71783444452996
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 7.245823,
+          "candidate_seconds": 4.193329,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            140.05827200764898,
+            140.05827200808923
+          ],
+          "TB_HV_candidate": [
+            140.05827200764898,
+            140.05827200808923
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.769634,
+          "candidate_seconds": 3.817034,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            174.79512165822047,
+            174.79512165898157
+          ],
+          "TB_HV_candidate": [
+            174.79512165822047,
+            174.79512165898157
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 6.481295,
+          "candidate_seconds": 3.305732,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.029074,
+          "candidate_seconds": 0.022188,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.032375,
+          "candidate_seconds": 0.023679,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "TB_HV_candidate": [
+            260.90897420847017,
+            272.3101486380523
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.027898,
+          "candidate_seconds": 0.022183,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            263.5211028584856,
+            263.5270354609912
+          ],
+          "TB_HV_candidate": [
+            263.5211028584856,
+            263.5270354609912
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.858898,
+          "candidate_seconds": 1.410386,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            253.84288548094577,
+            253.84865597841906
+          ],
+          "TB_HV_candidate": [
+            253.84288548094577,
+            253.84865597841906
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.929617,
+          "candidate_seconds": 1.390691,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            253.7016835683888,
+            253.70739601460417
+          ],
+          "TB_HV_candidate": [
+            253.7016835683888,
+            253.70739601460417
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 2.691483,
+          "candidate_seconds": 1.311504,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "S1",
+          "TB_HV_reference": [
+            241.75914613395167,
+            262.6515839529174
+          ],
+          "TB_HV_candidate": [
+            241.75914613395167,
+            262.6515839529174
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.047109,
+          "candidate_seconds": 0.034803,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "S3",
+          "TB_HV_reference": [
+            241.7591854995089,
+            262.65211397544374
+          ],
+          "TB_HV_candidate": [
+            241.7591854995089,
+            262.65211397544374
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.037518,
+          "candidate_seconds": 0.02581,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 89,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            241.75916584064035,
+            262.6520925947534
+          ],
+          "TB_HV_candidate": [
+            241.75916584064035,
+            262.6520925947534
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.036491,
+          "candidate_seconds": 0.024428,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            178.51654378950505,
+            178.51654378950505
+          ],
+          "TB_HV_candidate": [
+            178.51654378950505,
+            178.51654378950505
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 171.499979,
+          "candidate_seconds": 165.775975,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            154.92392585710058,
+            154.92392585710058
+          ],
+          "TB_HV_candidate": [
+            154.92392585710058,
+            154.92392585710058
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.941891,
+          "candidate_seconds": 4.967022,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            159.44714890841445,
+            159.44714890841445
+          ],
+          "TB_HV_candidate": [
+            159.44714890841445,
+            159.44714890841445
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.122499,
+          "candidate_seconds": 5.414222,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            222.0747276476439,
+            222.0757647195354
+          ],
+          "TB_HV_candidate": [
+            222.0747276476439,
+            222.0757647195354
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.944647,
+          "candidate_seconds": 2.012362,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            180.91761471474354,
+            180.91853691833177
+          ],
+          "TB_HV_candidate": [
+            180.91761471474354,
+            180.91853691833177
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.185281,
+          "candidate_seconds": 1.882853,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            207.03880929135798,
+            207.03976920087962
+          ],
+          "TB_HV_candidate": [
+            207.03880929135798,
+            207.03976920087962
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.154508,
+          "candidate_seconds": 2.147119,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            157.09791749615772,
+            157.0979174962817
+          ],
+          "TB_HV_candidate": [
+            157.09791749615772,
+            157.0979174962817
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.198752,
+          "candidate_seconds": 5.021124,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            102.68453383830689,
+            102.68453383830865
+          ],
+          "TB_HV_candidate": [
+            102.68453383830689,
+            102.68453383830865
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.282237,
+          "candidate_seconds": 4.596301,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            117.555959827274,
+            117.55595982727624
+          ],
+          "TB_HV_candidate": [
+            117.555959827274,
+            117.55595982727624
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.251117,
+          "candidate_seconds": 5.106526,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.011966,
+          "candidate_seconds": 0.009437,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.022528,
+          "candidate_seconds": 0.028543,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "TB_HV_candidate": [
+            277.96845085436877,
+            278.02544772878355
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.047901,
+          "candidate_seconds": 0.038069,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            265.1496030542859,
+            265.14964967549645
+          ],
+          "TB_HV_candidate": [
+            265.1496030542859,
+            265.14964967549645
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.938408,
+          "candidate_seconds": 2.383617,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            250.69195811046578,
+            250.6920081333685
+          ],
+          "TB_HV_candidate": [
+            250.69195811046578,
+            250.6920081333685
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.071284,
+          "candidate_seconds": 1.944628,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            249.8858220219752,
+            249.8858715988278
+          ],
+          "TB_HV_candidate": [
+            249.8858220219752,
+            249.8858715988278
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.233096,
+          "candidate_seconds": 2.246559,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S1",
+          "TB_HV_reference": [
+            275.31091126519834,
+            275.55432269124026
+          ],
+          "TB_HV_candidate": [
+            275.31091126519834,
+            275.55432269124026
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.045748,
+          "candidate_seconds": 0.032203,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "S3",
+          "TB_HV_reference": [
+            275.3167708814455,
+            275.56019759394763
+          ],
+          "TB_HV_candidate": [
+            275.3167708814455,
+            275.56019759394763
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.041444,
+          "candidate_seconds": 0.029673,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 164.75,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            275.31648410315256,
+            275.55991038640866
+          ],
+          "TB_HV_candidate": [
+            275.31648410315256,
+            275.55991038640866
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.042062,
+          "candidate_seconds": 0.030007,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            177.90314502361912,
+            177.90314502361912
+          ],
+          "TB_HV_candidate": [
+            177.90314502361912,
+            177.90314502361912
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 171.247169,
+          "candidate_seconds": 151.356568,
+          "cold_table": true
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            154.81802548556223,
+            154.81802548556223
+          ],
+          "TB_HV_candidate": [
+            154.81802548556223,
+            154.81802548556223
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.074172,
+          "candidate_seconds": 4.601153,
+          "cold_table": false
+        },
+        {
+          "column": [
+            268,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            159.32235340536656,
+            159.32235340536656
+          ],
+          "TB_HV_candidate": [
+            159.32235340536656,
+            159.32235340536656
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.044744,
+          "candidate_seconds": 4.534198,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            221.52233911198897,
+            221.52308588090995
+          ],
+          "TB_HV_candidate": [
+            221.52233911198897,
+            221.52308588090995
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.624701,
+          "candidate_seconds": 2.289095,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            181.2076315546662,
+            181.2083042852905
+          ],
+          "TB_HV_candidate": [
+            181.2076315546662,
+            181.2083042852905
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.864993,
+          "candidate_seconds": 2.023461,
+          "cold_table": false
+        },
+        {
+          "column": [
+            260,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            207.0828548089395,
+            207.08354903020046
+          ],
+          "TB_HV_candidate": [
+            207.0828548089395,
+            207.08354903020046
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.928956,
+          "candidate_seconds": 1.873152,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            156.53618453485376,
+            156.5361845349512
+          ],
+          "TB_HV_candidate": [
+            156.53618453485376,
+            156.5361845349512
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.966894,
+          "candidate_seconds": 5.139073,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            102.8652681653083,
+            102.86526816530966
+          ],
+          "TB_HV_candidate": [
+            102.8652681653083,
+            102.86526816530966
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 9.41824,
+          "candidate_seconds": 4.540121,
+          "cold_table": false
+        },
+        {
+          "column": [
+            272,
+            36
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            117.72424231059895,
+            117.72424231060072
+          ],
+          "TB_HV_candidate": [
+            117.72424231059895,
+            117.72424231060072
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 10.388701,
+          "candidate_seconds": 5.831309,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.027746,
+          "candidate_seconds": 0.077632,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.029167,
+          "candidate_seconds": 0.023154,
+          "cold_table": false
+        },
+        {
+          "column": [
+            1,
+            34
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "TB_HV_candidate": [
+            277.43015092900583,
+            277.46678030784045
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.0286,
+          "candidate_seconds": 0.022811,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            265.0435103247805,
+            265.0435440946339
+          ],
+          "TB_HV_candidate": [
+            265.0435103247805,
+            265.0435440946339
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 4.035335,
+          "candidate_seconds": 2.047689,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            251.3147898346612,
+            251.3148263257567
+          ],
+          "TB_HV_candidate": [
+            251.3147898346612,
+            251.3148263257567
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.909183,
+          "candidate_seconds": 1.935189,
+          "cold_table": false
+        },
+        {
+          "column": [
+            100,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            250.51193624218593,
+            250.5119723963038
+          ],
+          "TB_HV_candidate": [
+            250.51193624218593,
+            250.5119723963038
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 3.810855,
+          "candidate_seconds": 1.862617,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S1",
+          "TB_HV_reference": [
+            274.8084411049379,
+            274.96870612632574
+          ],
+          "TB_HV_candidate": [
+            274.8084411049379,
+            274.96870612632574
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.034399,
+          "candidate_seconds": 0.026831,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "S3",
+          "TB_HV_reference": [
+            274.8148659260139,
+            274.97514178614296
+          ],
+          "TB_HV_candidate": [
+            274.8148659260139,
+            274.97514178614296
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.035961,
+          "candidate_seconds": 0.041627,
+          "cold_table": false
+        },
+        {
+          "column": [
+            400,
+            50
+          ],
+          "freq": 166.25,
+          "mode": "MPH",
+          "TB_HV_reference": [
+            274.8145800421744,
+            274.9748556335413
+          ],
+          "TB_HV_candidate": [
+            274.8145800421744,
+            274.9748556335413
+          ],
+          "delta_K": [
+            0,
+            0
+          ],
+          "all_eight_outputs_bitwise": true,
+          "reference_seconds": 0.039064,
+          "candidate_seconds": 0.026819,
+          "cold_table": false
+        }
+      ],
+      "n_cases": 54,
+      "max_abs_delta_K": 0,
+      "all_eight_outputs_bitwise": true,
+      "multifrequency_bitwise": true,
+      "work": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/scratch/tpf629a383_1aed_45b2_bae7_abcb0024b532",
+      "warm_median_speedup": 1.9277189488996935,
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/native_shared_mex_matlab_mrt_P3ICE_MPH_FAST_V2.mat",
+      "warm_speedup_by_mode": {
+        "S1": 1.9277189488996935,
+        "S3": 2.047249609744611,
+        "MPH": 1.8769352518105016
+      },
+      "substantial_warm_speedup_by_mode": {
+        "S1": {
+          "n": 9,
+          "reference_seconds_minimum": 0.1,
+          "median": 2.020318510153576
+        },
+        "S3": {
+          "n": 12,
+          "reference_seconds_minimum": 0.1,
+          "median": 2.1480397437047936
+        },
+        "MPH": {
+          "n": 12,
+          "reference_seconds_minimum": 0.1,
+          "median": 1.9777034433589715
+        }
+      }
+    }
+  ],
+  "unapproved_approximation": {
+    "status": "awaiting_user_decision",
+    "adopted": false,
+    "optical_dd_reference_um": 2,
+    "optical_dd_experiment_um": 4,
+    "selection_and_PSD_unchanged": true,
+    "candidate": "mex_matlab_mrt_P3ICE_MPH_DD4_EXPERIMENT",
+    "candidate_md5": "5a60468ec69b90ade2e82bb3774f19a9",
+    "reference_report_md5": "af0babbf15b2851522ddd0f07ef388e7",
+    "records": [
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          221.87280582409335,
+          221.87280582409335
+        ],
+        "reference_seconds": 177.293248,
+        "candidate_seconds": 173.973567,
+        "cold_table": true,
+        "experiment_seconds": 163.425701,
+        "TB_HV_experiment": [
+          221.8728540831413,
+          221.8728540831413
+        ],
+        "experiment_delta_K": [
+          4.825904795779934e-05,
+          4.825904795779934e-05
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          197.31895334892297,
+          197.31895334892297
+        ],
+        "reference_seconds": 7.702746,
+        "candidate_seconds": 3.69133,
+        "cold_table": false,
+        "experiment_seconds": 2.071974,
+        "TB_HV_experiment": [
+          197.28930545519682,
+          197.28930545519682
+        ],
+        "experiment_delta_K": [
+          -0.029647893726149732,
+          -0.029647893726149732
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          205.12375439653658,
+          205.12375439653658
+        ],
+        "reference_seconds": 6.791988,
+        "candidate_seconds": 3.228598,
+        "cold_table": false,
+        "experiment_seconds": 2.038013,
+        "TB_HV_experiment": [
+          205.10925621181613,
+          205.10925621181613
+        ],
+        "experiment_delta_K": [
+          -0.014498184720451945,
+          -0.014498184720451945
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          253.3692639024377,
+          253.5744250771214
+        ],
+        "reference_seconds": 2.732084,
+        "candidate_seconds": 1.817913,
+        "cold_table": false,
+        "experiment_seconds": 0.795352,
+        "TB_HV_experiment": [
+          253.36927402401068,
+          253.57443524405465
+        ],
+        "experiment_delta_K": [
+          1.0121572984189697e-05,
+          1.0166933265054467e-05
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          236.53656036276013,
+          236.71507200692255
+        ],
+        "reference_seconds": 3.076211,
+        "candidate_seconds": 1.834488,
+        "cold_table": false,
+        "experiment_seconds": 0.838646,
+        "TB_HV_experiment": [
+          236.57244168483842,
+          236.7509968043462
+        ],
+        "experiment_delta_K": [
+          0.03588132207829631,
+          0.035924797423632526
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          251.9934771609612,
+          252.19665207369195
+        ],
+        "reference_seconds": 2.967861,
+        "candidate_seconds": 1.640989,
+        "cold_table": false,
+        "experiment_seconds": 0.805947,
+        "TB_HV_experiment": [
+          251.99303690226552,
+          252.19620746898914
+        ],
+        "experiment_delta_K": [
+          -0.0004402586956757659,
+          -0.00044460470280682785
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          210.71783444006007,
+          210.71783444452996
+        ],
+        "reference_seconds": 6.834205,
+        "candidate_seconds": 3.823238,
+        "cold_table": false,
+        "experiment_seconds": 1.997811,
+        "TB_HV_experiment": [
+          210.71786329131564,
+          210.71786329578563
+        ],
+        "experiment_delta_K": [
+          2.8851255564177336e-05,
+          2.8851255677864174e-05
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          140.05827200764898,
+          140.05827200808923
+        ],
+        "reference_seconds": 6.353675,
+        "candidate_seconds": 3.812566,
+        "cold_table": false,
+        "experiment_seconds": 1.853099,
+        "TB_HV_experiment": [
+          140.02393065682406,
+          140.02393065726412
+        ],
+        "experiment_delta_K": [
+          -0.03434135082491707,
+          -0.034341350825116024
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          174.79512165822047,
+          174.79512165898157
+        ],
+        "reference_seconds": 6.754298,
+        "candidate_seconds": 3.201251,
+        "cold_table": false,
+        "experiment_seconds": 1.8962,
+        "TB_HV_experiment": [
+          174.78075915458535,
+          174.78075915534635
+        ],
+        "experiment_delta_K": [
+          -0.014362503635112489,
+          -0.014362503635226176
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "reference_seconds": 0.013011,
+        "candidate_seconds": 0.01022,
+        "cold_table": false,
+        "experiment_seconds": 0.024386,
+        "TB_HV_experiment": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "reference_seconds": 0.018629,
+        "candidate_seconds": 0.013303,
+        "cold_table": false,
+        "experiment_seconds": 0.029376,
+        "TB_HV_experiment": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "reference_seconds": 0.018855,
+        "candidate_seconds": 0.013907,
+        "cold_table": false,
+        "experiment_seconds": 0.028892,
+        "TB_HV_experiment": [
+          260.90897420847017,
+          272.3101486380523
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          263.5211028584856,
+          263.5270354609912
+        ],
+        "reference_seconds": 2.760087,
+        "candidate_seconds": 1.355357,
+        "cold_table": false,
+        "experiment_seconds": 1.016979,
+        "TB_HV_experiment": [
+          263.52110344506247,
+          263.52703604757914
+        ],
+        "experiment_delta_K": [
+          5.865768457624654e-07,
+          5.865879302291432e-07
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          253.84288548094577,
+          253.84865597841906
+        ],
+        "reference_seconds": 2.606313,
+        "candidate_seconds": 1.377662,
+        "cold_table": false,
+        "experiment_seconds": 0.88061,
+        "TB_HV_experiment": [
+          253.84289748445076,
+          253.8486679825848
+        ],
+        "experiment_delta_K": [
+          1.2003504991753289e-05,
+          1.2004165739654127e-05
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          253.7016835683888,
+          253.70739601460417
+        ],
+        "reference_seconds": 3.17947,
+        "candidate_seconds": 1.534215,
+        "cold_table": false,
+        "experiment_seconds": 0.808962,
+        "TB_HV_experiment": [
+          253.70163432326873,
+          253.70734676869733
+        ],
+        "experiment_delta_K": [
+          -4.924512006709847e-05,
+          -4.924590683685892e-05
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 89,
+        "mode": "S1",
+        "TB_HV_reference": [
+          241.75914613395167,
+          262.6515839529174
+        ],
+        "reference_seconds": 0.026262,
+        "candidate_seconds": 0.022036,
+        "cold_table": false,
+        "experiment_seconds": 0.042138,
+        "TB_HV_experiment": [
+          241.75914605695323,
+          262.651583936833
+        ],
+        "experiment_delta_K": [
+          -7.699844672970357e-08,
+          -1.6084413800854236e-08
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 89,
+        "mode": "S3",
+        "TB_HV_reference": [
+          241.7591854995089,
+          262.65211397544374
+        ],
+        "reference_seconds": 0.037128,
+        "candidate_seconds": 0.02504,
+        "cold_table": false,
+        "experiment_seconds": 0.029054,
+        "TB_HV_experiment": [
+          241.75918722519418,
+          262.65211598421354
+        ],
+        "experiment_delta_K": [
+          1.725685280007383e-06,
+          2.008769797612331e-06
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 89,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          241.75916584064035,
+          262.6520925947534
+        ],
+        "reference_seconds": 0.037131,
+        "candidate_seconds": 0.02626,
+        "cold_table": false,
+        "experiment_seconds": 0.027543,
+        "TB_HV_experiment": [
+          241.75916697393836,
+          262.6520940561171
+        ],
+        "experiment_delta_K": [
+          1.1332980136558035e-06,
+          1.4613636949434294e-06
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          178.51654378950505,
+          178.51654378950505
+        ],
+        "reference_seconds": 166.00717,
+        "candidate_seconds": 166.400366,
+        "cold_table": true,
+        "experiment_seconds": 161.427885,
+        "TB_HV_experiment": [
+          178.51636070853138,
+          178.51636070853138
+        ],
+        "experiment_delta_K": [
+          -0.00018308097367025766,
+          -0.00018308097367025766
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          154.92392585710058,
+          154.92392585710058
+        ],
+        "reference_seconds": 9.942924,
+        "candidate_seconds": 5.922691,
+        "cold_table": false,
+        "experiment_seconds": 3.045827,
+        "TB_HV_experiment": [
+          154.83714519279627,
+          154.83714519279627
+        ],
+        "experiment_delta_K": [
+          -0.08678066430431386,
+          -0.08678066430431386
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          159.44714890841445,
+          159.44714890841445
+        ],
+        "reference_seconds": 9.775681,
+        "candidate_seconds": 5.061302,
+        "cold_table": false,
+        "experiment_seconds": 2.559807,
+        "TB_HV_experiment": [
+          159.4128690587027,
+          159.4128690587027
+        ],
+        "experiment_delta_K": [
+          -0.03427984971173714,
+          -0.03427984971173714
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          222.0747276476439,
+          222.0757647195354
+        ],
+        "reference_seconds": 4.468039,
+        "candidate_seconds": 2.00679,
+        "cold_table": false,
+        "experiment_seconds": 1.299582,
+        "TB_HV_experiment": [
+          222.07449778750453,
+          222.07553485885944
+        ],
+        "experiment_delta_K": [
+          -0.00022986013937043026,
+          -0.0002298606759723043
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          180.91761471474354,
+          180.91853691833177
+        ],
+        "reference_seconds": 4.505714,
+        "candidate_seconds": 2.130825,
+        "cold_table": false,
+        "experiment_seconds": 1.32209,
+        "TB_HV_experiment": [
+          181.03805927508873,
+          181.0389819294656
+        ],
+        "experiment_delta_K": [
+          0.12044456034519158,
+          0.12044501113382466
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          207.03880929135798,
+          207.03976920087962
+        ],
+        "reference_seconds": 4.281713,
+        "candidate_seconds": 2.462201,
+        "cold_table": false,
+        "experiment_seconds": 1.306178,
+        "TB_HV_experiment": [
+          207.06028654734584,
+          207.06124655427755
+        ],
+        "experiment_delta_K": [
+          0.0214772559878611,
+          0.02147735339792689
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          157.09791749615772,
+          157.0979174962817
+        ],
+        "reference_seconds": 11.300897,
+        "candidate_seconds": 5.82018,
+        "cold_table": false,
+        "experiment_seconds": 3.287197,
+        "TB_HV_experiment": [
+          157.09781763491387,
+          157.09781763503779
+        ],
+        "experiment_delta_K": [
+          -9.986124385363837e-05,
+          -9.986124391048179e-05
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          102.68453383830689,
+          102.68453383830865
+        ],
+        "reference_seconds": 10.034911,
+        "candidate_seconds": 5.486018,
+        "cold_table": false,
+        "experiment_seconds": 3.052332,
+        "TB_HV_experiment": [
+          102.6421905763737,
+          102.64219057637547
+        ],
+        "experiment_delta_K": [
+          -0.042343261933197596,
+          -0.042343261933183385
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          117.555959827274,
+          117.55595982727624
+        ],
+        "reference_seconds": 12.226944,
+        "candidate_seconds": 5.178604,
+        "cold_table": false,
+        "experiment_seconds": 3.17641,
+        "TB_HV_experiment": [
+          117.54344652567863,
+          117.5434465256809
+        ],
+        "experiment_delta_K": [
+          -0.012513301595362236,
+          -0.012513301595333814
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "reference_seconds": 0.014798,
+        "candidate_seconds": 0.011233,
+        "cold_table": false,
+        "experiment_seconds": 0.02415,
+        "TB_HV_experiment": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "reference_seconds": 0.019462,
+        "candidate_seconds": 0.01412,
+        "cold_table": false,
+        "experiment_seconds": 0.022059,
+        "TB_HV_experiment": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "reference_seconds": 0.018942,
+        "candidate_seconds": 0.013319,
+        "cold_table": false,
+        "experiment_seconds": 0.019124,
+        "TB_HV_experiment": [
+          277.96845085436877,
+          278.02544772878355
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          265.1496030542859,
+          265.14964967549645
+        ],
+        "reference_seconds": 4.844627,
+        "candidate_seconds": 2.458071,
+        "cold_table": false,
+        "experiment_seconds": 1.357796,
+        "TB_HV_experiment": [
+          265.1496004195021,
+          265.1496470407123
+        ],
+        "experiment_delta_K": [
+          -2.634783754729142e-06,
+          -2.634784152633074e-06
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          250.69195811046578,
+          250.6920081333685
+        ],
+        "reference_seconds": 3.945629,
+        "candidate_seconds": 2.064632,
+        "cold_table": false,
+        "experiment_seconds": 1.33505,
+        "TB_HV_experiment": [
+          250.69206645069733,
+          250.69211647361462
+        ],
+        "experiment_delta_K": [
+          0.0001083402315487092,
+          0.00010834024612904614
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          249.8858220219752,
+          249.8858715988278
+        ],
+        "reference_seconds": 3.947392,
+        "candidate_seconds": 2.030738,
+        "cold_table": false,
+        "experiment_seconds": 1.347139,
+        "TB_HV_experiment": [
+          249.88552611008012,
+          249.8855756868884
+        ],
+        "experiment_delta_K": [
+          -0.0002959118950798256,
+          -0.00029591193941769234
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "S1",
+        "TB_HV_reference": [
+          275.31091126519834,
+          275.55432269124026
+        ],
+        "reference_seconds": 0.066596,
+        "candidate_seconds": 0.066535,
+        "cold_table": false,
+        "experiment_seconds": 0.021518,
+        "TB_HV_experiment": [
+          275.3109121199986,
+          275.55432354927507
+        ],
+        "experiment_delta_K": [
+          8.548002483621531e-07,
+          8.580348094255896e-07
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "S3",
+        "TB_HV_reference": [
+          275.3167708814455,
+          275.56019759394763
+        ],
+        "reference_seconds": 0.073724,
+        "candidate_seconds": 0.028257,
+        "cold_table": false,
+        "experiment_seconds": 0.030598,
+        "TB_HV_experiment": [
+          275.31679798024186,
+          275.56022473607123
+        ],
+        "experiment_delta_K": [
+          2.7098796351765486e-05,
+          2.714212359933299e-05
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 164.75,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          275.31648410315256,
+          275.55991038640866
+        ],
+        "reference_seconds": 0.032525,
+        "candidate_seconds": 0.020502,
+        "cold_table": false,
+        "experiment_seconds": 0.035771,
+        "TB_HV_experiment": [
+          275.3165038260397,
+          275.5599301443092
+        ],
+        "experiment_delta_K": [
+          1.9722887145690038e-05,
+          1.975790053165838e-05
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          177.90314502361912,
+          177.90314502361912
+        ],
+        "reference_seconds": 170.328093,
+        "candidate_seconds": 158.828047,
+        "cold_table": true,
+        "experiment_seconds": 164.729873,
+        "TB_HV_experiment": [
+          177.9029132257063,
+          177.9029132257063
+        ],
+        "experiment_delta_K": [
+          -0.0002317979128179104,
+          -0.0002317979128179104
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          154.81802548556223,
+          154.81802548556223
+        ],
+        "reference_seconds": 10.260156,
+        "candidate_seconds": 4.706566,
+        "cold_table": false,
+        "experiment_seconds": 2.325644,
+        "TB_HV_experiment": [
+          154.73340880466992,
+          154.73340880466992
+        ],
+        "experiment_delta_K": [
+          -0.08461668089231011,
+          -0.08461668089231011
+        ]
+      },
+      {
+        "column": [
+          268,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          159.32235340536656,
+          159.32235340536656
+        ],
+        "reference_seconds": 10.899423,
+        "candidate_seconds": 4.745085,
+        "cold_table": false,
+        "experiment_seconds": 2.297886,
+        "TB_HV_experiment": [
+          159.2899769367664,
+          159.2899769367664
+        ],
+        "experiment_delta_K": [
+          -0.0323764686001482,
+          -0.0323764686001482
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          221.52233911198897,
+          221.52308588090995
+        ],
+        "reference_seconds": 3.878337,
+        "candidate_seconds": 1.979873,
+        "cold_table": false,
+        "experiment_seconds": 0.993371,
+        "TB_HV_experiment": [
+          221.52204080054378,
+          221.52278756896627
+        ],
+        "experiment_delta_K": [
+          -0.000298311445192212,
+          -0.0002983119436805737
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          181.2076315546662,
+          181.2083042852905
+        ],
+        "reference_seconds": 3.820316,
+        "candidate_seconds": 1.903504,
+        "cold_table": false,
+        "experiment_seconds": 0.964961,
+        "TB_HV_experiment": [
+          181.32601756783697,
+          181.32669060283087
+        ],
+        "experiment_delta_K": [
+          0.11838601317077746,
+          0.1183863175403701
+        ]
+      },
+      {
+        "column": [
+          260,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          207.0828548089395,
+          207.08354903020046
+        ],
+        "reference_seconds": 3.759374,
+        "candidate_seconds": 1.939056,
+        "cold_table": false,
+        "experiment_seconds": 0.962682,
+        "TB_HV_experiment": [
+          207.10157054193917,
+          207.10226482341605
+        ],
+        "experiment_delta_K": [
+          0.018715732999680768,
+          0.018715793215591248
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          156.53618453485376,
+          156.5361845349512
+        ],
+        "reference_seconds": 9.246011,
+        "candidate_seconds": 4.779698,
+        "cold_table": false,
+        "experiment_seconds": 2.358309,
+        "TB_HV_experiment": [
+          156.53599024388433,
+          156.53599024398187
+        ],
+        "experiment_delta_K": [
+          -0.00019429096943213153,
+          -0.0001942909693184447
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          102.8652681653083,
+          102.86526816530966
+        ],
+        "reference_seconds": 9.443518,
+        "candidate_seconds": 4.741335,
+        "cold_table": false,
+        "experiment_seconds": 2.297542,
+        "TB_HV_experiment": [
+          102.82327570856694,
+          102.8232757085683
+        ],
+        "experiment_delta_K": [
+          -0.041992456741354545,
+          -0.041992456741354545
+        ]
+      },
+      {
+        "column": [
+          272,
+          36
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          117.72424231059895,
+          117.72424231060072
+        ],
+        "reference_seconds": 11.416291,
+        "candidate_seconds": 4.597303,
+        "cold_table": false,
+        "experiment_seconds": 2.283206,
+        "TB_HV_experiment": [
+          117.71234526651342,
+          117.71234526651521
+        ],
+        "experiment_delta_K": [
+          -0.011897044085529274,
+          -0.011897044085500852
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "reference_seconds": 0.015228,
+        "candidate_seconds": 0.012029,
+        "cold_table": false,
+        "experiment_seconds": 0.019146,
+        "TB_HV_experiment": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "reference_seconds": 0.022149,
+        "candidate_seconds": 0.015877,
+        "cold_table": false,
+        "experiment_seconds": 0.020965,
+        "TB_HV_experiment": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          1,
+          34
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "reference_seconds": 0.021122,
+        "candidate_seconds": 0.015502,
+        "cold_table": false,
+        "experiment_seconds": 0.024958,
+        "TB_HV_experiment": [
+          277.43015092900583,
+          277.46678030784045
+        ],
+        "experiment_delta_K": [
+          0,
+          0
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          265.0435103247805,
+          265.0435440946339
+        ],
+        "reference_seconds": 4.017103,
+        "candidate_seconds": 2.578676,
+        "cold_table": false,
+        "experiment_seconds": 1.045239,
+        "TB_HV_experiment": [
+          265.04350869035704,
+          265.0435424602104
+        ],
+        "experiment_delta_K": [
+          -1.6344234836651594e-06,
+          -1.6344234836651594e-06
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          251.3147898346612,
+          251.3148263257567
+        ],
+        "reference_seconds": 5.112738,
+        "candidate_seconds": 2.014012,
+        "cold_table": false,
+        "experiment_seconds": 0.977225,
+        "TB_HV_experiment": [
+          251.31491116955016,
+          251.3149476606593
+        ],
+        "experiment_delta_K": [
+          0.00012133488894505717,
+          0.0001213349025874777
+        ]
+      },
+      {
+        "column": [
+          100,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          250.51193624218593,
+          250.5119723963038
+        ],
+        "reference_seconds": 4.14413,
+        "candidate_seconds": 2.454755,
+        "cold_table": false,
+        "experiment_seconds": 0.966847,
+        "TB_HV_experiment": [
+          250.51165375794312,
+          250.51168991203244
+        ],
+        "experiment_delta_K": [
+          -0.0002824842428026386,
+          -0.0002824842713664566
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "S1",
+        "TB_HV_reference": [
+          274.8084411049379,
+          274.96870612632574
+        ],
+        "reference_seconds": 0.029291,
+        "candidate_seconds": 0.023122,
+        "cold_table": false,
+        "experiment_seconds": 0.026516,
+        "TB_HV_experiment": [
+          274.8084411878451,
+          274.96870621043354
+        ],
+        "experiment_delta_K": [
+          8.290720643344685e-08,
+          8.410779628320597e-08
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "S3",
+        "TB_HV_reference": [
+          274.8148659260139,
+          274.97514178614296
+        ],
+        "reference_seconds": 0.030749,
+        "candidate_seconds": 0.019942,
+        "cold_table": false,
+        "experiment_seconds": 0.02435,
+        "TB_HV_experiment": [
+          274.8148929860856,
+          274.97516887349855
+        ],
+        "experiment_delta_K": [
+          2.7060071715823142e-05,
+          2.708735559053821e-05
+        ]
+      },
+      {
+        "column": [
+          400,
+          50
+        ],
+        "freq": 166.25,
+        "mode": "MPH",
+        "TB_HV_reference": [
+          274.8145800421744,
+          274.9748556335413
+        ],
+        "reference_seconds": 0.030775,
+        "candidate_seconds": 0.020299,
+        "cold_table": false,
+        "experiment_seconds": 0.024535,
+        "TB_HV_experiment": [
+          274.8145997447248,
+          274.97487535820744
+        ],
+        "experiment_delta_K": [
+          1.9702550389411044e-05,
+          1.9724666117326706e-05
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "mode": "S1",
+        "channel": 9,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 5.354074914976081e-06,
+        "p95_abs_K": 4.825904795779934e-05,
+        "p99_abs_K": 4.825904795779934e-05,
+        "max_abs_K": 4.825904795779934e-05,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          4.825904795779934e-05,
+          1.0121572984189697e-05,
+          2.8851255564177336e-05,
+          0,
+          5.865768457624654e-07,
+          -7.699844672970357e-08
+        ],
+        "TB_reference_K": [
+          221.87280582409335,
+          253.3692639024377,
+          210.71783444006007,
+          260.90897420847017,
+          263.5211028584856,
+          241.75914613395167
+        ],
+        "TB_experiment_K": [
+          221.8728540831413,
+          253.36927402401068,
+          210.71786329131564,
+          260.90897420847017,
+          263.52110344506247,
+          241.75914605695323
+        ]
+      },
+      {
+        "mode": "S1",
+        "channel": 9,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 5.376760597641805e-06,
+        "p95_abs_K": 4.825904795779934e-05,
+        "p99_abs_K": 4.825904795779934e-05,
+        "max_abs_K": 4.825904795779934e-05,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          4.825904795779934e-05,
+          1.0166933265054467e-05,
+          2.8851255677864174e-05,
+          0,
+          5.865879302291432e-07,
+          -1.6084413800854236e-08
+        ],
+        "TB_reference_K": [
+          221.87280582409335,
+          253.5744250771214,
+          210.71783444452996,
+          272.3101486380523,
+          263.5270354609912,
+          262.6515839529174
+        ],
+        "TB_experiment_K": [
+          221.8728540831413,
+          253.57443524405465,
+          210.71786329578563,
+          272.3101486380523,
+          263.52703604757914,
+          262.651583936833
+        ]
+      },
+      {
+        "mode": "S1",
+        "channel": 23,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 7.460535513814648e-05,
+        "p95_abs_K": 0.0002640857922813211,
+        "p99_abs_K": 0.0002640857922813211,
+        "max_abs_K": 0.0002640857922813211,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.00020743944321566232,
+          -0.0002640857922813211,
+          -0.0001470761066570958,
+          0,
+          -2.1346036191971507e-06,
+          4.6885372739779996e-07
+        ],
+        "TB_reference_K": [
+          178.20984440656207,
+          221.79853337981643,
+          156.81705101550574,
+          277.6993008916873,
+          265.0965566895332,
+          275.05967618506816
+        ],
+        "TB_experiment_K": [
+          178.20963696711885,
+          221.79826929402415,
+          156.81690393939908,
+          277.6993008916873,
+          265.0965545549296,
+          275.0596766539219
+        ]
+      },
+      {
+        "mode": "S1",
+        "channel": 23,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 7.460535523762246e-05,
+        "p95_abs_K": 0.00026408630984064985,
+        "p99_abs_K": 0.00026408630984064985,
+        "max_abs_K": 0.00026408630984064985,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.00020743944321566232,
+          -0.00026408630984064985,
+          -0.0001470761066286741,
+          0,
+          -2.134603846570826e-06,
+          4.710713028543978e-07
+        ],
+        "TB_reference_K": [
+          178.20984440656207,
+          221.79942530022268,
+          156.81705101561644,
+          277.746114018312,
+          265.0965968850652,
+          275.261514408783
+        ],
+        "TB_experiment_K": [
+          178.20963696711885,
+          221.79916121391284,
+          156.8169039395098,
+          277.746114018312,
+          265.09659475046135,
+          275.2615148798543
+        ]
+      },
+      {
+        "mode": "S3",
+        "channel": 9,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 0.014829948615570743,
+        "p95_abs_K": 0.03588132207829631,
+        "p99_abs_K": 0.03588132207829631,
+        "max_abs_K": 0.03588132207829631,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.029647893726149732,
+          0.03588132207829631,
+          -0.03434135082491707,
+          0,
+          1.2003504991753289e-05,
+          1.725685280007383e-06
+        ],
+        "TB_reference_K": [
+          197.31895334892297,
+          236.53656036276013,
+          140.05827200764898,
+          260.90897420847017,
+          253.84288548094577,
+          241.7591854995089
+        ],
+        "TB_experiment_K": [
+          197.28930545519682,
+          236.57244168483842,
+          140.02393065682406,
+          260.90897420847017,
+          253.84289748445076,
+          241.75918722519418
+        ]
+      },
+      {
+        "mode": "S3",
+        "channel": 9,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 0.014829948945944693,
+        "p95_abs_K": 0.035924797423632526,
+        "p99_abs_K": 0.035924797423632526,
+        "max_abs_K": 0.035924797423632526,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.029647893726149732,
+          0.035924797423632526,
+          -0.034341350825116024,
+          0,
+          1.2004165739654127e-05,
+          2.008769797612331e-06
+        ],
+        "TB_reference_K": [
+          197.31895334892297,
+          236.71507200692255,
+          140.05827200808923,
+          272.3101486380523,
+          253.84865597841906,
+          262.65211397544374
+        ],
+        "TB_experiment_K": [
+          197.28930545519682,
+          236.7509968043462,
+          140.02393065726412,
+          272.3101486380523,
+          253.8486679825848,
+          262.65211598421354
+        ]
+      },
+      {
+        "mode": "S3",
+        "channel": 23,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 0.02114134844875082,
+        "p95_abs_K": 0.11941528675797031,
+        "p99_abs_K": 0.11941528675797031,
+        "max_abs_K": 0.11941528675797031,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.08569867259831199,
+          0.11941528675797031,
+          -0.042167859337268965,
+          0,
+          0.00011483756023267233,
+          2.7079434005372605e-05
+        ],
+        "TB_reference_K": [
+          154.8709756713314,
+          181.06262313470486,
+          102.77490100180759,
+          277.6993008916873,
+          251.0033739725635,
+          275.06581840372974
+        ],
+        "TB_experiment_K": [
+          154.78527699873308,
+          181.18203842146283,
+          102.73273314247032,
+          277.6993008916873,
+          251.00348881012374,
+          275.06584548316374
+        ]
+      },
+      {
+        "mode": "S3",
+        "channel": 23,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 0.021141348455813613,
+        "p95_abs_K": 0.1194156643371116,
+        "p99_abs_K": 0.1194156643371116,
+        "max_abs_K": 0.1194156643371116,
+        "worst_column": [
+          260,
+          34
+        ],
+        "signed_delta_K": [
+          -0.08569867259831199,
+          0.1194156643371116,
+          -0.042167859337268965,
+          0,
+          0.00011483757435826192,
+          2.711473962335731e-05
+        ],
+        "TB_reference_K": [
+          154.8709756713314,
+          181.06342060181112,
+          102.77490100180916,
+          277.746114018312,
+          251.00341722956261,
+          275.2676696900453
+        ],
+        "TB_experiment_K": [
+          154.78527699873308,
+          181.18283626614823,
+          102.73273314247189,
+          277.746114018312,
+          251.00353206713697,
+          275.2676968047849
+        ]
+      },
+      {
+        "mode": "MPH",
+        "channel": 9,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 0.0002447519078714322,
+        "p95_abs_K": 0.014498184720451945,
+        "p99_abs_K": 0.014498184720451945,
+        "max_abs_K": 0.014498184720451945,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          -0.014498184720451945,
+          -0.0004402586956757659,
+          -0.014362503635112489,
+          0,
+          -4.924512006709847e-05,
+          1.1332980136558035e-06
+        ],
+        "TB_reference_K": [
+          205.12375439653658,
+          251.9934771609612,
+          174.79512165822047,
+          260.90897420847017,
+          253.7016835683888,
+          241.75916584064035
+        ],
+        "TB_experiment_K": [
+          205.10925621181613,
+          251.99303690226552,
+          174.78075915458535,
+          260.90897420847017,
+          253.70163432326873,
+          241.75916697393836
+        ]
+      },
+      {
+        "mode": "MPH",
+        "channel": 9,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 0.0002469253048218434,
+        "p95_abs_K": 0.014498184720451945,
+        "p99_abs_K": 0.014498184720451945,
+        "max_abs_K": 0.014498184720451945,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          -0.014498184720451945,
+          -0.00044460470280682785,
+          -0.014362503635226176,
+          0,
+          -4.924590683685892e-05,
+          1.4613636949434294e-06
+        ],
+        "TB_reference_K": [
+          205.12375439653658,
+          252.19665207369195,
+          174.79512165898157,
+          272.3101486380523,
+          253.70739601460417,
+          262.6520925947534
+        ],
+        "TB_experiment_K": [
+          205.10925621181613,
+          252.19620746898914,
+          174.78075915534635,
+          272.3101486380523,
+          253.70734676869733,
+          262.6520940561171
+        ]
+      },
+      {
+        "mode": "MPH",
+        "channel": 23,
+        "polarization": "H",
+        "n": 6,
+        "median_abs_K": 0.006247185454682835,
+        "p95_abs_K": 0.03332815915592846,
+        "p99_abs_K": 0.03332815915592846,
+        "max_abs_K": 0.03332815915592846,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          -0.03332815915592846,
+          0.020096494493770933,
+          -0.01220517284045286,
+          0,
+          -0.0002891980689128104,
+          1.971271876755054e-05
+        ],
+        "TB_reference_K": [
+          159.3847511568905,
+          207.06083205014875,
+          117.64010106893647,
+          277.6993008916873,
+          250.19887913208055,
+          275.0655320726635
+        ],
+        "TB_experiment_K": [
+          159.35142299773457,
+          207.08092854464252,
+          117.62789589609602,
+          277.6993008916873,
+          250.19858993401164,
+          275.06555178538224
+        ]
+      },
+      {
+        "mode": "MPH",
+        "channel": 23,
+        "polarization": "V",
+        "n": 6,
+        "median_abs_K": 0.006247185472894046,
+        "p95_abs_K": 0.03332815915592846,
+        "p99_abs_K": 0.03332815915592846,
+        "max_abs_K": 0.03332815915592846,
+        "worst_column": [
+          268,
+          34
+        ],
+        "signed_delta_K": [
+          -0.03332815915592846,
+          0.020096573306744858,
+          -0.012205172840410228,
+          0,
+          -0.0002891981053778636,
+          1.9741283324492542e-05
+        ],
+        "TB_reference_K": [
+          159.3847511568905,
+          207.06165911554004,
+          117.64010106893848,
+          277.746114018312,
+          250.1989219975658,
+          275.267383009975
+        ],
+        "TB_experiment_K": [
+          159.35142299773457,
+          207.08175568884678,
+          117.62789589609807,
+          277.746114018312,
+          250.19863279946043,
+          275.2674027512583
+        ]
+      }
+    ],
+    "scope": "Six CH23-grid columns, three physics modes; channel sidebands averaged; no full-scene beam convolution or h validation",
+    "median_warm_speedup_vs_shared_optics": 1.6882454382449108,
+    "max_abs_channel_delta_K": 0.1194156643371116,
+    "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/optical_dd4_impact_20261017.mat"
+  },
+  "production_remains_paused": true,
+  "maximum_compute_processes": 12,
+  "limitations": "Native timings are paired warm calls on six CH23-grid columns; approximate errors are sampled, not scene-wide bounds.",
+  "worker_pool_reuse": {
+    "passed": true,
+    "workers": 2,
+    "same_pool_across_MPH_S3": true,
+    "reused_vs_fresh_raw_and_final_TB_bitwise": true,
+    "delta_TB_K": 0,
+    "worker_cwd_restored": true,
+    "reused_result": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/DOTLRT_TB_PREVIEW_20240113_1844_1150to1250_S3_20261017T100844514_tp6da41681_e431_4197_b430_f5642b68b941_8013796c2543.mat",
+    "fresh_result": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/results/DOTLRT_TB_PREVIEW_20240113_1844_1150to1250_S3_20261017T101008028_tpe41a392e_df92_4bfa_a6da_0edca4f5ee4c_0448afc51085.mat"
+  },
+  "native_scratch": {
+    "passed": true,
+    "all_eight_outputs_bitwise": true,
+    "delta_TB_K": 0,
+    "diagnostic_files_byte_identical": true,
+    "diagnostic_hashes": [
+      "61ae915923ab1bf024b7ee45d86ff5fc",
+      "955a411674a62c16de9ad4f9acb9f642",
+      "61ae915923ab1bf024b7ee45d86ff5fc",
+      "955a411674a62c16de9ad4f9acb9f642"
+    ],
+    "disk_seconds": 8.855649,
+    "memory_seconds": 7.873709,
+    "disk_reference_dir": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/scratch/tpba1d4fc6_06ea_4bbe_adb2_d29bdc725c0a"
+  }
+}

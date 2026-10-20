@@ -1,0 +1,19 @@
+{
+  "channel": 23,
+  "n_valid": 49185,
+  "no_ice_columns": 12053,
+  "mph_s3_same_effective_habits": 23495,
+  "same_habit_condition": "every active layer has MPH override 0 or equals the frozen S3 habit",
+  "reuse_requires_bitwise_RT_check": true,
+  "baseline_pixel_scheme_tasks": 147555,
+  "potential_saved_pixel_scheme_tasks": 35548,
+  "potential_saved_call_fraction": 0.24091355765646708,
+  "active_layers": 372784,
+  "bins_per_frequency_and_polarization": 6092022024,
+  "bin_percentiles": [
+    52.0,
+    7833.0,
+    39968.0,
+    39985.0
+  ]
+}

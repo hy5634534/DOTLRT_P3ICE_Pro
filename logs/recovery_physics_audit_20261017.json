@@ -1,0 +1,321 @@
+{
+  "status": "passed",
+  "snapshot": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/validated_v4_code_20261016T185505Z.tar.gz",
+  "checked": [
+    {
+      "path": "DOTLRT_FY3G_MWRI_Main_Ver8_batch_MPH.m",
+      "md5": "de20f350a284e813a875422436b01fdd"
+    },
+    {
+      "path": "functions/P3_PSD_reconstruct.m",
+      "md5": "ac4245e019b5c95f600453fd5f921e3f"
+    },
+    {
+      "path": "functions/p3_channel_routes.m",
+      "md5": "5342f3ec86ee9a84c133cfe8462b4bc0"
+    },
+    {
+      "path": "functions/p3_checkpoint.m",
+      "md5": "e0d2c69e69de110f537b6c9494151f62"
+    },
+    {
+      "path": "functions/p3_file_md5.m",
+      "md5": "4badde9b739f13bce4418afc83eff716"
+    },
+    {
+      "path": "functions/p3_finalize_channel.m",
+      "md5": "3a5059e5e5eb7fc385f1d77eb6084400"
+    },
+    {
+      "path": "functions/p3_finalize_selection.m",
+      "md5": "bc55fec1e03a74d248c640ad28e2932f"
+    },
+    {
+      "path": "functions/p3_hash_value.m",
+      "md5": "7f9e6db128a80572f735f2a3d1505ffa"
+    },
+    {
+      "path": "functions/p3_mph_worker_init.m",
+      "md5": "9c757c3504830d41d26612f5eac30208"
+    },
+    {
+      "path": "functions/p3_save_atomic.m",
+      "md5": "769b051ca744564b978070c307252e4d"
+    },
+    {
+      "path": "functions/p3_seg4_select_col.m",
+      "md5": "e295d6fb95af8d4fa8644fb5b801c872"
+    },
+    {
+      "path": "functions/p3_seg4_select_layer.m",
+      "md5": "b3eb0e60ec16abf35552185e55b6499d"
+    },
+    {
+      "path": "functions/p3_wrf_to_pixels.m",
+      "md5": "8f5683858eb6ec8582a66368f34fa996"
+    },
+    {
+      "path": "functions/vendor/DOTLRT_MWRI_beam_convolve.m",
+      "md5": "bc1dbabe3e0fab0055dbda3334830ca2"
+    },
+    {
+      "path": "functions/vendor/DOTLRT_atmosphere_inputs.m",
+      "md5": "501c61123fd18a20c1a2dad8c288273a"
+    },
+    {
+      "path": "functions/vendor/DOTLRT_to_FY3G_MWRI_TB.m",
+      "md5": "f84e2b576a4f913740e7b0ad54f798c6"
+    },
+    {
+      "path": "functions/vendor/FY3G_MWRI_to_DOTLRT_channel_index.m",
+      "md5": "f01f218e1e626d502c4606855e9bc8a4"
+    },
+    {
+      "path": "functions/vendor/WRFdata_quality_control.m",
+      "md5": "392f6eda2dec2633fc67354662772162"
+    },
+    {
+      "path": "functions/vendor/calcemis.m",
+      "md5": "8a7bbd841c9a4ebe07a8e0402a101e9d"
+    },
+    {
+      "path": "functions/vendor/fastem_6.m",
+      "md5": "d75798039c772dba9b42832e87a2be60"
+    },
+    {
+      "path": "mex/mex_matlab_fastem6.mexa64",
+      "md5": "815cc5e04b1dba331889e037c1a61c9f"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_L3.mexa64",
+      "md5": "51d8ab51513c7235228b602b93445be0"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_MPH.mexa64",
+      "md5": "f4800b243020d82d62de8a5ed6f9892b"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_MPH_LUT.mexa64",
+      "md5": "68ab023e6ce0b72de88f221e59d332cc"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_MPH_LUT_V2.mexa64",
+      "md5": "d8a4f1656427b35319fd09ccc16e0089"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_MPH_LUT_V3.mexa64",
+      "md5": "422c0b50992e343fc6ec37eb3abed199"
+    },
+    {
+      "path": "mex/mex_matlab_mrt_P3ICE_MPH_LUT_V4.mexa64",
+      "md5": "d97bdacb5682584265a0c7202167f5e2"
+    },
+    {
+      "path": "src/Dtb94.f90",
+      "md5": "b0d46b888b2c9a16238c7137ae99aed8"
+    },
+    {
+      "path": "src/GeoJacobian.f90",
+      "md5": "bcd9b3f90fca715ce364b51db92315ae"
+    },
+    {
+      "path": "src/GetProfile.f90",
+      "md5": "e3f7cfc54c0b27204ad2a93a9df301f3"
+    },
+    {
+      "path": "src/Hg_phmat.f90",
+      "md5": "242c370cf2859c4cb370433435d9a1c6"
+    },
+    {
+      "path": "src/InterpSR.f90",
+      "md5": "b4156dcd3b640449b120024401df03e7"
+    },
+    {
+      "path": "src/Jacobian.f90",
+      "md5": "33926315784eb2c7dab09ac99da612e7"
+    },
+    {
+      "path": "src/Mie_phase.f90",
+      "md5": "e8f517dfb9ab188b512827ab651d630c"
+    },
+    {
+      "path": "src/Mie_phase1.f90",
+      "md5": "ae5f044f84fde57fdc30460cd3b59470"
+    },
+    {
+      "path": "src/Mie_phase2.f90",
+      "md5": "025c639d3bce70e70bed7876e2a8bc90"
+    },
+    {
+      "path": "src/Opacity.f90",
+      "md5": "318fa9f4bc7626ef98187fe819b109d6"
+    },
+    {
+      "path": "src/RT_Jacobian.f90",
+      "md5": "28298823331f06d90339783fc07d851d"
+    },
+    {
+      "path": "src/ReadProfile.f90",
+      "md5": "c081fa78700039a2e2d5531819ceabc8"
+    },
+    {
+      "path": "src/Tb94.f90",
+      "md5": "454c668e46a46f08ecd84829e8d44c53"
+    },
+    {
+      "path": "src/absh2o.f90",
+      "md5": "c05a84fba7698e094a45e9cbf9d66f15"
+    },
+    {
+      "path": "src/absn2.f90",
+      "md5": "92cc0b7ed7b97366a2bf79a9c387351e"
+    },
+    {
+      "path": "src/bhmie.f",
+      "md5": "99dd690e8c4d7a090b85913e23641738"
+    },
+    {
+      "path": "src/calc_cristoffel_weights.f90",
+      "md5": "be1ff6db77094a34191056cbcffde417"
+    },
+    {
+      "path": "src/calc_fbw_temp_weight_scat.f90",
+      "md5": "2046154ce74581b091281c5653c0a8c4"
+    },
+    {
+      "path": "src/calc_mon_temp_weight_scat.f90",
+      "md5": "cec1e27192a7a39fc28d9056bb57f0c5"
+    },
+    {
+      "path": "src/calc_passband_freq.f90",
+      "md5": "34046d8d739e0fe3760e5a3b3bd7ee52"
+    },
+    {
+      "path": "src/calc_tot_ext.f90",
+      "md5": "a9c3484535f82fee51190cf8ab32d7f7"
+    },
+    {
+      "path": "src/calcprofile.f90",
+      "md5": "b6ba61b398acfe3384273f6be2ed3f48"
+    },
+    {
+      "path": "src/cld_ext_abs_g_Mie.f90",
+      "md5": "cac6ce74539c03a373aeb2d1f962fb45"
+    },
+    {
+      "path": "src/configure.f90",
+      "md5": "30eb76f5ac39eb9e46dec380b47fad92"
+    },
+    {
+      "path": "src/construct_surf.f90",
+      "md5": "b2da79f79ef40910fd1feb9b8a16edb2"
+    },
+    {
+      "path": "src/core95.f90",
+      "md5": "cfcec7395316e1fd9f2a04fdd0943043"
+    },
+    {
+      "path": "src/d3lec.f90",
+      "md5": "190ef95f7b0a532441b72c1bf96306c8"
+    },
+    {
+      "path": "src/do_tb_gvh94.f90",
+      "md5": "1950880dcff9e172d519b4494910f086"
+    },
+    {
+      "path": "src/freq_average.f90",
+      "md5": "0bff13c32744c1d98429f68a0c8d2b0e"
+    },
+    {
+      "path": "src/fresnel_refl.f90",
+      "md5": "d77fe74a436414b5dff55dfe4e553f96"
+    },
+    {
+      "path": "src/gaussj.f90",
+      "md5": "7ae2d32a953e81dd1f8b32fba6171022"
+    },
+    {
+      "path": "src/gaussq.f90",
+      "md5": "ef02d7c961a52e9669787d9ce4616c84"
+    },
+    {
+      "path": "src/get_instr_spec.f90",
+      "md5": "24bd4889a508f6702ebc460f3b25ead0"
+    },
+    {
+      "path": "src/hydro_master_derivatives.f90",
+      "md5": "cc3388495052d8f464b4b103945242b2"
+    },
+    {
+      "path": "src/hydrometeor_P3_psd.f90",
+      "md5": "cb772077c24879eb3f4fa33ccce35e23"
+    },
+    {
+      "path": "src/jacobi.f90",
+      "md5": "a4cc599b48ffd5fff2c5317500f4d70f"
+    },
+    {
+      "path": "src/kirchoff_ocean_refl.f90",
+      "md5": "3c9eb57456b2c6a3bc270e60c866883e"
+    },
+    {
+      "path": "src/mex_matlab_mrt.F",
+      "md5": "4d7a92ce2e39beef0703c213fa08ce9f"
+    },
+    {
+      "path": "src/mrt.f90",
+      "md5": "b05c96e4affe9bcf630db565fb394af6"
+    },
+    {
+      "path": "src/o2abs.f90",
+      "md5": "cf93a0695d9eed2d8f0c23a7195916be"
+    },
+    {
+      "path": "src/ocean_refl.f90",
+      "md5": "5bb62bb722d3b383585beaf80caed34c"
+    },
+    {
+      "path": "src/output.f90",
+      "md5": "269f9ef92b705023eccbae209c853225"
+    },
+    {
+      "path": "src/rd.f90",
+      "md5": "515dd4d035eef9a8063574a69ffb4851"
+    },
+    {
+      "path": "src/rf.f90",
+      "md5": "dd58db2b8bc7f4eddd89d350ca1e5b90"
+    },
+    {
+      "path": "src/softmie_lut.f90",
+      "md5": "25be0ef289eef1198584e9bce46d6760"
+    },
+    {
+      "path": "src/softmie_lut_v2.f90",
+      "md5": "56209b8a886fc9012f42c66383c3c863"
+    },
+    {
+      "path": "src/softmie_lut_v3.f90",
+      "md5": "7a5d039cf24e1483f375abed3984d3f6"
+    },
+    {
+      "path": "src/softmie_lut_v4.f90",
+      "md5": "768e019c585108857764ef5da680094f"
+    },
+    {
+      "path": "src/trap_integral.f90",
+      "md5": "1ac1befe27423af7517c1ac0752710f6"
+    },
+    {
+      "path": "src/variables.f90",
+      "md5": "af17beb9b8068cec48b8840b9d05617c"
+    }
+  ],
+  "resource_changes_only": [
+    "run_p3_scene.m",
+    "p3_resource_policy.m",
+    "tests/run_full_validation.m",
+    "tests/run_validation_study.py",
+    "tests/resume_validation_study.py"
+  ]
+}

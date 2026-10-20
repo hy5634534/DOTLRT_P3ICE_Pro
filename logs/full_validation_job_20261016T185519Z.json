@@ -1,0 +1,12 @@
+{
+  "pid": 9779,
+  "started_utc": "2026-10-16T18:55:19.438682+00:00",
+  "runner_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_runner_20261016T185519Z.log",
+  "args": [
+    "/home/public/anaconda3/bin/python3",
+    "-u",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/tests/run_validation_study.py",
+    "mex_matlab_mrt_P3ICE_MPH_LUT_V4"
+  ],
+  "main_md5": "de20f350a284e813a875422436b01fdd"
+}

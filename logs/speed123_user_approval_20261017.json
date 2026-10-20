@@ -1,0 +1,18 @@
+{
+  "user_request": "先完成1，2，3步骤的提速，最大容差可以放宽至0.2K",
+  "approved_steps": [
+    "share same-input H/V native calls",
+    "persist exact Mie tables; reuse equal physical scheme brightness",
+    "lookup at 176.31 and 190.31 GHz"
+  ],
+  "maximum_error_K": 0.2,
+  "median_error_K": 0.012,
+  "relaxed_frequency_GHz": [
+    176.31,
+    190.31
+  ],
+  "old_reference_tolerances_unchanged": true,
+  "maximum_workers": 12,
+  "production_remains_paused": true,
+  "recorded_utc": "2026-10-17T06:24:11.324280+00:00"
+}

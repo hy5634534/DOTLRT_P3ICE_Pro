@@ -1,0 +1,20 @@
+{
+  "status": "complete_exact_prep_optimization",
+  "backup": "archive/before_prep_opt_20261018T090558Z",
+  "production_remains_paused": true,
+  "test_workers_max": 12,
+  "precision_changes": false,
+  "regression": "results/prep_exact_optimization_tp6acd00aa_3be7_4337_bcc2_f446ef699a5f.json",
+  "manifest": "manifest_prepopt_20261018.csv",
+  "production_code_modified": [
+    "DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m",
+    "DOTLRT_FY3G_MWRI_Main_Ver8_batch_speed123.m",
+    "functions/p3_seg4_select_layer_cached.m"
+  ],
+  "new_runtime_helper": "functions/p3_collect_selection_rows.m",
+  "selection_outputs_bitwise": true,
+  "scene_max_delta_TB_K": 0,
+  "replay_RT_calls": 0,
+  "PSD_changes_deferred": "Measured PSD cost is small relative to habit selection; numeric checks already disabled",
+  "new_cache_identity": true
+}

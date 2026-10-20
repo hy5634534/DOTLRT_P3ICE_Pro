@@ -1,0 +1,43 @@
+{
+  "production_paused": true,
+  "worker_limit": 12,
+  "selector": {
+    "pid": 134991,
+    "workers": 8,
+    "log": "logs/selector_cached_fullscene_20261017.log",
+    "status": "passed"
+  },
+  "shared_optics": {
+    "pid": 141094,
+    "log": "logs/native_shared_optics_20261017.log",
+    "status": "passed"
+  },
+  "grid_cache": {
+    "pid": 144997,
+    "log": "logs/native_gridcache_optics_20261017.log",
+    "status": "passed"
+  },
+  "dd4_experiment": {
+    "pid": 67288,
+    "log": "logs/optics_dd4_impact_20261017_v2.log",
+    "production_adopted": true,
+    "status": "experiment_complete_then_user_approved_and_integrated",
+    "finalize_log": "logs/optics_dd4_impact_finalize_20261017.log"
+  },
+  "status": "approved_dd4_complete_production_paused",
+  "default_backend": "mex_matlab_mrt_P3ICE_MPH_FAST_DD4_V1",
+  "summary": "results/dd4_adoption_20261017.json",
+  "dd4_experiment_adopted": true,
+  "dd4_user_approved": true,
+  "dd4_combined": {
+    "pid": 147024,
+    "log": "logs/approved_dd4_adoption_20261017.log",
+    "status": "native_public_integration_and_replay_passed",
+    "compute_processes": 1,
+    "candidate_md5": "050ac71048c1477e953128ede6602388"
+  },
+  "historical_optimization_summary": "results/optimization_20261017/summary.json",
+  "adoption_report": "results/dd4_adoption_20261017.json",
+  "all_channel_extension_report": "results/all_channels_integration_20261017.json",
+  "all_channel_extension_status": "complete_production_paused"
+}

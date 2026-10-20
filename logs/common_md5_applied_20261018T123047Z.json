@@ -1,0 +1,38 @@
+{
+  "status": "applied_and_verified",
+  "completed_utc": "2026-10-18T12:35:06.393238+00:00",
+  "approval": "允许，统一修复公共 MD5 函数",
+  "approved_frozen_file": "functions/p3_file_md5.m",
+  "backup": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/before_common_md5_fix_20261018T123047Z",
+  "original_public_md5": "9fbdc31d4bfcd50ec18d5411242d480d",
+  "workers": 32,
+  "worker_configuration_changed": false,
+  "main_edited": false,
+  "numerical_algorithm_changed": false,
+  "production_started_or_resumed": false,
+  "tests": {
+    "test_file_md5_inprocess": "passed; public/internal APIs and RT cellfun with shell disabled",
+    "test_cache_checkpoint": "passed"
+  },
+  "exit_code": 0,
+  "test_log": "/tmp/fy3g_common_md5_applied_20261018.log",
+  "remaining_issue": "Secondary internal-field error not checked under the original full-scene workload",
+  "files": [
+    {
+      "path": "functions/p3_file_md5.m",
+      "md5": "ca936255e77a9cbfaa34f786a37a6706"
+    },
+    {
+      "path": "functions/p3_file_md5_inprocess.m",
+      "md5": "8932ddabecb584351eb1394e4001f05f"
+    },
+    {
+      "path": "tests/test_file_md5_inprocess.m",
+      "md5": "6f32c04f2ab15d05991a6dae4f8d9a05"
+    },
+    {
+      "path": "README.md",
+      "md5": "294425c793c91814897738fe23239e8c"
+    }
+  ]
+}

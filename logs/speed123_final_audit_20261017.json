@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "retained_prior_files_unchanged": 190,
+  "manifest_files_verified": 229,
+  "old_paused_pids": {
+    "9779": "T",
+    "9781": "T",
+    "141171": "T"
+  },
+  "old_CH23_prep_unchanged": true,
+  "report_digests_verified": true,
+  "public_guards_passed": true,
+  "production_remains_paused": true
+}

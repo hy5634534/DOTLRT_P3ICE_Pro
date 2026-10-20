@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "directory": "archive/retired_entrypoints_20261018T112057Z",
+  "files": [
+    {
+      "name": "DOTLRT_FY3G_MWRI_Main_Ver8_batch_MPH.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/DOTLRT_FY3G_MWRI_Main_Ver8_batch_MPH.m",
+      "md5": "de20f350a284e813a875422436b01fdd"
+    },
+    {
+      "name": "DOTLRT_FY3G_MWRI_Main_Ver8_batch_MPH_fast.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/DOTLRT_FY3G_MWRI_Main_Ver8_batch_MPH_fast.m",
+      "md5": "77fba8fb665117b13130bd1471ad09a9"
+    },
+    {
+      "name": "DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m",
+      "md5": "a755aff49463e0175564733c337ab632"
+    },
+    {
+      "name": "run_p3_scene.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/run_p3_scene.m",
+      "md5": "d68f9415009fb912c65fe504aa699527"
+    },
+    {
+      "name": "run_p3_scene_all.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/run_p3_scene_all.m",
+      "md5": "2be9a3b477191ccc8d3e0446d7604682"
+    },
+    {
+      "name": "run_p3_scene_fast.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/run_p3_scene_fast.m",
+      "md5": "e64d5d4e4a76dd0d658a3d5050ec706c"
+    },
+    {
+      "name": "run_p3_scene_frozen.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/run_p3_scene_frozen.m",
+      "md5": "4dc4c20f9f56e1707e369c2c05cc8ee4"
+    },
+    {
+      "name": "run_p3_scene_speed123.m",
+      "path": "archive/retired_entrypoints_20261018T112057Z/run_p3_scene_speed123.m",
+      "md5": "1903ae4643f2489e953c544238b19a05"
+    }
+  ],
+  "current_main": "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+  "current_main_md5_at_rename": "21fa8af42df5d04d7a571c3c81cd5a6d"
+}

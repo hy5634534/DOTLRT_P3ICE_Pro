@@ -1,0 +1,10 @@
+{
+  "frozen_files_unchanged": 77,
+  "old_CH23_prep_unchanged": true,
+  "executable_source_changes": "exactly two optical dd parameters: 2e-6 to 4e-6; dmin unchanged",
+  "grid_cache_covered_coordinates_bitwise": 1220127,
+  "baseline_check": "passed; L3=154.899716818, MPH fallback bitwise",
+  "inherited_build_sources_bitwise": 38,
+  "build_flags_unchanged": true,
+  "new_binary_md5": "050ac71048c1477e953128ede6602388"
+}

@@ -1,0 +1,16 @@
+{
+  "pid": 141171,
+  "args": [
+    "/home/public/anaconda3/bin/python3",
+    "-u",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/tests/resume_validation_study.py",
+    "--job",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_job_20261016T185519Z.json",
+    "--wait-for-prep",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/data/p3_main_mph_prep_g1_5cb59a0495ba492e5e64cb7b202a7025.mat",
+    "--record",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/validation_recovery_12_20261017.json"
+  ],
+  "log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/recovery_supervisor_12_20261017.log",
+  "num_workers": 12
+}

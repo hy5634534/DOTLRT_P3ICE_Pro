@@ -1,0 +1,11 @@
+{
+  "status": "paused_by_user",
+  "phase": "radiative_transfer",
+  "matlab_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/full_validation_20261016T185519Z_1ccd353b.log",
+  "backend": "mex_matlab_mrt_P3ICE_MPH_LUT_V4",
+  "started_utc": "2026-10-16T18:55:19.597633+00:00",
+  "recovery_pending": true,
+  "recovery_record": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/logs/validation_recovery_12_20261017.json",
+  "worker_limit_requested": 12,
+  "paused_utc": "2026-10-17T01:02:42.684124+00:00"
+}

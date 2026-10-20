@@ -1,0 +1,89 @@
+{
+  "status": "complete_small_sample_validation",
+  "project": "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2",
+  "backup": "/home/heym/backups/FY3G/v2_rt_optimization_20261019T054508Z",
+  "approved": {
+    "extended_read_modify_small_sample": true,
+    "compile_candidates": [
+      "mex_matlab_mrt_P3ICE_TBONLY_DD4_V2_1",
+      "mex_matlab_mrt_P3ICE_TBONLY_DD8_V2_1"
+    ],
+    "max_workers": 12,
+    "whole_scene": false,
+    "change_defaults": false
+  },
+  "defaults": {
+    "rt_profile": "reference",
+    "rt_num_streams": 8,
+    "optical_dd_um": 4,
+    "changed": false
+  },
+  "fixture": "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_fixture_tpe212e590_78d3_49b8_ac40_5bcb148be144.mat",
+  "completed_stages": [
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_stage1_tp47a72891_7fb6_47ee_b3ce_67c9cedf939d.json",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_stage2_tp44b5acb0_19ab_4a98_8250_0e34f30514cf.json",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_stage3_tp528a811e_6c71_47a2_bdeb_3e1e9067ae32.json"
+  ],
+  "stage3_log": "/tmp/fy3g_v2_rt_stage3.log",
+  "remaining": [],
+  "workers_started": 0,
+  "whole_scene_started": false,
+  "original_project_modified": false,
+  "residuals": [
+    "Small-sample timing and brightness differences are not full-scene runtime or error bounds; no new real-scene/full-scene/h validation",
+    "Candidate S1/S3 modes not benchmarked",
+    "Inherited README section 4 still has an original-project example command; use the V2 main path in this handoff; unrelated historical example unchanged"
+  ],
+  "summary": "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_summary_tp7ed8c88b_4866_4535_a35f_eb8d24546aa6.json",
+  "entry_log": "/tmp/fy3g_v2_rt_entry.log",
+  "preferred_candidate": {
+    "rt_profile": "tb_only_dd8",
+    "rt_num_streams": 8,
+    "adopted": false,
+    "sample_max_channel_delta_K": 0.06325269492316465,
+    "sample_native_speedup": 1.958372244953449
+  },
+  "entry_reports": [
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_entry_tp36565f8c_2d99_4505_98e9_f355e06e2a62.json",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_entry_tpe10061f2_8af3_4602_b5cc_4ac85c1ad734.json"
+  ],
+  "cache_report": "/home/heym/project/FY3G/DOTLRT_P3ICE_IntegratedV2/results/rt_optimization_cache_tp17d49cd8_7608_4610_a0c0_fdc8106ddbea.json",
+  "modified_and_added_files": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m": "340970d44b2874c8d48387e3786e29c6",
+    "functions/p3_cached_brightness.m": "4b872f04708297024adcc6e3d7fb260a",
+    "functions/p3_rt_native.m": "1493f5d2b404fdd056f2d8d62992db86",
+    "functions/p3_rt_optimization_policy.m": "3c722f07f14c6971c7a30b9bc3c0b214",
+    "README.md": "5676d2ff74b9a17b3a8e9990bc04860a",
+    "tests/prepare_rt_optimization.py": "9d48fc26d3158608d2e59bbfe0e4b527",
+    "tests/build_rt_optimization.m": "40eea6e9b3c009989056701762cbe02b",
+    "tests/test_rt_optimization_fixture.m": "d4281cb448575ec0c5abeba97ed1017f",
+    "tests/test_rt_optimization_pilot.m": "f35ededce6438dc48d9817324fa84bdc",
+    "tests/test_rt_optimization.m": "d3ef994dd3d112b76c23a9b07740bf1a",
+    "tests/test_rt_optimization_entry.m": "bb3fc55ecb4d128bcc4bf7a85120f710",
+    "tests/summarize_rt_optimization.m": "f8de27928b8e15ac9e1c53c66d2ea197",
+    "tests/test_rt_optimization_cache.m": "93a8b9a2fa45c56a0ea1471d89f62d81"
+  },
+  "default_adopted": false,
+  "verification": {
+    "default_fixture_max_delta_K": 0,
+    "candidate_entry_max_replay_delta_K": 0,
+    "candidate_entry_configurations": 3,
+    "complete_results_reused": true,
+    "real_resume_rows_per_case": 1,
+    "cache_helper_replay_max_K": 0,
+    "kernel_and_stream_cache_separation": true,
+    "inherited_numeric_sources_unchanged": 39,
+    "staged_source_files_verified": 78,
+    "existing_mex_overwritten": false,
+    "workers_started": 0,
+    "whole_scene_started": false,
+    "commands": {
+      "paired_stage_1_2_3": "test_rt_optimization(fixture,stage)",
+      "entry_combinations": "test_rt_optimization_entry(fixture)",
+      "cache_helper": "test_rt_optimization_cache(fixture)"
+    },
+    "scope": "MPH; three real ocean columns; 60 layers; 26 channels; actual polarizations and sideband means; no beam convolution"
+  },
+  "validation_note": "The final edit to p3_cached_brightness only removed the unused local kernel assignment left by extraction; the focused cache replay/separation test ran afterwards. Main entry checks ran before this non-numerical cleanup; native MEX and routing code unchanged.",
+  "test_harness_correction": "Initial focused cache test failed because HG fixture stores a single placeholder P3 array; indexing corrected to the same min-index rule as main. Retry passed; no numerical-code change for this correction. Final audit normalized MATLAB singleton-struct JSON before completing."
+}

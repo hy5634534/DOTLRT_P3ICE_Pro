@@ -1,0 +1,42 @@
+# DOTLRT_P3ICE Level 2 构建/运行命令存档 (2026-10-14)
+#
+# 1. habit LUT 预处理 (MATLAB):
+#    matlab -nodisplay -nosplash -batch "addpath('/home/heym/project/FY3G/DOTLRT_P3ICE/diagnostics'); p3_build_habit_lut()"
+#    输入(只读): /home/heym/project/FY3G/DOTLRT_SSD_beta/matlab/data/input/{EvansSnowAggregate_Id1,IconGraupel_Id29, IceSphere_Id24}/*.mat
+#    输出: /home/heym/project/FY3G/DOTLRT_P3ICE/data/habit_lut.mat (40x47x2)
+#
+# 2. Level 2 mex 编译 (新文件名, 不覆盖 Level 1 mex):
+mex -compatibleArrayDims -output /home/heym/project/FY3G/DOTLRT_P3ICE/mex/mex_matlab_mrt_P3ICE_L2 mex_matlab_mrt.F variables.f90 Mie_phase.f90 mrt.f90 absh2o.f90 absn2.f90 calc_fbw_temp_weight_scat.f90 calc_mon_temp_weight_scat.f90 calc_passband_freq.f90 calc_tot_ext.f90 calcprofile.f90 cld_ext_abs_g_Mie.f90 configure.f90 core95.f90 d3lec.f90 do_tb_gvh94.f90 fresnel_refl.f90 gaussj.f90 get_instr_spec.f90 hydro_master_derivatives.f90 jacobi.f90 kirchoff_ocean_refl.f90 o2abs.f90 ocean_refl.f90 output.f90 rd.f90 rf.f90 trap_integral.f90 Dtb94.f90 GeoJacobian.f90 Hg_phmat.f90 Jacobian.f90 RT_Jacobian.f90 GetProfile.f90 Tb94.f90 gaussq.f90 hydrometeor_P3_psd.f90 bhmie.f
+#    (cwd = DOTLRT_P3ICE/src)
+#    Level 2 mex md5: 0a7ec95858464143b3353ebdfabc8136 (v2, habit 截面权重修正)
+#
+# 3. 测试驱动:
+#    matlab -nodisplay -nosplash -batch "run('/home/heym/project/FY3G/DOTLRT_P3ICE/diagnostics/run_P3ICE_level2_test.m')"
+#
+# 配置 (固定, 可审计):
+#   未凇附段 habit : EvansSnowAggregate_Id1 (SSD v1.1.0, Aggregates/Pristine, Dmax 0.032-11.76 mm, 35 档)
+#   部分凇附段 habit: IconGraupel_Id29 (SSD v1.1.0, Aggregates/Rimed, Dmax 0.170-6.66 mm, 35->32 档质量变体等权平均)
+#   小冰/完全凇附段  : 等质量软球 Mie (rho=900 / cgp*D^3, MG 介电) — Level 1 同款
+#   通道: 89, 165.5, 176.31, 179.91, 181.31 GHz (183.31±2.0/±3.4/±7.0 边带中心; 线心不作散射判断通道)
+#   温度: [190,230,270] K 线性插值, 端点钳位(无外推), 钳位打标
+#   粒径: habit 覆盖内 log10(Dmax) 线性插值; 覆盖外回退软球 Mie, 层回退质量占比>2% 打标
+#   质量重归一化: r=I_P3_cov/I_habit_cov (仅 habit 覆盖区), |r-1|>0.2 打标; m_habit=917*pi/6*Dveq^3
+#   回归矩阵: flag_p3_psd=0 与原 mex 逐位一致; flag=1+habit=0 与 Level 1 mex 逐位一致
+#   工程隔离: 原项目/原 mex/共享 SSD 数据只读; 全部产物在 DOTLRT_P3ICE
+
+# ================= DOTLRT_P3ICE Level 3 附加 (2026-10-15) =================
+# 4. L3 habit LUT (4 habit + g 前向修正) 预处理:
+#    matlab -batch "addpath('.../diagnostics'); p3_build_habit_lut_L3()"
+#    -> data/habit_lut_L3.mat (habit_lut 40x47x4, gcorr_lut 40x15x4, meta 含 g 修正参数 theta_cut=2deg/nfit=3)
+# 5. 外置习性选择映射表:
+#    matlab -batch "addpath('.../diagnostics'); p3_make_habit_selection_map()"
+#    -> data/habit_selection_map_L3.mat + .txt (v1.0)
+# 6. Level 3 mex 编译 (新文件名, L1/L2 mex 不动):
+mex -compatibleArrayDims -output /home/heym/project/FY3G/DOTLRT_P3ICE/mex/mex_matlab_mrt_P3ICE_L3 mex_matlab_mrt.F variables.f90 Mie_phase.f90 mrt.f90 absh2o.f90 absn2.f90 calc_fbw_temp_weight_scat.f90 calc_mon_temp_weight_scat.f90 calc_passband_freq.f90 calc_tot_ext.f90 calcprofile.f90 cld_ext_abs_g_Mie.f90 configure.f90 core95.f90 d3lec.f90 do_tb_gvh94.f90 fresnel_refl.f90 gaussj.f90 get_instr_spec.f90 hydro_master_derivatives.f90 jacobi.f90 kirchoff_ocean_refl.f90 o2abs.f90 ocean_refl.f90 output.f90 rd.f90 rf.f90 trap_integral.f90 Dtb94.f90 GeoJacobian.f90 Hg_phmat.f90 Jacobian.f90 RT_Jacobian.f90 GetProfile.f90 Tb94.f90 gaussq.f90 hydrometeor_P3_psd.f90 bhmie.f
+#    Level 3 mex md5: 5276a7c63616a58809935e057d762782
+# 7. 测试驱动:
+#    matlab -batch "run('.../run_P3ICE_level3_test.m')"
+#    回归矩阵: flag=0 vs 原 mex 逐位; habit=0 vs L1 逐位; L3 全关 vs L2 逐位
+#    TB: A原 B L1 C L2 D L3sel E L3sel+gf F L3sel+ens G 全开
+# 开关语义: flag_p3_psd=0 原实现; =1+habit=0 L1; =1+habit=1+sel=0 L2; +sel=1 L3 选择
+#           +gf=1 g 前向修正; +ens=1 多习性集合 (权重外置于映射表)

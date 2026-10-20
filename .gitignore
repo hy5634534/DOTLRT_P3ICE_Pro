@@ -1,0 +1,25 @@
+# 备份文件
+*.bak
+*.bak_*
+# 运行缓存与临时目录
+scratch/
+data/scene_work/
+data/scene_checkpoints/
+data/p3_main_mph_blocks/
+data/wrf_txt/
+# 大数据资产（冻结/可再生，磁盘保留，不入库）
+data/*.mat
+# 结果数据（保留 JSON 报告记录）
+results/*.mat
+results/**/*.mat
+results/scenes/
+# 运行日志（保留状态 JSON）
+logs/*.log
+# Python 缓存
+__pycache__/
+*.pyc
+# Pro 特有
+data/arts34_sources_v1/
+tests/habit34_scene_fixture_v1.mat
+tests/habit34_scene_artifacts/
+tests/tb_only_artifacts/

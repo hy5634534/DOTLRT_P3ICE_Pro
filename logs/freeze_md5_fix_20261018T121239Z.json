@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-10-18T12:17:30.078096+00:00",
+  "backup": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/before_freeze_md5_fix_20261018T121239Z",
+  "workers": 32,
+  "worker_configuration_unchanged": true,
+  "main_edit_only_freeze_checksum_call": true,
+  "hash_method": "Java DigestInputStream, MD5, 1 MiB chunks; no shell",
+  "tests": {
+    "test_write_md5_sidecar": "passed",
+    "test_cache_checkpoint": "passed"
+  },
+  "test_exit_code": 0,
+  "test_log": "/tmp/fy3g_freeze_md5_tests_20261018_java.log",
+  "prior_failed_logs": [
+    "/tmp/fy3g_freeze_md5_tests_20261018.log",
+    "/tmp/fy3g_freeze_md5_tests_20261018_v2.log"
+  ],
+  "prior_approach_failure": "MATLAB fread/ferror EOF handling; stopped after two failures and changed to Java stream",
+  "production_started_or_resumed": false,
+  "numerical_algorithm_changed": false,
+  "existing_frozen_assets_or_results_modified": false,
+  "remaining_issue": "The secondary internal-field error has not been checked under the original full-scene workload.",
+  "cache_note": "Source content identity changes can cause new prep/checkpoint identities; existing caches are preserved.",
+  "files": [
+    {
+      "path": "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+      "md5": "5b38b49f473da8e05f2497a9d60d2799",
+      "size_bytes": 54929
+    },
+    {
+      "path": "README.md",
+      "md5": "df917b59071086c3689736a9bb682237",
+      "size_bytes": 46698
+    },
+    {
+      "path": "functions/p3_write_md5_sidecar.m",
+      "md5": "08907e59e6e89de88fbfbc3a779451f3",
+      "size_bytes": 1898
+    },
+    {
+      "path": "tests/test_write_md5_sidecar.m",
+      "md5": "14ec7a4680554cf2cc09b7a09a24e26d",
+      "size_bytes": 2392
+    }
+  ]
+}

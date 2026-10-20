@@ -1,0 +1,58 @@
+# 非同步区域中心柱诊断基线 v1 冻结清单 (2026-10-15)
+# 状态: 冻结。本基线为"非同步区域中心柱诊断", 不作为总体性能或 habit 优劣证据。
+
+[配置]
+fixed = L3 D (PSD方案A, 原habit映射/权重, g修正关, ensemble关); l3f=[1 0 0 0]
+orbit=407; nstr=8; nsang=9; nz=60; scf=0; 噪声关
+LUT = p2 (habit_lut_p2.mat) 统一使用; 哨兵复现用 v1 基线值对照
+频率 = 边带中心近似 (89 / 164.75+166.25), 未叠加带宽积分
+场景 = snow_sea/20240113_1844_1150to1250; HDF 线 1151:1250; WRF P3 18:30 (mp=50)
+
+[区域与掩码]
+S1 组: fov 255:275 x 线 36:40 (21x5=105 柱), 通道 89V, S1 真实定位/天顶角
+S2 组: fov 258:278 x 线 32:36 (21x5=105 柱), 通道 165.5±0.75V 两边带, S2 真实定位/天顶角
+掩码规则: raw∈valid_range[-32766,32766] 且 QA_Scan_Flag=0 且 WRF域内线性无NaN (无兜底); SatFlag=20 不掩码
+结果: 有效 105/105 + 105/105; 无效 0; 重试 0; 失败 0
+逐像元时间差 dt_wrf_min ∈ [+47.66, +47.88] (已入 CSV)
+
+[哨兵]
+哨兵A/C (只读): 全幅/切片索引一致、raw定标一致 (<1e-9); 中心观测 89V=241.680, 165.5V=248.250
+哨兵B (4 RT, 单列): 89V 中心=127.855882 (基线 127.855881836534, Δ=-2.1e-13);
+  165.5V 中心=154.899717 (基线 154.899716818476, Δ=+1.7e-13) -> 机器精度复现
+
+[统计口径 (更正后, results/p3_region_xstat.csv + p3_region_stats_corrected.csv)]
+低温阈值 = prctile(obs_TB,25), 观测TB<=阈值全部计入 (并列处理); 本批并列像元 0
+89V:   阈值 252.94 K, 低温区 26, 强偏差(|O-B|>20K) 65; 四格 21/5/44/35;
+  P(强偏差|低温区)=21/26=0.808; P(低温区|强偏差)=21/65=0.323
+165.5V: 阈值 238.29 K, 低温区 26, 强偏差 75; 四格 24/2/51/28;
+  P(强偏差|低温区)=24/26=0.923; P(低温区|强偏差)=24/75=0.320
+(更正说明: 此前报告 81%/92% 表头为"强偏差柱中位于低温区占比", 实算 P(强偏差|低温区);
+ 正确表头 P(低温区|强偏差)=32%/32%。旧 p3_region_stats.csv 保留, 表头错误已标。)
+
+[输入 hash]
+obschain_cache_v1.mat d56f80f3a100766d7eb1d7aa5644e353
+/tmp/abcd_inputs.mat    f4f2596506a69aecddb64b189e573475
+HDF (FY3G_MWRI-_ORBA_L1_20240113_1844_7000M_V1.HDF) 8103c2e1dc525d83b87392e8dd1164e5
+p3_psd_branch_audit.mat 767c483ce9d79890afdb79b5121ebc90
+fastem_5.mat           cffb2fa8a495ea84758b5c3a2340bb9b
+habit_lut_p2.mat       70d0236805d6a83d94fd881a9f6c93a3
+habit_lut_L3.mat (v1, 对照) 79127b398d3b8288b541cf89189bcdae
+P3 wrfout (18:30)      7dc0e809e103753251cb054df2b1e989
+
+[脚本与结果 hash]
+p3_region_run.m  f8950ece847dcb07300b7faaf6b9a30c
+p3_region_post.m 2dec22cc2ba225ad4d88051c390256b6 (表头已更正; 冻结时未重跑)
+p3_region_xstat.m 0bd8dc476cf2c0e118e268e4e9565f91
+p3_region_run.csv 37520cbb2961c6a6035e1481e20f460d
+p3_region_run.mat 5e1c0733e2e88fd50d4d518e333301f7
+p3_region_stats.csv 8f54627da4e606c045e1c40d083bc5a3 (旧表头, 保留, frac 列标注失效)
+p3_region_stats_corrected.csv cc4caa40ab1939076085dee5a965a8eb
+p3_region_xstat.csv 3016256d9619f8959830a5d702ec016b
+p3_region_89V_map.png  fb3fa9eaf95ecf54652c2c700fd35db7
+p3_region_165V_map.png 55b539d02f2bc56bf5cb39f833d872ad
+
+[旧错误结果失效范围 (保留不删除)]
+p3_obschain_s1_match.csv: obs_TB/OminusB 列 (70 行) 无效 (S1BT 未切片)
+p3_obschain_qc_valid.csv: ch1-10 行 (70) 的 obs/O-B 无效
+P3_valid_pairing_baseline.md §6 89V 行; P3_channel_match_bandwidth.md §2 举例与 §4 89V/89H 范围
+p3_region_stats.csv: frac_OBgt20_in_obscold 列名错误 (数值为 P(强偏差|低温区))

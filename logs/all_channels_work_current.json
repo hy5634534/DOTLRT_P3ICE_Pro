@@ -1,0 +1,22 @@
+{
+  "status": "complete_production_paused",
+  "backup": "DOTLRT_P3ICE_Integrated/archive/before_all_channels_20261017T031211Z",
+  "low_frequency_source": "/home/heym/project/FY3G/DOTLRT_forward_model/mex_matlab_mrt_Ver2.mexa64",
+  "low_frequency_binary_md5": "1fad96182e2002a336165dc61a80f835",
+  "low_phase_matrix": 0,
+  "production_remains_paused": true,
+  "workers_max": 12,
+  "native_frequency_reports_done": 17,
+  "native_frequency_reports_total": 17,
+  "low_HG_cases_passed": 16,
+  "low_HG_max_delta_K": 0,
+  "workers_active_test_pool": 0,
+  "scene_log": "logs/all_channel_scene_20261017_v2.log",
+  "report": "results/all_channels_integration_20261017.json",
+  "scene_reference": "passed",
+  "scene_default": "passed",
+  "histogram_reader": "passed",
+  "final_audit": "logs/all_channels_final_audit_20261017.json",
+  "public_entry_guards": "passed",
+  "legacy_fast_entry_guards": "passed"
+}

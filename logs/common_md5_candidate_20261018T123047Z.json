@@ -1,0 +1,20 @@
+{
+  "status": "candidate_verified_pending_frozen_helper_approval",
+  "backup": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/before_common_md5_fix_20261018T123047Z",
+  "proposal": "/home/heym/project/FY3G/DOTLRT_P3ICE_Integrated/archive/before_common_md5_fix_20261018T123047Z/common_md5_proposed.patch",
+  "public_helper_unchanged": true,
+  "public_helper_md5": "9fbdc31d4bfcd50ec18d5411242d480d",
+  "candidate": "functions/p3_file_md5_inprocess.m",
+  "candidate_md5": "8932ddabecb584351eb1394e4001f05f",
+  "tests": {
+    "test_file_md5_inprocess": "passed; includes RT cellfun pattern with system disabled",
+    "test_write_md5_sidecar": "passed"
+  },
+  "exit_code": 0,
+  "test_log": "/tmp/fy3g_common_md5_candidate_20261018.log",
+  "main_edited": false,
+  "production_started_or_resumed": false,
+  "worker_configuration_changed": false,
+  "workers": 32,
+  "reason_for_approval": "AGENTS.md section 8 requires permission to modify frozen code; proposed public-helper interface remains unchanged"
+}

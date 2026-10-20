@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "deleted_files": 812,
+  "deleted_bytes": 36581912,
+  "deleted_by_reason": {
+    "root_native_diagnostic": 3,
+    "python_bytecode": 8,
+    "unreferenced_historical_log": 53,
+    "unreferenced_reproducible_scratch": 729,
+    "unreferenced_historical_preview": 6,
+    "byte_identical_redundant_backup": 13
+  },
+  "empty_directories_removed_at_cleanup": 167,
+  "deleted_file_list": "logs/cleanup_deleted_20261018T113715499223Z.csv",
+  "deletion_stage_report": "logs/cleanup_20261018T113715499223Z.json",
+  "recovery_archive_outside_project": "/tmp/fy3g_cleanup_deleted_20261018T113715499223Z.tar.gz",
+  "preserved": {
+    "runtime_entries": 242,
+    "mie_cache_files": 38,
+    "mie_cache_bytes": 9307873368,
+    "data_inputs_preprocessing_and_checkpoints": true,
+    "frozen_products": true,
+    "current_reference_results": true,
+    "unique_source_snapshots_and_test_adapters": true,
+    "pause_state_and_process_dependencies": true
+  },
+  "validation": {
+    "entry_path_tests": 4,
+    "all_26_channel_h_comparison_io": true,
+    "frozen_baseline": true,
+    "guard_groups": 3,
+    "rt_batch_assembly": true,
+    "main_and_non_document_runtime_hashes_unchanged": true,
+    "actual_workers_started": 0,
+    "whole_scene_started": false,
+    "mex_compiled": false
+  },
+  "validation_logs": [
+    "/tmp/fy3g_cleanup_test_paths_20261018.log",
+    "/tmp/fy3g_cleanup_test_h_io_20261018.log",
+    "/tmp/fy3g_cleanup_test_matlab_20261018.log"
+  ],
+  "paused_process_states": {
+    "9779": "Ts",
+    "9781": "Tl",
+    "141171": "Ts"
+  },
+  "manifest": "manifest_cleanup_20261018.csv",
+  "limitations": "No full-scene accuracy validation; retained uncertain/frozen dependencies. Cleanup does not change physics, numerical code or thresholds."
+}

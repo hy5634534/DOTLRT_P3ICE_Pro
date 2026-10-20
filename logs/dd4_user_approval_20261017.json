@@ -1,0 +1,21 @@
+{
+  "status": "approved_pending_combined_regression",
+  "user_answer": "允许采用 4 μm（可在文字中指定方案或误差阈值）",
+  "approval_scope": {
+    "optical_dd_um": 4,
+    "modes": [
+      "MPH",
+      "S1",
+      "S3"
+    ],
+    "selection_dd_um": 2,
+    "selection_refinement_dd_um": 0.5,
+    "additional_error_ceiling": null
+  },
+  "production_remains_paused": true,
+  "workers_max": 12,
+  "impact_report": "results/optical_dd4_impact_20261017.mat",
+  "candidate": "mex_matlab_mrt_P3ICE_MPH_FAST_DD4_V1",
+  "backup": "archive/before_dd4_adoption_20261017T023325Z",
+  "recorded_utc": "20261017T023325Z"
+}

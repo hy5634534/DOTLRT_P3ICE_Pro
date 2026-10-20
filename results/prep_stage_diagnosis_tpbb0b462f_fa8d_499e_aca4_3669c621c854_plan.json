@@ -1,0 +1,85 @@
+{
+  "status": "diagnosis_complete_no_optimization_applied",
+  "profile_report": "results/prep_stage_diagnosis_tpbb0b462f_fa8d_499e_aca4_3669c621c854.json",
+  "entry_investigated": "DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m",
+  "source_hashes": [
+    "DOTLRT_FY3G_MWRI_Main_Ver8_batch_all_channels.m",
+    "functions/P3_PSD_reconstruct.m",
+    "functions/p3_seg4_select_col_cached.m",
+    "functions/p3_seg4_select_layer_cached.m",
+    "db4001ddc7870cc48e78ae6af7ec8e66",
+    "ac4245e019b5c95f600453fd5f921e3f",
+    "790bc7a14fcea459d341b9afdd83648f",
+    "a5467524b8aeeaebddd5bea0c50802d2"
+  ],
+  "stage_medians_seconds": [
+    {
+      "column": [
+        268,
+        34
+      ],
+      "active_ice_layers": 25,
+      "selected_rows": 25,
+      "psd_seconds": 0.0042109999999999995,
+      "selection_seconds": 0.7311274999999999,
+      "table_to_rows_seconds": 0.002432
+    },
+    {
+      "column": [
+        260,
+        34
+      ],
+      "active_ice_layers": 18,
+      "selected_rows": 18,
+      "psd_seconds": 0.023030000000000002,
+      "selection_seconds": 0.4488295,
+      "table_to_rows_seconds": 0.0022825
+    },
+    {
+      "column": [
+        1,
+        34
+      ],
+      "active_ice_layers": 0,
+      "selected_rows": 0,
+      "psd_seconds": 0.00373,
+      "selection_seconds": 0.007743,
+      "table_to_rows_seconds": 0.000627
+    }
+  ],
+  "strong_column_selection_fraction_of_three_measured_stages": 0.9736321722896661,
+  "metadata_growth_ratio_3000_over_1000": 9.342762305362873,
+  "findings": [
+    {
+      "priority": 1,
+      "scope": "serial metadata assembly",
+      "evidence": "The PSD+selection-complete message is printed before per-column selrows concatenation. Prior-channel rows are retained, increasing the copied prefix. This part is on the client and cannot use the worker pool.",
+      "proposed_only": "Collect blocks, then concatenate once while preserving row order and channel semantics; verify resulting SEL and seg4 IDs bitwise."
+    },
+    {
+      "priority": 2,
+      "scope": "habit initial selection",
+      "evidence": "Selection dominates these strong-column numerical timings; profiling identifies repeated density-mismatch sums and mass-curve work.",
+      "proposed_only": "Test early rejection by the existing coverage threshold and reuse fixed geometry terms. Keep grid, thresholds, summation order and tie/fallback rules until equality is checked."
+    },
+    {
+      "priority": 3,
+      "scope": "PSD diagnostics",
+      "evidence": "Current source already sets check_numeric_integrals=false; measured PSD wall time is much smaller than selection.",
+      "proposed_only": "Defer RT-only PSD specialization until after the first two changes are measured."
+    }
+  ],
+  "restrictions": {
+    "production_code_modified": false,
+    "RT_calls": 0,
+    "worker_processes_started": 0,
+    "numerical_accuracy_changed": false,
+    "full_scene_started": false
+  },
+  "limitations": [
+    "Three deliberately selected S2 columns, not a representative whole-scene throughput sample.",
+    "Metadata growth timings are synthetic, using only five-row blocks from a measured column.",
+    "No timestamped trace of the reported 4-5 hour run is available; its exact breakdown is not established.",
+    "No production speedup factor or new brightness-temperature error claim is made."
+  ]
+}
