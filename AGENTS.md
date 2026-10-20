@@ -10,3 +10,4 @@
 - 复制来的历史状态 JSON/暂停 PID/绝对路径仅是来源记录；不得据此恢复原任务，也不代表本目录已执行历史整场。旧记录不重写；测试经 `tests/private/p3_clone_reference.m` 映射到本地参考副本。
 - 公共 MATLAB 安装和 `../data/` 中 WRF/HDF 仍为外部只读输入；本目录的 LUT、全球盐度、代码、MEX、缓存和结果都是独立文件副本。
 - 默认验证最多 12 workers，禁止启动整场或编译 MEX，除非用户另行明确授权。
+- git 使用约定：每轮改动前/后提交一次，message 说明改动；实验走分支（如 `opt/arts34`），验收通过合并并打 tag（如 `v1.0`）。回退：`git log` 定位后 `git checkout <commit> -- <文件>` 或 `git revert <commit>`；整库回退 `git reset --hard <tag>`（先确认无未提交改动）。三个项目各为独立仓库，互不影响。
