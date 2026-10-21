@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "reason": "Legacy single Java update exceeds array transfer limit; full-scene pin_result retained oversized row diagnostics",
+  "modified_files": [
+    "functions/p3_tb_product.m",
+    "tests/run_habit_family_stage2.m"
+  ],
+  "fix": "8MiB digest transfers, byte-identical legacy serialization; compact full-scene habit records",
+  "source_md5": {
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/functions/p3_tb_product.m": "f16f44a1a53024a76829ac1c97d8e6f9",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/run_habit_family_stage2.m": "26cf210ee3108aeb9956f65abc38015e",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/functions/p3_hash_value.m": "7f9e6db128a80572f735f2a3d1505ffa"
+  },
+  "reports": [
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp9ba20b93_d464_4146_8e5b_b13872aff814/report.json",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tpd92ee6e0_c67e_4218_ba1c_d89c3078ed5a/report.json",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tpe1109e4c_bf90_45a8_a936_f9814ae90efc/report.json"
+  ],
+  "tests": [
+    {
+      "passed": true,
+      "stage": "small",
+      "shape": [
+        3,
+        1,
+        26
+      ],
+      "serialized_bytes": 9440336.0,
+      "old_error": "",
+      "independent_file_stream_md5": "d8e1174c09971a840f5a0dacdd3b20c5",
+      "legacy_hash_compatible": true,
+      "full_write_load_reuse_passed": true,
+      "brightness_changed_K": 0,
+      "workers": 0,
+      "seconds": 0.522928
+    },
+    {
+      "passed": true,
+      "stage": "large",
+      "shape": [
+        492,
+        100,
+        26
+      ],
+      "serialized_bytes": 2170511080.0,
+      "old_error": "MATLAB array exceeds an internal Java limit.",
+      "independent_file_stream_md5": "23626ddf970af87084d5415b6d761e3c",
+      "legacy_hash_compatible": true,
+      "full_write_load_reuse_passed": true,
+      "brightness_changed_K": 0,
+      "workers": 0,
+      "seconds": 74.407784
+    },
+    {
+      "passed": true,
+      "stage": "scene",
+      "serialized_bytes": 57273816.0,
+      "brightness_changed_K": 0,
+      "legacy_hash_compatible": true,
+      "compact_ids_exact": true,
+      "one_final_mat": true,
+      "full_write_load_reuse_passed": true,
+      "workers": 0,
+      "seconds": 81.97318
+    }
+  ],
+  "new_run": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/habit_family_stage2_savefix_20261020_17jq886b",
+  "old_run": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/habit_family_stage2_retry_20261020_r5plnlpl",
+  "worker_limit": 12,
+  "limitation": "MATLAB still creates a whole serialized byte stream; compact production records reduce its size."
+}

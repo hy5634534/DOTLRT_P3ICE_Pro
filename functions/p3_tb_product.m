@@ -39,7 +39,13 @@ end
 function hash=digest(q)
 data=orderfields(rmfield(q,'meta_out'));
 if isfield(data.freeze,'sel')&&istable(data.freeze.sel),data.freeze.sel=table2struct(data.freeze.sel);end
-hash=p3_hash_value(data);
+% Keep the historical byte stream/hash, but bound each MATLAB-to-Java transfer.
+bytes=getByteStreamFromArray(data);
+md=java.security.MessageDigest.getInstance('MD5');chunk=8*1024*1024;
+for first=1:chunk:numel(bytes)
+    md.update(bytes(first:min(first+chunk-1,numel(bytes))));
+end
+hash=lower(reshape(dec2hex(typecast(md.digest(),'uint8'),2).',1,[]));
 end
 
 function remove_tmp(file)

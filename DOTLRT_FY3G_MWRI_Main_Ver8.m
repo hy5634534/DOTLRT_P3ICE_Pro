@@ -33,12 +33,12 @@ addpath(pdir, fullfile(pdir,'mex'), fullfile(pdir,'functions'), fullfile(pdir,'f
 % 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分8 µm。
 dataset = 'snow_sea';
 run_mode = 'single';                        % 'single'=单场景; 'batch'=批量(场景目录扫描)
-single_scene = '20240113_1844_1150to1250';
+single_scene = '20240104_2046_10to160';
 % 场景目录：scene_root/dataset/single_scene；扫描线沿用(first,last]约定。
 scene_root = fullfile(fileparts(pdir),'data');
 scene_input_mode = 'auto';                  % auto=旧场景冻结兼容，其余通用；generic=强制通用输入
-wrf_filename = 'wrfout_d01_3km_P3_2024-01-13_18:30:00';                         % 留空自动选唯一 wrfout*；多文件时显式指定
-mwri_filename = 'FY3G_MWRI-_ORBA_L1_20240113_1844_7000M_V1.HDF';                        % 留空自动选唯一 FY3G*.HDF
+wrf_filename = '';                         % 留空自动选场景内 wrfout_d01_3km_P3_*（含 QNICE/QIR/QIB 的 P3 文件）；多文件时显式指定
+mwri_filename = '';                        % 留空自动选场景内 FY3G_MWRI-*.HDF；多文件时显式指定
 flag_save = 1;                              % 1=保存 .mat 结果 (results/, 文件名标注 MPH)
 flag_imaging = 0;                           % 1=每通道三面板(观测/模拟/O-B)出图
 flag_beam_convolve = 1;                     % 1=波束卷积
@@ -55,7 +55,8 @@ CHUNK = 0;                                  % 0=自动整通道一批 (批大小
 native_diag_memory=true; % Small native diagnostic files only; no Mie tables in tmpfs.
 keep_worker_pool=false; % Full validation may retain our workers and exact Mie tables across modes.
 physics_mode='MPH';
-habit_count=34; % 默认34种纯冰候选；9仅供原九种回归测试。
+habit_family='G16'; % 候选集合模式：G9 / G16 / G27 / G34；默认G16。
+habit_count=34; % 底层LUT/MEX容量保持34；日常只改habit_family。9仅供旧内核回归。
 selection_profile='fast8'; % 'fast8'=8/2 µm初选/复查；'validated'=2/0.5 µm。
 mex_function='mex_matlab_mrt_P3ICE_MPH_FAST_CACHE_V1'; % 旧参考/共享Mie表身份；34种实际RT由rt_policy选择H34内核
 high_reference_online=false; % Validation/reference option: exact bhmie at approved 4 um.
@@ -70,6 +71,7 @@ reuse_complete_result=true;           % continue时校验并直接复用已完�
 retain_run_diagnostics=false;          % 默认只保存紧凑习性记录；true保留逐层诊断表
 pin_result=false;                     % true=保护本次产物，测试/需要长期保留的预览可设置
 capture_rt_fixture=false;             % 仅自动测试使用，限制为不超过3像元。
+experiment_output_dir='';             % 实验覆盖项；默认沿用正式场景目录。
 %% 运行初始化：以下无需日常修改；兼容覆盖参数仅供自动化测试使用。
 allowed={'scene_root','scene_input_mode','wrf_filename','mwri_filename','wrf_txt_dir','salinity_file','sea_salinity', ...
     'dataset','run_mode','single_scene','flag_save','flag_imaging','flag_beam_convolve', ...
@@ -77,7 +79,7 @@ allowed={'scene_root','scene_input_mode','wrf_filename','mwri_filename','wrf_txt
     'use_tb_cache','high_reference_online','flag_parallel','num_workers','CHUNK','keep_worker_pool','native_diag_memory','physics_mode','mex_function','run_label', ...
     'fov_subset','line_subset','selection_profile', ...
     'reuse_complete_result','retain_run_diagnostics','pin_result', ...
-    'rt_profile','rt_num_streams','capture_rt_fixture','habit_count'};
+    'rt_profile','rt_num_streams','capture_rt_fixture','habit_count','habit_family','experiment_output_dir'};
 if exist('p3_run_override','var')
     names=fieldnames(p3_run_override);
     for oi=1:numel(names)
@@ -85,6 +87,13 @@ if exist('p3_run_override','var')
         eval([names{oi} '=p3_run_override.(names{oi});']);
     end
 end
+% G34沿用原all身份与输出名；旧内核及S1/S3控制测试保留原默认路径。
+if ~exist('p3_run_override','var') || ~isfield(p3_run_override,'habit_family')
+    if habit_count==9 || ~strcmp(physics_mode,'MPH'),habit_family='all';end
+end
+assert(ismember(habit_family,{'G9','G16','G27','G34','all'}), ...
+    'P3:HabitFamily','habit_family must be G9, G16, G27 or G34');
+if strcmp(habit_family,'G34'),habit_family='all';end
 % Direct execution needs the same pool limits/idle timeout as automated runs.
 resource_config=p3_resource_policy(struct('num_workers',num_workers));
 num_workers=resource_config.num_workers;
@@ -251,6 +260,14 @@ for idx = 1:length(scene_list)
         catalog_assets={bankfile,catalogfile,rt_policy.manifest, ...
             fullfile(pdir,'mex',[rt_policy.reference_kernel '.' mexext])};
     end
+    selection_ids=p3_habit_family_ids(habit_mapping.arts_ids,habit_family);
+    if ~strcmp(habit_family,'all')
+        assert(habit_count==34&&strcmp(physics_mode,'MPH'),'P3:HabitFamily','Family experiments require the full H34 MPH bank');
+        habit_mapping.selection_family=habit_family;
+        habit_mapping.seg4_candidate_ids=selection_ids;
+        habit_mapping.seg4_candidate_arts_ids=habit_mapping.arts_ids(selection_ids);
+        HL=HL(:,:,selection_ids);meta.nbin=meta.nbin(selection_ids);
+    end
     source_meta.habit_mapping=habit_mapping;
     frequency_validation=[];
     if ~high_reference_online
@@ -377,12 +394,17 @@ for idx = 1:length(scene_list)
     run_identity=p3_hash_value(run_config);
     fprintf('[identity] inputs=%s run=%s mode=%s physics=%s\n',input_identity,run_identity,mode,physics_mode);
     if habit_count==34,result_suffix='_ARTS34';else,result_suffix='';end
+    if ~strcmp(habit_family,'all'),result_suffix=[result_suffix '_' habit_family];end
     if capture_rt_fixture
         output_dir=fullfile(pdir,'tests','tb_only_artifacts',run_identity);
     elseif ~isempty(fov_subset)||~isempty(line_subset)
         output_dir=fullfile(pdir,'results','subsets',date,run_identity);
     else
         output_dir=D.folder;
+    end
+    if ~isempty(experiment_output_dir)
+        output_dir=char(java.io.File(experiment_output_dir).getCanonicalPath());
+        assert(startsWith(output_dir,[pdir filesep]),'P3:ExperimentOutput','Experiment output must stay inside Pro');
     end
     TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s.mat',date,physics_mode,result_suffix));
     scene_TB='';if isempty(fov_subset)&&isempty(line_subset),scene_TB=TB_filename;end
@@ -481,7 +503,8 @@ for idx = 1:length(scene_list)
         [Fv,Lv]=ndgrid(CH(ci).fovs,CH(ci).lins); fv=Fv(:); li=Lv(:);
         np=numel(fv);
         prep_identity=struct('schema',5,'inputs',input_identity,'group',grp,'path',CH(ci).path,'fov',fv,'line',li, ...
-            'thresholds',[THR_COV THR_MPSD TIE_REL],'selection_policy',selection_policy);
+            'thresholds',[THR_COV THR_MPSD TIE_REL],'selection_policy',selection_policy, ...
+            'seg4_candidate_ids',selection_ids);
         phash=p3_hash_value(prep_identity);
         pcfile=phash; % In-memory identity, never a filename.
         isnew=false;
@@ -561,6 +584,10 @@ for idx = 1:length(scene_list)
             [SEL,refine_stats]=p3_refine_selection_cached(P3,SEL,HL,meta,THR_COV,THR_MPSD,TIE_REL,flag_parallel,refinement_dd);
             fprintf('ch%d: dd/4 check %d layers, unstable fallback %d layers, %.3f seconds\n', ...
                 ch,refine_stats.checked,refine_stats.unstable,refine_stats.seconds);
+            if ~strcmp(habit_family,'all')
+                chosen=isfinite(SEL.choice_habit);
+                SEL.choice_habit(chosen)=reshape(selection_ids(SEL.choice_habit(chosen)),[],1);
+            end
             P3=p3_finalize_selection(P3,SEL);
         end
         % Always freeze the final post-dd/4 table, including newly built caches.
