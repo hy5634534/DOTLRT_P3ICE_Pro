@@ -23,3 +23,10 @@ data/arts34_sources_v1/
 tests/habit34_scene_fixture_v1.mat
 tests/habit34_scene_artifacts/
 tests/tb_only_artifacts/
+# 实验运行目录与诊断/测试临时产物（磁盘保留，不入库）
+dotlrt_diag.txt
+results/habit_family_*/
+results/h_*/
+tests/tp*/
+tests/arts34_cooling_*/
+tests/memory_output_unit_*/
