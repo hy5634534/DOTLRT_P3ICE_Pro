@@ -393,8 +393,11 @@ for idx = 1:length(scene_list)
         'rt_profile',rt_profile,'rt_num_streams',rt_num_streams,'habit_mapping',habit_mapping);
     run_identity=p3_hash_value(run_config);
     fprintf('[identity] inputs=%s run=%s mode=%s physics=%s\n',input_identity,run_identity,mode,physics_mode);
-    if habit_count==34,result_suffix='_ARTS34';else,result_suffix='';end
-    if ~strcmp(habit_family,'all'),result_suffix=[result_suffix '_' habit_family];end
+    if habit_count==34
+        if strcmp(habit_family,'all'),result_suffix='_G34';else,result_suffix=['_' habit_family];end
+    else
+        result_suffix='';
+    end
     if capture_rt_fixture
         output_dir=fullfile(pdir,'tests','tb_only_artifacts',run_identity);
     elseif ~isempty(fov_subset)||~isempty(line_subset)
