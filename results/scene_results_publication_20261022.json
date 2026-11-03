@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "scene": "20240113_1844_1150to1250",
+      "family": "G9",
+      "source": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G9.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G9.mat",
+      "md5": "87dd8ef1642b98c23f790d9a895fd885",
+      "action": "already_present_identical",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240113_1844_1150to1250",
+      "family": "G16",
+      "source": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16.mat",
+      "md5": "00bdc3c40523d000b4d70f9b7c3411c7",
+      "action": "already_present_identical",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240113_1844_1150to1250",
+      "family": "G27",
+      "source": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G27.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G27.mat",
+      "md5": "c768bd68bfce966f27a5e92d1eedf31c",
+      "action": "already_present_identical",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240113_1844_1150to1250",
+      "family": "G34",
+      "source": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G34.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G34.mat",
+      "md5": "f91a1dca486558d82182489daf31755d",
+      "action": "already_present_identical",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "family": "G16",
+      "source": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G16.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G16.mat",
+      "md5": "62761b3003f707dd7102f387cddbc00a",
+      "action": "already_present_identical",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "family": "G9",
+      "source": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg4_dual_scene_20261021_3bdv8a_k/20240104_2046_10to160/G9/DOTLRT_TB_20240104_2046_10to160_MPH_G9.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G9.mat",
+      "md5": "8ade1d5bdee10773335cceedab4ad3b6",
+      "action": "copied_and_verified",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "family": "G27",
+      "source": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg4_dual_continue_20261021_iaErF6/20240104_2046_10to160/G27/DOTLRT_TB_20240104_2046_10to160_MPH_G27.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G27.mat",
+      "md5": "6a3fc7d88607824b229757b465c803b3",
+      "action": "copied_and_verified",
+      "nfail": 0,
+      "channels": 26
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "family": "G34",
+      "source": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg4_dual_continue_20261021_iaErF6/20240104_2046_10to160/G34/DOTLRT_TB_20240104_2046_10to160_MPH_G34.mat",
+      "destination": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G34.mat",
+      "md5": "8d1d6c21a323bb5ec05e9d836094d660",
+      "action": "copied_and_verified",
+      "nfail": 0,
+      "channels": 26
+    }
+  ],
+  "originals_retained": true
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "model": "TELSEM2",
+  "distribution": "official NWP SAF standalone atlas",
+  "source_url": "https://nwp-saf.eumetsat.int/downloads/emis_data/telsem2_mw_atlas.tar.bz2",
+  "archive_sha256": "d8f3c3475f93d53198a34c0deda29d292dc70ed7e4b5637a41694337a851f333",
+  "files": [
+    {
+      "path": "build/mod_mwatlas_m2.mod",
+      "sha256": "e85837f9295bd62b92abcf244de5ce4fea404c4f6fce28a63eaf6ae311ea407c"
+    },
+    {
+      "path": "correlations",
+      "sha256": "c080e91c2546515c1d242178d105a41c7e41cfb37a305094e35d6c324745288c"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_01_cov_interpol_M2",
+      "sha256": "25eb9c0ca8f4e525cfaaf10fd09c998a2064ffac30c4fd47633d6c89f057c1cf"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_02_cov_interpol_M2",
+      "sha256": "fec705f4debde5dfb319588e209d79e51bffc65d1fbdc8db9f78d12e04c2b65a"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_03_cov_interpol_M2",
+      "sha256": "fe4a15874bd37b12b308fbf98e23f2b3ecd06db27d7a36762acfb65d8287997d"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_04_cov_interpol_M2",
+      "sha256": "528f9663d814c74f779e39f90e84f2b405781cc8d35117fb205b941d02b661ca"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_05_cov_interpol_M2",
+      "sha256": "f36b6b6c3e63ff0c0db7e04ec41b9a9b9c3ade4a717d69f7e929aef862925b49"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_06_cov_interpol_M2",
+      "sha256": "d768cb1fb35bdcf300316f7acc4750abd81dc6b2e475cbbaef38783d72a9e2eb"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_07_cov_interpol_M2",
+      "sha256": "018fdd1fd6aa721c2bd9559f35108e194142e232ec4d7defc17f95d07abfe706"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_08_cov_interpol_M2",
+      "sha256": "464111a553d6d6839aa7fb2f416f369ea51938129a5d804c53e9c9c609ecc9f8"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_09_cov_interpol_M2",
+      "sha256": "24db71437f54e3da7d800ce0081535b68d6742ade115f247bf2cb34d59653210"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_10_cov_interpol_M2",
+      "sha256": "9317d9e92281b7d5ac135fb03e5d9518f126948afafa15ac033007a6621bc7e0"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_11_cov_interpol_M2",
+      "sha256": "6b89953d2c8af2748c77f6a7e829fbfa718f474b0bb24784520f8019008c312d"
+    },
+    {
+      "path": "ssmi_mean_emis_climato_12_cov_interpol_M2",
+      "sha256": "1cf4ab020b7d7947e3026668c2ac6fac4fdf45b58a098c01274757a29986a7ad"
+    },
+    {
+      "path": "telsem2/Makefile",
+      "sha256": "288ee1ad6a897271f82909c36269bf48dc5e1c6c492b8b0c3984fd3c2113af07"
+    },
+    {
+      "path": "telsem2/README_TELSEM2.pdf",
+      "sha256": "dc36fbb1d2a6f94f6033d8055684aa949df063c4b1383d915f76d7f943d24780"
+    },
+    {
+      "path": "telsem2/mod_mwatlas_m2.F90",
+      "sha256": "18077193f2d17046bfe70c286d0489c24a3b2c34259a2c4ce12780b10c293871"
+    },
+    {
+      "path": "telsem2/readme.txt",
+      "sha256": "55981cfd0a66b1a4fbc50844bde668f0d1f7b0993d2ca4ef0e870a74936d6814"
+    },
+    {
+      "path": "telsem2/test_telsem2.F90",
+      "sha256": "1cdf26f86404f121a055d0e0f811c302959463dfc3756ce4f206a00becd4c5fa"
+    },
+    {
+      "path": "telsem_batch_v1",
+      "sha256": "9d2179e3b63b0d021d88983c400db9b7f27cbb86cb077193ad8cd2aaaa787db4"
+    },
+    {
+      "path": "test_telsem2_official",
+      "sha256": "30fd066809aef943818da4cdb2eb2c8b1c208f94eeca5e1a25d865e37bd8204b"
+    }
+  ],
+  "wrapper_source_sha256": "dc4c9728a6deab105326692a3e0f9856af65b1f1da551a6cd67ea7e679f6832c",
+  "compiler": "GNU Fortran (GCC) 9.3.1 20200408 (Red Hat 9.3.1-2)",
+  "build_command": [
+    "/opt/rh/devtoolset-9/root/usr/bin/gfortran",
+    "-O2",
+    "-fcheck=bounds",
+    "-fPIC",
+    "-ffree-line-length-none",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/data/telsem2_v1/telsem2/mod_mwatlas_m2.F90",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tools/sealand/telsem_batch.f90",
+    "-o",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/data/telsem2_v1/telsem_batch_v1"
+  ],
+  "native_resolution_deg": 0.25,
+  "license_notice": "Copyright 2016 EUMETSAT, All Rights Reserved. Official notice retained in telsem2/mod_mwatlas_m2.F90; no redistribution permission inferred.",
+  "angular_documentation": "readme.txt states 0--60 deg; module test_inputs permits 0--90 deg; record any queries above 60 deg explicitly",
+  "limitations": [
+    "monthly climatology, not instantaneous snow or soil physics",
+    "native equal-area cells; no nearest-cell fallback",
+    "single TSK and polarized specular reflection"
+  ]
+}

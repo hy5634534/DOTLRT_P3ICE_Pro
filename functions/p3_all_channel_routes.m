@@ -3,7 +3,7 @@ function CH=p3_all_channel_routes(channels)
 % including V for CH19 and CH24:26 (the legacy helper incorrectly used H).
 validateattributes(channels,{'numeric'},{'vector','nonempty','real','finite','integer','>=',1,'<=',26});
 assert(numel(unique(channels))==numel(channels),'P3:DuplicateChannel','Duplicate channel request');
-centers=[10 10 18.7 18.7 23.8 23.8 36.5 36.5 89 89 50.3 50.3 52.61 52.61 53.24 53.24 53.75 53.75];
+centers=[10.65 10.65 18.7 18.7 23.8 23.8 36.5 36.5 89 89 50.3 50.3 52.61 52.61 53.24 53.24 53.75 53.75];
 CH=repmat(struct('grp',0,'obsidx',0,'freqs',[],'note','','skip_sb',[], ...
     'ch',0,'path','','pol_index',0,'polarization','','optical_frequency_policy',''),1,numel(channels));
 for k=1:numel(channels)

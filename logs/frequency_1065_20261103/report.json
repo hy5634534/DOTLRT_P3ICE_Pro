@@ -1,0 +1,415 @@
+{
+  "passed": true,
+  "official_source": "https://www.nsmc.org.cn/nsmc/cn/instrument/MWRI-RM.html",
+  "routes": [
+    {
+      "grp": 1,
+      "obsidx": 1,
+      "freqs": 10.65,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 1,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 2,
+      "freqs": 10.65,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 2,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 3,
+      "freqs": 18.7,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 3,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 4,
+      "freqs": 18.7,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 4,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 5,
+      "freqs": 23.8,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 5,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 6,
+      "freqs": 23.8,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 6,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 7,
+      "freqs": 36.5,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 7,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 8,
+      "freqs": 36.5,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 8,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 1,
+      "obsidx": 9,
+      "freqs": 89,
+      "note": "MPH; V; frozen L4 nodes; preserve approved 89/CH23 optics",
+      "skip_sb": [],
+      "ch": 9,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "frozen L4 nodes; preserve approved 89/CH23 optics"
+    },
+    {
+      "grp": 1,
+      "obsidx": 10,
+      "freqs": 89,
+      "note": "MPH; H; frozen L4 nodes; preserve approved 89/CH23 optics",
+      "skip_sb": [],
+      "ch": 10,
+      "path": "MPH",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "frozen L4 nodes; preserve approved 89/CH23 optics"
+    },
+    {
+      "grp": 2,
+      "obsidx": 1,
+      "freqs": 50.3,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 11,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 2,
+      "freqs": 50.3,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 12,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 3,
+      "freqs": 52.61,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 13,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 4,
+      "freqs": 52.61,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 14,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 5,
+      "freqs": 53.24,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 15,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 6,
+      "freqs": 53.24,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 16,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 7,
+      "freqs": 53.75,
+      "note": "HG; V; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 17,
+      "path": "HG",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 8,
+      "freqs": 53.75,
+      "note": "HG; H; original spherical MEX, phase_matrix=0",
+      "skip_sb": [],
+      "ch": 18,
+      "path": "HG",
+      "pol_index": 1,
+      "polarization": "H",
+      "optical_frequency_policy": "original spherical MEX, phase_matrix=0"
+    },
+    {
+      "grp": 2,
+      "obsidx": 9,
+      "freqs": [
+        115.5503,
+        121.9503
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 19,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 10,
+      "freqs": [
+        116.6503,
+        120.85029999999999
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 20,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 11,
+      "freqs": [
+        117.35029999999999,
+        120.1503
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 21,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 12,
+      "freqs": [
+        117.5503,
+        119.9503
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 22,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 13,
+      "freqs": [
+        164.75,
+        166.25
+      ],
+      "note": "MPH; V; frozen L4 nodes; preserve approved 89/CH23 optics",
+      "skip_sb": [],
+      "ch": 23,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "frozen L4 nodes; preserve approved 89/CH23 optics"
+    },
+    {
+      "grp": 2,
+      "obsidx": 14,
+      "freqs": [
+        181.31,
+        185.31
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 24,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 15,
+      "freqs": [
+        179.91,
+        186.71
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 25,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    },
+    {
+      "grp": 2,
+      "obsidx": 16,
+      "freqs": [
+        176.31,
+        190.31
+      ],
+      "note": "MPH; V; SSD optics interpolated at actual sideband frequency",
+      "skip_sb": [],
+      "ch": 26,
+      "path": "MPH",
+      "pol_index": 2,
+      "polarization": "V",
+      "optical_frequency_policy": "SSD optics interpolated at actual sideband frequency"
+    }
+  ],
+  "official_centers_sidebands_and_polarizations_match": true,
+  "ocean_models_bitwise_equal": true,
+  "channels3_to26_unchanged": true,
+  "ocean_CH1_CH2_max_abs_change_K": [
+    1.7222417176291458,
+    2.24650850080171
+  ],
+  "land_CH1_CH2_max_abs_change_K": [
+    0.008429561093180382,
+    0.0326559455234019
+  ],
+  "frequency_cache_separated": true,
+  "RT_failures": 0,
+  "files": [
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa3bf19d8_1ecf_47bb_8a77_18adc799186d/DOTLRT_TB_20240104_1827_1311to1413_MPH_G16_F1065.mat",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa3bf19d8_1ecf_47bb_8a77_18adc799186d/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpd3055380_158c_4296_9ca4_480dbf289c1e/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat"
+  ],
+  "CH23_ice_optics": "Frozen 165.5 GHz node retained; actual sidebands used for gas and surface",
+  "full_scene_run": false,
+  "scientific_accuracy_validated": false,
+  "baseline_before_and_after_passed": true,
+  "entry_generator_exact": true,
+  "historical_products_unchanged": true,
+  "frozen_kernels_and_LUT_unchanged": true,
+  "platform_snapshot_updated": false,
+  "new_output_marker": "F1065",
+  "artifacts": [
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa3bf19d8_1ecf_47bb_8a77_18adc799186d/DOTLRT_TB_20240104_1827_1311to1413_MPH_G16_F1065.mat",
+      "sha256": "e3ed873bcd8bba006c942ebc23856d05572093dd447b088195f4a760ccd02723",
+      "size_bytes": 5867559
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa3bf19d8_1ecf_47bb_8a77_18adc799186d/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat",
+      "sha256": "a9072048b315bde2af3f863e3b2d812d2a1c5de0ce1a24205fd401e6d637db6e",
+      "size_bytes": 6285670
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpd3055380_158c_4296_9ca4_480dbf289c1e/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat",
+      "sha256": "78fccc99289f7b2bcf30206995353dd83b84c97397267551ae8aa668e1d29056",
+      "size_bytes": 6281727
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpafd9af98_91ea_435e_9f79_fc440fb97707/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat",
+      "size_bytes": 5343286,
+      "sha256": "653c0ec22430096b66b5ff65e84a47cb8c878fe50488699d1302bcd3957cbac5"
+    }
+  ],
+  "entry_sha256": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m": "4ae98b6d2a0f44c3946c7b34c2e150d7620e1b766a4c657a08f4067ed474f4b5",
+    "DOTLRT_FY3G_MWRI_Main_SeaLand.m": "d16e75af848c11372037202b256067579dc6a823dc8454bbf968c3a972141e87",
+    "functions/p3_all_channel_routes.m": "76552b951c9e7100c4c424c71e5eff9091edef2f85b268a108ec2e902f9b20c8"
+  },
+  "parallel": {
+    "passed": true,
+    "workers": 2,
+    "channels": [
+      1,
+      9,
+      19,
+      23,
+      26
+    ],
+    "max_delta_K": 0,
+    "nfail": 0,
+    "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpafd9af98_91ea_435e_9f79_fc440fb97707/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16_F1065.mat",
+    "workers12_tested": false
+  },
+  "verified_workers": [
+    1,
+    2
+  ]
+}

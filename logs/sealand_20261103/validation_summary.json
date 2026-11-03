@@ -1,0 +1,2143 @@
+{
+  "date": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "scope": "Pro SeaLand implementation and bounded verification",
+  "entry": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_SeaLand.m",
+  "entry_sha256": "da2b32c8df724b427aaab59370263b931415efaa27077822d400b29e1de99de7",
+  "interface_connected": true,
+  "ocean_compatibility_passed": true,
+  "land_numerical_smoke_passed": true,
+  "full_scene_run": false,
+  "independent_multi_scene_accuracy_validated": false,
+  "platform_snapshot_updated": false,
+  "default_workers": 12,
+  "worker_counts_tested": [
+    1,
+    2
+  ],
+  "run_seconds": {
+    "ocean_resumed": [
+      73.035712,
+      63.829785
+    ],
+    "land_resumed": [
+      58.984518,
+      61.645481,
+      50.778565
+    ],
+    "parallel_resumed": [
+      96.867159
+    ]
+  },
+  "inherited_CH1_CH2_frequency_GHz": 10.0,
+  "instrument_CH1_CH2_center_GHz": 10.65,
+  "frequency_policy": "User confirmed retaining inherited 10.0 GHz this round; separate correction required",
+  "angle_policy": "User confirmed unmodified official TELSEM2 evaluations at 70/80 deg; flagged beyond readme 0--60 deg",
+  "limitations": [
+    "TELSEM2 monthly climatology, not instantaneous snow/soil model",
+    "No terrain slope, diffuse reflection, or layered snow transfer",
+    "Bounded samples from one real scene, not independent multi-scene accuracy validation",
+    "No complete real all-ocean footprint RT/convolution regression",
+    "12-worker configuration not exercised"
+  ],
+  "records": {
+    "surface_unit": {
+      "classification": true,
+      "land_height_and_ocean_unchanged": true,
+      "invalid_and_missing_rejected": true,
+      "months": [
+        1,
+        2,
+        9
+      ],
+      "max_emissivity_difference": 0,
+      "atlas_identity": {
+        "model": "TELSEM2",
+        "manifest_sha256": "2f1575a91a060a1d4003a17105c930dccca506c5a6739f1576dbd6b50b78c5cb",
+        "native_resolution_deg": 0.25,
+        "temperature": "WRF_TSK",
+        "boundary": "polarized_specular",
+        "snow_response": "monthly_climatology_only",
+        "angle_note": "readme.txt states 0--60 deg; module test_inputs permits 0--90 deg; record any queries above 60 deg explicitly"
+      },
+      "angular_range_tested_deg": [
+        0,
+        60
+      ]
+    },
+    "contract": {
+      "passed": true,
+      "noon_epoch": true,
+      "UTC_month_boundary": true,
+      "endpoint_check_on_single_row": true,
+      "invalid_counters_rejected": true,
+      "monthly_VH_sideband_tables": true,
+      "missing_atlas_invalid": true
+    },
+    "ocean": {
+      "passed": true,
+      "channels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "raw_bitwise_identical": true,
+      "max_delta_K": 0,
+      "cache_zero_RT_replay": true,
+      "surface_identity_cache_miss": true,
+      "same_sparse_ocean_beam_result": true,
+      "full_footprint_ocean_regression": false,
+      "reference_file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp8521d31a_ab3b_427d_b437_b39018bbdcb1/DOTLRT_TB_20240104_1827_1311to1413_MPH_G16.mat",
+      "sealand_file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp8521d31a_ab3b_427d_b437_b39018bbdcb1/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "fov": [
+        90,
+        224,
+        358
+      ],
+      "line": 51,
+      "reference_nfail": 0,
+      "sealand_nfail": 0
+    },
+    "land": {
+      "passed": true,
+      "cases": [
+        {
+          "case": "land",
+          "fov": 467,
+          "line": 31,
+          "valid_counts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nfail": 0,
+          "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp5939f120_5537_4910_9f8d_bcedc2911344/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+          "surface_statistics": {
+            "ch1": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -6.987193358702427,
+                "rmse_OMB": 6.987193358702427
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch2": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -5.468334925388831,
+                "rmse_OMB": 5.468334925388831
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch3": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -3.7662686784790935,
+                "rmse_OMB": 3.7662686784790935
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch4": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.803776945420168,
+                "rmse_OMB": 2.803776945420168
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch5": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -3.904989470908106,
+                "rmse_OMB": 3.904989470908106
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch6": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.635683584439448,
+                "rmse_OMB": 2.635683584439448
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch7": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.130954547458714,
+                "rmse_OMB": 1.130954547458714
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch8": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.7031271422874852,
+                "rmse_OMB": 0.7031271422874852
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch9": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.991147881276504,
+                "rmse_OMB": 1.991147881276504
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch10": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.158957269289715,
+                "rmse_OMB": 0.158957269289715
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch11": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.6082800837381797,
+                "rmse_OMB": 1.6082800837381797
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch12": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.6272027906744597,
+                "rmse_OMB": 0.6272027906744597
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch13": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.49511946134254003,
+                "rmse_OMB": 0.49511946134254003
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch14": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.0012227557646156,
+                "rmse_OMB": 2.0012227557646156
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch15": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.42463256872741795,
+                "rmse_OMB": 0.42463256872741795
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch16": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.2772309471201311,
+                "rmse_OMB": 0.2772309471201311
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch17": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.19445263575551053,
+                "rmse_OMB": 0.19445263575551053
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch18": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.4267823326582914,
+                "rmse_OMB": 2.4267823326582914
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch19": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.400904309561895,
+                "rmse_OMB": 1.400904309561895
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch20": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.8495624054165773,
+                "rmse_OMB": 0.8495624054165773
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch21": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.1241695499123523,
+                "rmse_OMB": 1.1241695499123523
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch22": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.21942270902394512,
+                "rmse_OMB": 0.21942270902394512
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch23": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 2.4550342350194114,
+                "rmse_OMB": 2.4550342350194114
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch24": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.657846630041064,
+                "rmse_OMB": 1.657846630041064
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch25": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.0946066600863844,
+                "rmse_OMB": 1.0946066600863844
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch26": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 3.131325496339116,
+                "rmse_OMB": 3.131325496339116
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            }
+          }
+        },
+        {
+          "case": "snow",
+          "fov": 456,
+          "line": 96,
+          "valid_counts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nfail": 0,
+          "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa13d3431_6861_4859_abef_4517331b93a6/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+          "surface_statistics": {
+            "ch1": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 12.423148388660564,
+                "rmse_OMB": 12.423148388660564
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 12.423148388660564,
+                "rmse_OMB": 12.423148388660564
+              }
+            },
+            "ch2": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 28.183685514608385,
+                "rmse_OMB": 28.183685514608385
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 28.183685514608385,
+                "rmse_OMB": 28.183685514608385
+              }
+            },
+            "ch3": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.765448537459207,
+                "rmse_OMB": 16.765448537459207
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.765448537459207,
+                "rmse_OMB": 16.765448537459207
+              }
+            },
+            "ch4": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 36.30070552184122,
+                "rmse_OMB": 36.30070552184122
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 36.30070552184122,
+                "rmse_OMB": 36.30070552184122
+              }
+            },
+            "ch5": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.008385143965057,
+                "rmse_OMB": 16.008385143965057
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.008385143965057,
+                "rmse_OMB": 16.008385143965057
+              }
+            },
+            "ch6": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 32.94108614750823,
+                "rmse_OMB": 32.94108614750823
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 32.94108614750823,
+                "rmse_OMB": 32.94108614750823
+              }
+            },
+            "ch7": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.78451011495588,
+                "rmse_OMB": 16.78451011495588
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.78451011495588,
+                "rmse_OMB": 16.78451011495588
+              }
+            },
+            "ch8": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 31.20644100772728,
+                "rmse_OMB": 31.20644100772728
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 31.20644100772728,
+                "rmse_OMB": 31.20644100772728
+              }
+            },
+            "ch9": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 5.93345583243547,
+                "rmse_OMB": 5.93345583243547
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 5.93345583243547,
+                "rmse_OMB": 5.93345583243547
+              }
+            },
+            "ch10": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 8.72619842360092,
+                "rmse_OMB": 8.72619842360092
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 8.72619842360092,
+                "rmse_OMB": 8.72619842360092
+              }
+            },
+            "ch11": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.024504634803634,
+                "rmse_OMB": 1.024504634803634
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.024504634803634,
+                "rmse_OMB": 1.024504634803634
+              }
+            },
+            "ch12": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -5.581104052010232,
+                "rmse_OMB": 5.581104052010232
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -5.581104052010232,
+                "rmse_OMB": 5.581104052010232
+              }
+            },
+            "ch13": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.4664747021974165,
+                "rmse_OMB": 0.4664747021974165
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.4664747021974165,
+                "rmse_OMB": 0.4664747021974165
+              }
+            },
+            "ch14": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -4.177591662549304,
+                "rmse_OMB": 4.177591662549304
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -4.177591662549304,
+                "rmse_OMB": 4.177591662549304
+              }
+            },
+            "ch15": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.025477929033769442,
+                "rmse_OMB": 0.025477929033769442
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.025477929033769442,
+                "rmse_OMB": 0.025477929033769442
+              }
+            },
+            "ch16": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.314439667691687,
+                "rmse_OMB": 1.314439667691687
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.314439667691687,
+                "rmse_OMB": 1.314439667691687
+              }
+            },
+            "ch17": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.8791377861538194,
+                "rmse_OMB": 0.8791377861538194
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.8791377861538194,
+                "rmse_OMB": 0.8791377861538194
+              }
+            },
+            "ch18": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.7884107819154735,
+                "rmse_OMB": 2.7884107819154735
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.7884107819154735,
+                "rmse_OMB": 2.7884107819154735
+              }
+            },
+            "ch19": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.0346553262104976,
+                "rmse_OMB": 1.0346553262104976
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.0346553262104976,
+                "rmse_OMB": 1.0346553262104976
+              }
+            },
+            "ch20": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.5785901564939593,
+                "rmse_OMB": 1.5785901564939593
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.5785901564939593,
+                "rmse_OMB": 1.5785901564939593
+              }
+            },
+            "ch21": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.8263922565700739,
+                "rmse_OMB": 0.8263922565700739
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.8263922565700739,
+                "rmse_OMB": 0.8263922565700739
+              }
+            },
+            "ch22": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.01085651082462391,
+                "rmse_OMB": 0.01085651082462391
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.01085651082462391,
+                "rmse_OMB": 0.01085651082462391
+              }
+            },
+            "ch23": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 3.4889870522004003,
+                "rmse_OMB": 3.4889870522004003
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 3.4889870522004003,
+                "rmse_OMB": 3.4889870522004003
+              }
+            },
+            "ch24": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.3389310073695242,
+                "rmse_OMB": 0.3389310073695242
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.3389310073695242,
+                "rmse_OMB": 0.3389310073695242
+              }
+            },
+            "ch25": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.443015948500431,
+                "rmse_OMB": 0.443015948500431
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.443015948500431,
+                "rmse_OMB": 0.443015948500431
+              }
+            },
+            "ch26": {
+              "ocean": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "land_all": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.730012450175849,
+                "rmse_OMB": 1.730012450175849
+              },
+              "snow_land": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.730012450175849,
+                "rmse_OMB": 1.730012450175849
+              }
+            }
+          }
+        },
+        {
+          "case": "coast",
+          "fov": 327,
+          "line": 1,
+          "valid_counts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "nfail": 0,
+          "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp9e70de5f_1e7e_4ae3_85c7_cc7b9d53a6fc/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+          "surface_statistics": {
+            "ch1": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 16.233414597909245,
+                "rmse_OMB": 16.233414597909245
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch2": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 28.754528230146718,
+                "rmse_OMB": 28.754528230146718
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch3": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 5.986062556676416,
+                "rmse_OMB": 5.986062556676416
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch4": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 12.454470287552567,
+                "rmse_OMB": 12.454470287552567
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch5": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.1251190077275055,
+                "rmse_OMB": 1.1251190077275055
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch6": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 3.1675976017965297,
+                "rmse_OMB": 3.1675976017965297
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch7": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.6363595876895545,
+                "rmse_OMB": 1.6363595876895545
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch8": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.974360656684496,
+                "rmse_OMB": 1.974360656684496
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch9": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -6.177067595343232,
+                "rmse_OMB": 6.177067595343232
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch10": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -21.094283744955135,
+                "rmse_OMB": 21.094283744955135
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch11": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.2926487964808189,
+                "rmse_OMB": 1.2926487964808189
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch12": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -6.566145298505404,
+                "rmse_OMB": 6.566145298505404
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch13": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.476155383007665,
+                "rmse_OMB": 1.476155383007665
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch14": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -5.277493006852637,
+                "rmse_OMB": 5.277493006852637
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch15": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.18798284936977439,
+                "rmse_OMB": 0.18798284936977439
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch16": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.0997952207670778,
+                "rmse_OMB": 1.0997952207670778
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch17": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.5591269705129207,
+                "rmse_OMB": 0.5591269705129207
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch18": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -2.3828839234186887,
+                "rmse_OMB": 2.3828839234186887
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch19": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.9858263524380959,
+                "rmse_OMB": 0.9858263524380959
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch20": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -1.0820847172981303,
+                "rmse_OMB": 1.0820847172981303
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch21": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.5104559696603701,
+                "rmse_OMB": 0.5104559696603701
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch22": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 1.7402272511997694,
+                "rmse_OMB": 1.7402272511997694
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch23": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -3.3815208965373813,
+                "rmse_OMB": 3.3815208965373813
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch24": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.9499268482232992,
+                "rmse_OMB": 0.9499268482232992
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch25": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": -0.6604271293886086,
+                "rmse_OMB": 0.6604271293886086
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            },
+            "ch26": {
+              "ocean": {
+                "selected_pixels": 1,
+                "raw_valid": 1,
+                "valid": 1,
+                "bias_OMB": 0.7924919578683216,
+                "rmse_OMB": 0.7924919578683216
+              },
+              "land_all": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              },
+              "snow_land": {
+                "selected_pixels": 0,
+                "raw_valid": 0,
+                "valid": 0,
+                "bias_OMB": null,
+                "rmse_OMB": null
+              }
+            }
+          }
+        }
+      ],
+      "black_surface_transparent_delta_K": 0,
+      "angular_extension_user_confirmed": true,
+      "instantaneous_snow_model": false,
+      "full_scene_run": false,
+      "scientific_accuracy_validated": false
+    },
+    "parallel": {
+      "passed": true,
+      "workers": 2,
+      "channels": [
+        1,
+        9,
+        19,
+        23,
+        26
+      ],
+      "max_delta_K": 0,
+      "nfail": 0,
+      "file": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp3de8584e_56e2_4138_b14e_76ddd67a2b81/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "workers12_tested": false
+    },
+    "products": {
+      "passed": true,
+      "ocean_layer_habits_identical": true,
+      "S1_S2_geometry_distinct": true,
+      "emissivity_and_payload_reload": true,
+      "stale_identity_rejected": true,
+      "files_checked": 4
+    },
+    "immutability": {
+      "files_checked": 653,
+      "unchanged": 652,
+      "changed": [
+        "README.md"
+      ],
+      "original_entry_and_assets_unchanged": true,
+      "generator_exact": true
+    }
+  },
+  "artifacts": [
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp8521d31a_ab3b_427d_b437_b39018bbdcb1/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "size_bytes": 6285616,
+      "sha256": "8fb1a747b1ff83957cff5be693dcaf777a5a3d711658ec16f0226ac00edbe180"
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp5939f120_5537_4910_9f8d_bcedc2911344/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "size_bytes": 6281612,
+      "sha256": "7cc10030cdc3058220bbd89af79c6591503c52daccf7557dcb6a9e8ffc74be60"
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tpa13d3431_6861_4859_abef_4517331b93a6/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "size_bytes": 6281697,
+      "sha256": "12bae8fc37f62e81eb358a84f5bf324b5a1bb9b7ad1cbf0dcc5def12c749fc41"
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp9e70de5f_1e7e_4ae3_85c7_cc7b9d53a6fc/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "size_bytes": 6278250,
+      "sha256": "b74d2063d82c4c020c8249088b7c078a7dffc5971a6ff32fbea5ccc33a56fe2c"
+    },
+    {
+      "path": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/tp3de8584e_56e2_4138_b14e_76ddd67a2b81/DOTLRT_TB_20240104_1827_1311to1413_MPH_SeaLand_G16.mat",
+      "size_bytes": 5343198,
+      "sha256": "6033b0954d9997c3b9b9ab4aae48ec476158624e3b330b5417a5aacaba6d545e"
+    }
+  ],
+  "verification_logs": [
+    "baseline_before.log",
+    "unit_final.log",
+    "products.log",
+    "ocean_resumed.log",
+    "land_resumed.log",
+    "parallel_resumed.log",
+    "immutability.log",
+    "asset_audit.log"
+  ],
+  "interrupted_logs": [
+    "parallel.log",
+    "ocean_accepted.log",
+    "land_accepted.log"
+  ],
+  "original_files": "652 unchanged of 653 checked; README additions only; preexisting README content preserved"
+}

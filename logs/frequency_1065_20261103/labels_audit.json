@@ -1,0 +1,14 @@
+[
+  {
+    "entry": "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+    "CH1_CH2_labels_correct": true,
+    "configuration_frequency_GHz": 10.65,
+    "versioned_output": true
+  },
+  {
+    "entry": "DOTLRT_FY3G_MWRI_Main_SeaLand.m",
+    "CH1_CH2_labels_correct": true,
+    "configuration_frequency_GHz": 10.65,
+    "versioned_output": true
+  }
+]

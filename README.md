@@ -21,6 +21,16 @@ WRF（P3 微物理，mp_physics=50）→ DOTLRT 前向模型的单冰相迁移�
 
 ## 2. 项目当前状态
 
+- **2026-11-03 CH1/2频率修正**：按用户授权，将海洋及SeaLand入口的实际RT路由、FASTEM/TELSEM2查询、旧配置表及通道标签统一为10.65 GHz；其余24通道的中心频率、双边带与极化已按[NSMC官方表](https://www.nsmc.org.cn/nsmc/cn/instrument/MWRI-RM.html)核对。新成品增加 `_F1065.mat` 标记，原10.0 GHz成品及原验收记录保留；新旧缓存身份由代码摘要及实际频率区分。CH23仍沿用已批准的165.5 GHz冰散射光学节点，气体吸收与地表按164.75/166.25 GHz计算；这是既有光学近似，不能概括为所有内部光学频率均逐边带精确匹配。平台快照尚未同步。
+  - 修改前后冻结基线均通过；3个海洋像元×26通道在两个新入口间逐位一致。相对原10.0 GHz结果，CH1/2海洋样本最大变化分别1.72224/2.24651 K，1个陆地像元分别0.00843/0.03266 K；所测CH3—26逐位不变，RT失败数0。新频率下2-worker的CH1/9/19/23/26与串行逐位一致。新旧频率缓存区分检查通过，5个历史成品SHA-256未改变。详见 `logs/frequency_1065_20261103/report.json`；这些改变量不是精度改善证明，未重跑整场或更新历史科学评价指标。
+
+- **2026-11-03 新增独立海陆入口（有限样本验证，平台暂未同步）**：`DOTLRT_FY3G_MWRI_Main_SeaLand.m` 使用原 FASTEM-6 海洋路径与官方 TELSEM2 月气候态陆地发射率，陆地温度为 WRF `TSK`。原海洋入口、vendor、冻结 LUT/MEX/选择阈值不变；仍使用 G16、34槽底层库、fast8、8流、8 µm 光学积分、60层及低频HG/高频MPH。陆地按 HGT 将模式层与观测高度统一到当地地表基准，拒绝地下层/非法廓线；海冰、可识别内陆水及缺失图集不填补。新入口独立使用正午计时基准，核对全轨首尾时间≤5秒。官方模块对70°/80°的计算已获用户确认，成品明确标记超出readme所述0—60°范围；未修改官方公式。
+  - 验证：冻结基线通过；海洋3像元×26通道原始亮温/掩膜及逐层习性编号逐位一致，max|ΔTB|=0 K、RT失败数0；无雪陆地、积雪陆地和海岸各1像元×26通道通过，透明冷大气/黑体地表边界误差0 K；独立官方向量接口对照发射率差0≤1e-10。2-worker海陆入口测试的CH1/9/19/23/26与串行结果逐位一致，12-worker未实测。跨月、V/H、双边带表、缺测、时间异常、缓存重放及成品重载测试见 `tests/sealand/` 和汇总 `logs/sealand_20261103/validation_summary.json`。这些是当前单场景的有限像元测试，没有运行整场，未完成独立多场景科学精度验证，也未验证完整真实海洋足迹的卷积回归。
+  - 资产位于 `data/telsem2_v1/`（约377 MiB），`manifest.json` 记录官方来源、编译命令、原始包及逐文件SHA-256和版权声明；独立Fortran工具不替换RT MEX。新增结果位于本Pro `results/sealand/`，包含地表分类、月份、V/H发射率、失效原因、海陆/积雪分组统计和角度扩展说明，不覆盖历史成品。
+  - **保留限制**：TELSEM2为0.25°月气候态，并非当天积雪/土壤/植被模型；不含坡度、漫反射或雪层传输。首次SeaLand验收曾保留CH1/2的10.0 GHz；上方后续修正记录已将当前代码更新为10.65 GHz。旧 `logs/sealand_20261103/` 报告对应当时版本，不重写成新频率的验收结论，不能将26通道接通等同于全部通道精度通过。
+
+- **2026-10-25 已取消15轮后续扩库实验，恢复并保留G16为当前最佳配置**：以GitHub远程main与本地一致的 `53abafb5ffe30eb100b0eb5455adeb59e45c62cc` 为代码基准；默认 `habit_family='G16'`，保持fast8、8流＋8 μm、60层、海面及低频HG/高频MPH。生产主程序、选择器、LUT和生产MEX原本即与G16基准一致，本轮不改物理规则或科学阈值；移除后续15轮实验私有代码、测试、诊断结果、日志和新增等质量MEX，保留G16运行依赖、正式结果与基线夹具。34槽LUT/H34内核属于G16运行所需的资产，G16只使用许可的16种全局编号，不能误删或改成16槽。当前最佳是已测试配置中的选择，不代表普遍最优；1月13日高频平均h=0.489885481352，既有三项G9冷尾门槛未通过的限制保留。两个场景的正式G16亮温仍位于各自公共场景目录。清理前已做独立文件备份并逐文件校验，记录见 `logs/g16_restore_20261025.json`；回退后冻结基线及串行3柱×26通道G16回归通过，max|ΔTB|=0 K≤1e-8 K，逐层编号及低频HG掩码/有效亮温逐位一致；MATLAB退出码0，未启动整场或任何新实验。
+
 - **2026-10-21 用户指定默认候选模式为G16**：主程序配置区使用 `habit_family='G16'`，可选G9/G16/G27/G34；底层 `habit_count=34` 保持不变。G9为原九种，G16追加七种聚合体，G27追加十八种单晶，G34为全部候选。此为用户指定的配置切换，不改变下述冷尾验收结论，也不代表多场景精度已验证。
   - 验证：冻结基线通过；`test_habit_mode_config` 四模式数量/编号、默认G16、G34兼容、非法模式拒绝及旧内核控制配置通过；`test_habit_family_trial('unit')` 通过。`test_tb_product_large('scene')` 串行三柱26通道相对既有G16参考max|ΔTB|=0 K≤1e-8 K，逐层ID、紧凑保存及重载复用通过，报告 `tests/tp3731e928_3ff4_4f2d_98d3_b77e3d47a3f5/report.json`；未启动整场。
 
@@ -148,6 +158,37 @@ WRF（P3 微物理，mp_physics=50）→ DOTLRT 前向模型的单冰相迁移�
 
 ## 4. 运行流程与命令
 
+当前两入口按[NSMC MWRI-RM性能参数](https://www.nsmc.org.cn/nsmc/cn/instrument/MWRI-RM.html)采用以下中心频率及双边带（GHz），带内仍沿用现有计算方案，未增加真实光谱响应函数积分：
+
+| 通道 | 中心频率/双边带（GHz） | 极化 |
+| --- | --- | --- |
+| CH1/2 | 10.65 | V/H |
+| CH3/4、CH5/6、CH7/8 | 18.7、23.8、36.5 | 各V/H |
+| CH9/10 | 89.0 | V/H |
+| CH11/12、CH13/14、CH15/16、CH17/18 | 50.30、52.61、53.24、53.75 | 各V/H |
+| CH19—22 | 118.7503±3.2、±2.1、±1.4、±1.2 | V |
+| CH23 | 165.5±0.75 | V |
+| CH24—26 | 183.31±2.0、±3.4、±7.0 | V |
+
+频率修正的验证与新成品路径见 `logs/frequency_1065_20261103/report.json`；原10.0 GHz报告和成品只作历史参考，不自动重算或覆盖。
+
+**SeaLand独立入口**：修改 `DOTLRT_FY3G_MWRI_Main_SeaLand.m` 配置区，或用既有 `p3_run_override` 指定场景。默认最多12 workers；输入只读，成功后删除本次native临时工作区，精确Mie查找表保留。以下是已配对场景的单像元示例，不启动整场：
+
+```matlab
+cd('/home/heym/project/FY3G/DOTLRT_P3ICE_Pro');
+q=jsondecode(fileread('logs/sealand_20261103/pixels.json'));
+p3_run_override=struct('scene_root','/home/heym/MWRI_TB_Platform', ...
+    'dataset','ERA5','single_scene',q.scene,'wrf_filename',q.wrf, ...
+    'mwri_filename',q.observation,'fov_subset',467,'line_subset',31, ...
+    'flag_parallel',0,'num_workers',1,'flag_beam_convolve',0);
+run('DOTLRT_FY3G_MWRI_Main_SeaLand.m');
+```
+
+- 行号沿用场景名 `(first,last]`：本例场景 `1311to1413` 对应原观测1基1312—1413行，`line_subset=31` 表示选区内第31行；S1/S2定位分别处理。
+- 默认成品：`results/sealand/<场景>/<run_identity>/DOTLRT_TB_<场景>_MPH_SeaLand_G16_F1065.mat`。相同身份完整成品通过校验后复用；本入口拒绝overwrite，不影响原海洋入口的覆盖模式规则。
+- `surface_states{1/2}` 记录各组像元、地表类型/无效原因、图集月份及身份。`land_index` 关联 `emissivity_v/h` 第一维，后两维是 `frequencies`（GHz）和 `angles_deg`；求解器反射率为1−发射率。`invalid_reason` 使用 `invalid_reason_flags` 位定义，512表示未请求像元。`meta_out.surface_statistics` 采用既有OMB定义分组诊断，不用于调参。
+- 官方图集源包保留于 `archive/telsem2_sources_20261103/`；重建工具为 `python3 -B tools/sealand/install_telsem2.py <官方源包路径>`，拒绝覆盖已存在安装。版权说明沿用官方模块，未推定可对外分发授权。
+
 流程：输入/通道检查 → 单个最终MAT的身份/完整性校验及复用 → 在内存准备大气、PSD及最终习性选择 → 旧场景哨兵 → 逐通道RT与内存HV复用 → 卷积/统计 → 原子保存唯一最终MAT。场景中间数据从源头不落盘，不需要计算结束后遍历删除场景缓存。
 
 **Pro 当前入口（2026-10-21）**：直接运行本目录 `DOTLRT_FY3G_MWRI_Main_Ver8.m`，无需新启动器或日常必填参数。默认 `habit_family='G16'`、`habit_count=34`、`rt_profile='tb_only_dd8'`、`rt_num_streams=8`；`habit_count=9` 仅供旧九种内核回归，旧 LUT/MEX 不覆盖。
@@ -156,7 +197,7 @@ WRF（P3 微物理，mp_physics=50）→ DOTLRT 前向模型的单冰相迁移�
 run('/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m');
 ```
 
-- **唯一正式输出**：在输入场景目录（`scene_root/dataset/single_scene/`）保存 `DOTLRT_TB_<场景>_MPH_G16.mat`；G9/G27/G34对应后缀为 `_G9`/`_G27`/`_G34`，不在Pro的results中再存一份。后缀即候选集合模式；底层 LUT/MEX 容量固定为34种，实际候选集合以模式后缀及内嵌映射为准。MAT内含亮温/掩码、观测与几何、`meta_out`来源及校验信息、`freeze`习性记录；`meta_out.freeze_file`和scene_workspace为空，`selection_storage=embedded_freeze`。`meta_out.habit_mapping`保存内部编号与ARTS ID映射。像元子集保存在本Pro的 `results/subsets/<场景>/<身份>/`；capture_rt_fixture测试保存在 `tests/tb_only_artifacts/<身份>/`，不发布到共享场景目录。
+- **唯一正式输出**：在输入场景目录（`scene_root/dataset/single_scene/`）保存 `DOTLRT_TB_<场景>_MPH_G16_F1065.mat`；G9/G27/G34对应候选后缀替换G16，均保留 `_F1065` 频率版本标记，不在Pro的results中再存一份。底层 LUT/MEX 容量固定为34种，实际候选集合以模式后缀及内嵌映射为准。MAT内含亮温/掩码、观测与几何、`meta_out`来源及校验信息、`freeze`习性记录；`meta_out.freeze_file`和scene_workspace为空，`selection_storage=embedded_freeze`。`meta_out.habit_mapping`保存内部编号与ARTS ID映射。像元子集保存在本Pro的 `results/subsets/<场景>/<身份>/`；capture_rt_fixture测试保存在 `tests/tb_only_artifacts/<身份>/`，不发布到共享场景目录。原无频率标记的历史成品保留。
 - 候选映射（按内部编号1–34顺序）：`[1 29 33 8 28 22 18 20 21 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 19 23 24 26 27 30 31 32 34 36]`。0仍为现有回退状态；内部27是200档冰球，内部34是 BrownFrancis6ColumnRosette。没有液态ID25，也没有把ID36冒标为37。
 - 新冻结库及摘要：`data/habit_lut_arts34_v1.mat`、`data/habit_lut_arts34_v1.mat.json`；原九种直接复制本地旧频率库数值，其余25种来自[官方1.1.0 TOR数据](https://zenodo.org/records/4646605)，不外推缺失数据。使用同版 MATLAB 接口，原始数据/许可/下载校验记录保存在 `data/arts34_sources_v1/`。尺寸采用 NetCDF 的精确 ShapeData；仅对真实同Dmax质量变体沿用原有合并规则。温度190/230/270 K、线性频率插值、CH23使用165.5 GHz光学约定、g修正关闭均保持。
 - 构建记录：`logs/arts34_native_plan_v1.json`、`logs/arts34_native_build_v1.json`。新内核分别为 `mex_matlab_mrt_P3ICE_MPH_CACHE_H34_V1`、`mex_matlab_mrt_P3ICE_MPH_ONLINE_H34_V1`、`mex_matlab_mrt_P3ICE_TBONLY_DD4_H34_V1`、`mex_matlab_mrt_P3ICE_TBONLY_DD8_H34_V1`；参考路径也使用支持34种的新内核。生产仍使用本项目原有共享单粒子 Mie 工厂，查表身份不变；场景亮温及预处理身份包含新库/映射/构建清单/MEX校验值，禁止沿用九种亮温结果。

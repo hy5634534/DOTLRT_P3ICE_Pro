@@ -30,3 +30,13 @@ results/h_*/
 tests/tp*/
 tests/arts34_cooling_*/
 tests/memory_output_unit_*/
+# SeaLand 本地备份、第三方图集/编译产物与原始测试日志
+/archive/before_sealand_20261103/
+/archive/before_frequency_1065_20261103/
+/archive/telsem2_sources_20261103/
+/data/telsem2_v1/*
+!/data/telsem2_v1/manifest.json
+/logs/sealand_20261103/*.log
+/logs/sealand_20261103/*.exitcode
+/logs/frequency_1065_20261103/*.log
+/logs/frequency_1065_20261103/*.exitcode

@@ -166,12 +166,12 @@ for idx = 1:length(scene_list)
     start_line = str2num(part1)+1; %#ok<ST2NM>
     num_scanline = str2num(part2)+1 - start_line; %#ok<ST2NM>
     orbit_height = 407;
-    frequency_channel = {'CH1-10V GHz','CH2-10H GHz','CH3-18.7V GHz','CH4-18.7H GHz','CH5-23.8V GHz','CH6-23.8H GHz','CH7-36.5V GHz','CH8-36.5H GHz','CH9-89V GHz','CH10-89H GHz',...
+    frequency_channel = {'CH1-10.65V GHz','CH2-10.65H GHz','CH3-18.7V GHz','CH4-18.7H GHz','CH5-23.8V GHz','CH6-23.8H GHz','CH7-36.5V GHz','CH8-36.5H GHz','CH9-89V GHz','CH10-89H GHz',...
         'CH11-50.3V GHz','CH12-50.3H GHz','CH13-52.61V GH', 'CH14-52.61H GHz','CH15-53.24V GHz','CH16-53.24H GHz','CH17-53.75V GHz','CH18-53.75H GHz','CH19-118.7503+3.2V GHz',...
         'CH20-118.7503+2.1V GHz','CH21-118.7503+1.4V GHz','CH22-118.7503+1.2V GHz','CH23-165.5+0.75V GHz', 'CH24-183.31+2.0V GHz','CH25-183.31+3.4V GHz', 'CH26-183.31+7.0V GHz'};
     num_streams = 8; surface_angles = 0:10:80; num_surface_angles = length(surface_angles);
     f0 = 118.7503; f1 = 183.31;
-    DOTLRT_freq_spec=[10,0,0,200,0.05,1;  10,0,0,200,0.05,2;  18.7,0,0,200,0.05,3;  18.7,0,0,200,0.05,4;
+    DOTLRT_freq_spec=[10.65,0,0,200,0.05,1;  10.65,0,0,200,0.05,2;  18.7,0,0,200,0.05,3;  18.7,0,0,200,0.05,4;
                       23.8,0,0,200,0.05,5; 23.8,0,0,200,0.05,6; 36.5,0,0,200,0.05,7;  36.5,0,0,200,0.05,8;
                       89,0,0,200,0.05,9;   89,0,0,200,0.05,10;  50.3,0,0,200,0.05,11; 50.3,0,0,200,0.05,12;
                       52.61,0,0,200,0.05,13; 52.61,0,0,200,0.05,14; 53.24,0,0,200,0.05,15; 53.24,0,0,200,0.05,16;
@@ -409,7 +409,7 @@ for idx = 1:length(scene_list)
         output_dir=char(java.io.File(experiment_output_dir).getCanonicalPath());
         assert(startsWith(output_dir,[pdir filesep]),'P3:ExperimentOutput','Experiment output must stay inside Pro');
     end
-    TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s.mat',date,physics_mode,result_suffix));
+    TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s_F1065.mat',date,physics_mode,result_suffix));
     scene_TB='';if isempty(fov_subset)&&isempty(line_subset),scene_TB=TB_filename;end
     store_reused=false;
     if strcmp(mode,'continue')&&reuse_complete_result&&flag_save==1
