@@ -496,24 +496,27 @@ for idx = 1:length(scene_list)
         atmos_filename=fullfile(D.folder,sprintf('P3_Atmos_%s.mat',date));
         spacing_km=[2.20 11.64];                 % FOV(沿轨) x 扫描线(交轨) 像元间距
         fwhm_imag_km=[5 8]; fwhm_sound_km=[4 7]; % 89 GHz / 183 GHz 代表足迹
+        hydvars={'RWC','CWC','PICE','PNICE','QIR','QIB'};
+        apslots=[8 6 7 9 10 22];                 % QRAIN,QCLOUD,QICE,QNICE,QIR,QIB
         P3atm=struct();
-        % 成像组 (S1 helper 网格; A1.ap 为 px1 顺序 [np,1,59], 回填成像网格)
+        % 成像组 (S1 helper 网格; A1.ap 为 px1 顺序 [np,1,59], 回填 [nfov,nline,59])
         if any([CH.grp]==1)
             i1v=sub2ind([nfov nline],px1(:,1),px1(:,2));
-            P3atm.RWC_imag=nan(nfov,nline,59); P3atm.CWC_imag=P3atm.RWC_imag; P3atm.PICE_imag=P3atm.RWC_imag;
-            P3atm.PNICE_imag=P3atm.RWC_imag; P3atm.QIR_imag=P3atm.RWC_imag; P3atm.QIB_imag=P3atm.RWC_imag;
-            P3atm.RWC_imag(i1v,:)=squeeze(A1.ap{8});   P3atm.CWC_imag(i1v,:)=squeeze(A1.ap{6});   P3atm.PICE_imag(i1v,:)=squeeze(A1.ap{7});
-            P3atm.PNICE_imag(i1v,:)=squeeze(A1.ap{9}); P3atm.QIR_imag(i1v,:)=squeeze(A1.ap{10}); P3atm.QIB_imag(i1v,:)=squeeze(A1.ap{22});
+            for hi=1:numel(hydvars)
+                fld=nan(nfov*nline,59);
+                fld(i1v,:)=reshape(A1.ap{apslots(hi)},[],59);
+                P3atm.([hydvars{hi} '_imag'])=reshape(fld,nfov,nline,59);
+            end
             P3atm.Lat_imag=Lat_MWRI_imag; P3atm.Long_imag=Long_MWRI_imag;
         end
         % 探测组 (S2 原生网格; apS 已为 [nfov,nline,59])
         if any([CH.grp]==2)
-            P3atm.RWC_sound=apS{8}; P3atm.CWC_sound=apS{6}; P3atm.PICE_sound=apS{7};
-            P3atm.PNICE_sound=apS{9}; P3atm.QIR_sound=apS{10}; P3atm.QIB_sound=apS{22};
+            for hi=1:numel(hydvars)
+                P3atm.([hydvars{hi} '_sound'])=apS{apslots(hi)};
+            end
             P3atm.Lat_sound=Lat_MWRI_sound; P3atm.Long_sound=Long_MWRI_sound;
         end
         % 3km 足迹卷积 (与亮温波束卷积同款 2D 高斯, 逐层)
-        hydvars={'RWC','CWC','PICE','PNICE','QIR','QIB'};
         for hi=1:numel(hydvars)
             for suf={'imag','sound'}
                 fn=[hydvars{hi} '_' suf{1}];
