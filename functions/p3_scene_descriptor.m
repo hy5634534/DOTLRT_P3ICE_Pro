@@ -10,7 +10,11 @@ D=struct('scene',scene,'slc',[t{2} 'to' t{3}],'range',[first+1 last], ...
     'folder',fullfile(opts.scene_root,dataset,scene));
 assert(isfolder(D.folder),'P3:SceneDirectory','Missing scene directory: %s',D.folder);
 D.hdf=choose(D.folder,opts.mwri_filename,'FY3G*.HDF','HDF');
-D.wrf=choose(D.folder,opts.wrf_filename,'wrfout*','WRF');
+wrf_folder=D.folder;
+if isfield(opts,'wrf_root')&&~isempty(opts.wrf_root)
+    wrf_folder=fullfile(opts.wrf_root,scene);
+end
+D.wrf=choose(wrf_folder,opts.wrf_filename,'wrfout*','WRF');
 info=ncinfo(D.wrf);names={info.Variables.Name};
 required={'XLAT','XLONG','P','PB','PH','PHB','T','QVAPOR','QCLOUD','QRAIN','QICE', ...
     'QNICE','QIR','QIB','TSK','U10','V10','LANDMASK','Times'};

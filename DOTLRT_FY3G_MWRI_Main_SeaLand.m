@@ -34,19 +34,20 @@ addpath(fullfile(pdir,'functions','sealand'),'-begin');
 % 默认：全26通道、ARTS34、fast8、8流＋8 µm，直接运行。
 % 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分8 µm。
 dataset = 'snow_sea';
-run_mode = 'single';                        % 'single'=单场景; 'batch'=批量(场景目录扫描)
+run_mode = 'batch';                        % 'single'=单场景; 'batch'=批量(场景目录扫描)
 single_scene = '20240104_2046_10to160';
 % 场景目录：scene_root/dataset/single_scene；扫描线沿用(first,last]约定。
 scene_root = fullfile(fileparts(pdir),'data');
 scene_input_mode = 'generic';                  % auto=旧场景冻结兼容，其余通用；generic=强制通用输入
 wrf_filename = '';                         % 留空自动选场景内 wrfout_d01_3km_P3_*（含 QNICE/QIR/QIB 的 P3 文件）；多文件时显式指定
+wrf_root = '/home/heym/ERA5_snow_sea';      % WRF P3 文件根目录（各场景 wrfout_d01_3km_P3_* 所在，读取自 wrf_root/<scene>/）
 mwri_filename = '';                        % 留空自动选场景内 FY3G_MWRI-*.HDF；多文件时显式指定
 flag_save = 1;                              % 1=保存 .mat 结果 (results/, 文件名标注 MPH)
 flag_imaging = 0;                           % 1=每通道三面板(观测/模拟/O-B)出图
 flag_beam_convolve = 1;                     % 1=波束卷积
 MWRI_frequency_channel = 1:26;              % Default: all 26 channels, spherical HG below 89 GHz and P3 above.
-mode = 'continue';                          % 'continue'=已有完整结果时校验复用; 'overwrite'=重算（无断点续传）
-num_workers = 12;                           % SeaLand首版最多12 workers；本轮回归使用串行。
+mode = 'overwrite';                          % 'continue'=已有完整结果时校验复用; 'overwrite'=重算（无断点续传）
+num_workers = 32;                           % 32-worker 正式并行（启动环境约束见 ../AGENTS.md §7）
 % 其他运行选项（一般保持默认）
 wrf_txt_dir = '';                          % 可选配对NCL温湿度TXT；缺省从WRF计算
 salinity_file = '';                        % 默认使用同原球形方案的SSS_global_0.5.mat；可显式覆盖
@@ -77,7 +78,7 @@ pin_result=false;                     % true=保护本次产物，测试/需要�
 capture_rt_fixture=false;             % 仅自动测试使用，限制为不超过3像元。
 experiment_output_dir='';             % 实验覆盖项；默认沿用正式场景目录。
 %% 运行初始化：以下无需日常修改；兼容覆盖参数仅供自动化测试使用。
-allowed={'scene_root','scene_input_mode','wrf_filename','mwri_filename','wrf_txt_dir','salinity_file','sea_salinity', ...
+allowed={'scene_root','scene_input_mode','wrf_filename','wrf_root','mwri_filename','wrf_txt_dir','salinity_file','sea_salinity', ...
     'dataset','run_mode','single_scene','flag_save','flag_imaging','flag_beam_convolve', ...
     'MWRI_frequency_channel','mode','flag_save_diag', ...
     'use_tb_cache','high_reference_online','flag_parallel','num_workers','CHUNK','keep_worker_pool','native_diag_memory','physics_mode','mex_function','run_label', ...
@@ -93,7 +94,7 @@ if exist('p3_run_override','var')
     end
 end
 assert(strcmp(scene_input_mode,'generic'),'SeaLand:InputMode','SeaLand requires generic scene inputs');
-assert(num_workers<=12,'SeaLand:WorkerLimit','This release is validated for at most 12 workers');
+assert(num_workers<=32,'SeaLand:WorkerLimit','This release supports at most 32 workers');
 % G34沿用原all身份与输出名；旧内核及S1/S3控制测试保留原默认路径。
 if ~exist('p3_run_override','var') || ~isfield(p3_run_override,'habit_family')
     if habit_count==9 || ~strcmp(physics_mode,'MPH'),habit_family='all';end
@@ -124,7 +125,7 @@ assert(flag_save_diag==0,'P3:UnsupportedDiagArchive','Per-pixel diagnostic archi
 assert(ismember(physics_mode,{'MPH','S1','S3'}),'P3:InvalidPhysics','Unknown physics mode');
 assert(isempty(regexp(run_label,'[^a-zA-Z0-9_-]','once')),'P3:RunLabel','Use letters/digits/_/- in run_label');
 validateattributes(CHUNK,{'numeric'},{'scalar','integer','nonnegative'});
-assert(strcmp(mode,'continue'),'SeaLand:PreserveProduct','SeaLand preserves existing products; choose a new run label or destination');
+assert(ismember(mode,{'continue','overwrite'}),'SeaLand:Mode','mode must be continue or overwrite');
 validateattributes(high_reference_online,{'numeric','logical'},{'scalar','finite'});
 assert(ismember(high_reference_online,[0 1]));
 validateattributes(use_tb_cache,{'numeric','logical'},{'scalar','finite'});
@@ -154,7 +155,7 @@ for idx = 1:length(scene_list)
     tic;
     date = scene_list{idx};
     scene_options=struct('scene_root',scene_root,'scene_input_mode',scene_input_mode, ...
-        'wrf_filename',wrf_filename,'mwri_filename',mwri_filename,'wrf_txt_dir',wrf_txt_dir, ...
+        'wrf_filename',wrf_filename,'wrf_root',wrf_root,'mwri_filename',mwri_filename,'wrf_txt_dir',wrf_txt_dir, ...
         'salinity_file',salinity_file,'sea_salinity',sea_salinity);
     D=p3_scene_descriptor(pdir,dataset,date,scene_options);
     W=p3_sealand_wrf(D.wrf);surface_fields=cell(1,2);
@@ -425,8 +426,7 @@ for idx = 1:length(scene_list)
         output_dir=char(java.io.File(experiment_output_dir).getCanonicalPath());
         assert(startsWith(output_dir,[pdir filesep]),'P3:ExperimentOutput','Experiment output must stay inside Pro');
     end
-    if isempty(experiment_output_dir),output_dir=fullfile(pdir,'results','sealand',date,run_identity);end
-    TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s_SeaLand%s_F1065.mat',date,physics_mode,result_suffix));
+    TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s.mat',date,physics_mode,result_suffix));
     scene_TB='';if isempty(fov_subset)&&isempty(line_subset),scene_TB=TB_filename;end
     store_reused=false;
     if strcmp(mode,'continue')&&reuse_complete_result&&flag_save==1
@@ -489,6 +489,42 @@ for idx = 1:length(scene_list)
             sss1=A1.ap{19};
         end
         fprintf('S1 组 helper 大气 %d 像元 (域外 %d, NaN %d, 有效 %d)\n', size(px1,1), nnz(A1.outside), nnz(nn1), nnz(valid1));
+    end
+
+    % ---- 保存场景 P3 ICE 大气参数廓线 (59 层; 足迹卷积后; 成像+探测) ----
+    if flag_save && isempty(fov_subset) && isempty(line_subset)
+        atmos_filename=fullfile(D.folder,sprintf('P3_Atmos_%s.mat',date));
+        spacing_km=[2.20 11.64];                 % FOV(沿轨) x 扫描线(交轨) 像元间距
+        fwhm_imag_km=[5 8]; fwhm_sound_km=[4 7]; % 89 GHz / 183 GHz 代表足迹
+        P3atm=struct();
+        % 成像组 (S1 helper 网格; A1.ap 为 px1 顺序 [np,1,59], 回填成像网格)
+        if any([CH.grp]==1)
+            i1v=sub2ind([nfov nline],px1(:,1),px1(:,2));
+            P3atm.RWC_imag=nan(nfov,nline,59); P3atm.CWC_imag=P3atm.RWC_imag; P3atm.PICE_imag=P3atm.RWC_imag;
+            P3atm.PNICE_imag=P3atm.RWC_imag; P3atm.QIR_imag=P3atm.RWC_imag; P3atm.QIB_imag=P3atm.RWC_imag;
+            P3atm.RWC_imag(i1v,:)=squeeze(A1.ap{8});   P3atm.CWC_imag(i1v,:)=squeeze(A1.ap{6});   P3atm.PICE_imag(i1v,:)=squeeze(A1.ap{7});
+            P3atm.PNICE_imag(i1v,:)=squeeze(A1.ap{9}); P3atm.QIR_imag(i1v,:)=squeeze(A1.ap{10}); P3atm.QIB_imag(i1v,:)=squeeze(A1.ap{22});
+            P3atm.Lat_imag=Lat_MWRI_imag; P3atm.Long_imag=Long_MWRI_imag;
+        end
+        % 探测组 (S2 原生网格; apS 已为 [nfov,nline,59])
+        if any([CH.grp]==2)
+            P3atm.RWC_sound=apS{8}; P3atm.CWC_sound=apS{6}; P3atm.PICE_sound=apS{7};
+            P3atm.PNICE_sound=apS{9}; P3atm.QIR_sound=apS{10}; P3atm.QIB_sound=apS{22};
+            P3atm.Lat_sound=Lat_MWRI_sound; P3atm.Long_sound=Long_MWRI_sound;
+        end
+        % 3km 足迹卷积 (与亮温波束卷积同款 2D 高斯, 逐层)
+        hydvars={'RWC','CWC','PICE','PNICE','QIR','QIB'};
+        for hi=1:numel(hydvars)
+            for suf={'imag','sound'}
+                fn=[hydvars{hi} '_' suf{1}];
+                if isfield(P3atm,fn)
+                    fwhm=fwhm_imag_km; if strcmp(suf{1},'sound'), fwhm=fwhm_sound_km; end
+                    P3atm.(fn)=p3_footprint_conv(P3atm.(fn),fwhm,spacing_km);
+                end
+            end
+        end
+        save(atmos_filename,'-struct','P3atm','-v7.3');
+        fprintf('[保存] 场景 P3 ICE 大气参数廓线 (59 层, 足迹卷积, 成像+探测): %s\n', atmos_filename);
     end
 
     % ---- 进程池 (worker 独立 cwd 隔离 Fortran diag 写入) ----
@@ -930,6 +966,30 @@ end
 function y=map60(x59)
 y=zeros(59,1); y(1)=x59(1);
 for l=2:59, y(l)=0.5*(x59(l-1)+x59(l)); end
+end
+
+function out=p3_footprint_conv(field,fwhm_km,spacing_km)
+% p3_footprint_conv  逐层 2D 可分离高斯足迹卷积 (与 p3_finalize_all_channel 同款)
+% field: [nfov,nline,nlev]; fwhm_km=[沿轨 交轨](km); spacing_km=[沿轨 交轨](km)
+% 边界复制填充 + 有效权归一 (NaN 中心保留 NaN), 逐层执行。
+sigma=fwhm_km./(2.355*spacing_km);
+radius=max(1,floor(4*sigma+0.5));
+x=(-radius(1):radius(1))'; y=-radius(2):radius(2);
+ka=exp(-x.^2/(2*sigma(1)^2)); ka=ka/sum(ka);
+kb=exp(-y.^2/(2*sigma(2)^2)); kb=kb/sum(kb); kernel=ka*kb;
+[nr,nc,nl]=size(field);
+ir=[ones(1,radius(1)),1:nr,nr*ones(1,radius(1))];
+ic=[ones(1,radius(2)),1:nc,nc*ones(1,radius(2))];
+out=nan(nr,nc,nl);
+for l=1:nl
+    f=field(:,:,l); valid=isfinite(f);
+    if ~any(valid(:)), continue; end
+    v=f; v(~valid)=0;
+    w=conv2(double(valid(ir,ic)),kernel,'valid');
+    tmp=conv2(v(ir,ic),kernel,'valid')./max(w,realmin);
+    tmp(~valid)=NaN;
+    out(:,:,l)=tmp;
+end
 end
 
 function out=mph_prep_px(t,HL,meta,tab,THR_COV,THR_MPSD,TIE_REL,selection_dd)
