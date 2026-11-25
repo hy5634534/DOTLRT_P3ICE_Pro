@@ -1,0 +1,1 @@
+PASS standalone reader: only one P3 MAT opened, zero WRF opens, 4 column integrals reproduced rtol=1e-12; both groups carry 3D coordinates

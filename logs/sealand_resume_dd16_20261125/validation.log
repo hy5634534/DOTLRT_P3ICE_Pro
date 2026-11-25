@@ -1,0 +1,250 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
+[Warning: Directory already exists.] 
+[> In Validate_SeaLand16 (line 5)
+In run (line 91)] 
+RT_RESOURCE_POLICY {"policy": "normal_idle_physical_cores_v1", "nice": 0, "workers": 8, "cpus": [19, 22, 26, 28, 29, 30, 31, 32], "sample_seconds": 2.0, "ranking": [{"cpu": 19, "busy_fraction": 0.0, "physical_core": ["0", "19"]}, {"cpu": 22, "busy_fraction": 0.0, "physical_core": ["0", "22"]}, {"cpu": 26, "busy_fraction": 0.0, "physical_core": ["0", "26"]}, {"cpu": 28, "busy_fraction": 0.0, "physical_core": ["0", "28"]}, {"cpu": 29, "busy_fraction": 0.0, "physical_core": ["0", "29"]}, {"cpu": 30, "busy_fraction": 0.0, "physical_core": ["0", "30"]}, {"cpu": 31, "busy_fraction": 0.0, "physical_core": ["0", "31"]}, {"cpu": 32, "busy_fraction": 0.0, "physical_core": ["0", "32"]}, {"cpu": 58, "busy_fraction": 0.0, "physical_core": ["1", "22"]}, {"cpu": 63, "busy_fraction": 0.0, "physical_core": ["1", "27"]}, {"cpu": 25, "busy_fraction": 0.002487562189054715, "physical_core": ["0", "25"]}, {"cpu": 90, "busy_fraction": 0.002487562189054715, "physical_core": ["0", "18"]}, {"cpu": 96, "busy_fraction": 0.002487562189054715, "physical_core": ["0", "24"]}, {"cpu": 132, "busy_fraction": 0.002487562189054715, "physical_core": ["1", "24"]}, {"cpu": 143, "busy_fraction": 0.002487562189054715, "physical_core": ["1", "35"]}, {"cpu": 93, "busy_fraction": 0.0025000000000000022, "physical_core": ["0", "21"]}, {"cpu": 107, "busy_fraction": 0.0025000000000000022, "physical_core": ["0", "35"]}, {"cpu": 131, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "23"]}, {"cpu": 133, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "25"]}, {"cpu": 134, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "26"]}, {"cpu": 142, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "34"]}, {"cpu": 20, "busy_fraction": 0.00497512437810943, "physical_core": ["0", "20"]}, {"cpu": 137, "busy_fraction": 0.00497512437810943, "physical_core": ["1", "29"]}, {"cpu": 95, "busy_fraction": 0.004987562189054717, "physical_core": ["0", "23"]}, {"cpu": 141, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "33"]}, {"cpu": 99, "busy_fraction": 0.005000125003125078, "physical_core": ["0", "27"]}, {"cpu": 89, "busy_fraction": 0.005025125628140725, "physical_core": ["0", "17"]}, {"cpu": 88, "busy_fraction": 0.009975124378109435, "physical_core": ["0", "16"]}, {"cpu": 128, "busy_fraction": 0.012450248756218918, "physical_core": ["1", "20"]}, {"cpu": 52, "busy_fraction": 0.012500000000000011, "physical_core": ["1", "16"]}, {"cpu": 125, "busy_fraction": 0.020025871933927075, "physical_core": ["1", "17"]}, {"cpu": 139, "busy_fraction": 0.025125628140703515, "physical_core": ["1", "31"]}, {"cpu": 138, "busy_fraction": 0.027500000000000024, "physical_core": ["1", "30"]}, {"cpu": 127, "busy_fraction": 0.03249999999999997, "physical_core": ["1", "19"]}, {"cpu": 126, "busy_fraction": 0.03749999999999998, "physical_core": ["1", "18"]}, {"cpu": 140, "busy_fraction": 0.05473880597014924, "physical_core": ["1", "32"]}, {"cpu": 106, "busy_fraction": 0.0771144278606965, "physical_core": ["0", "34"]}, {"cpu": 136, "busy_fraction": 0.09296482412060303, "physical_core": ["1", "28"]}, {"cpu": 129, "busy_fraction": 0.09408403526919856, "physical_core": ["1", "21"]}, {"cpu": 105, "busy_fraction": 0.417910447761194, "physical_core": ["0", "33"]}, {"cpu": 109, "busy_fraction": 0.4975, "physical_core": ["1", "1"]}, {"cpu": 115, "busy_fraction": 0.49752487562189057, "physical_core": ["1", "7"]}, {"cpu": 78, "busy_fraction": 0.49998743718592964, "physical_core": ["0", "6"]}, {"cpu": 1, "busy_fraction": 0.5, "physical_core": ["0", "1"]}, {"cpu": 3, "busy_fraction": 0.5, "physical_core": ["0", "3"]}, {"cpu": 4, "busy_fraction": 0.5, "physical_core": ["0", "4"]}, {"cpu": 7, "busy_fraction": 0.5, "physical_core": ["0", "7"]}, {"cpu": 8, "busy_fraction": 0.5, "physical_core": ["0", "8"]}, {"cpu": 9, "busy_fraction": 0.5, "physical_core": ["0", "9"]}, {"cpu": 13, "busy_fraction": 0.5, "physical_core": ["0", "13"]}, {"cpu": 14, "busy_fraction": 0.5, "physical_core": ["0", "14"]}, {"cpu": 15, "busy_fraction": 0.5, "physical_core": ["0", "15"]}, {"cpu": 39, "busy_fraction": 0.5, "physical_core": ["1", "3"]}, {"cpu": 40, "busy_fraction": 0.5, "physical_core": ["1", "4"]}, {"cpu": 45, "busy_fraction": 0.5, "physical_core": ["1", "9"]}, {"cpu": 47, "busy_fraction": 0.5, "physical_core": ["1", "11"]}, {"cpu": 48, "busy_fraction": 0.5, "physical_core": ["1", "12"]}, {"cpu": 49, "busy_fraction": 0.5, "physical_core": ["1", "13"]}, {"cpu": 51, "busy_fraction": 0.5, "physical_core": ["1", "15"]}, {"cpu": 72, "busy_fraction": 0.5, "physical_core": ["0", "0"]}, {"cpu": 74, "busy_fraction": 0.5, "physical_core": ["0", "2"]}, {"cpu": 77, "busy_fraction": 0.5, "physical_core": ["0", "5"]}, {"cpu": 82, "busy_fraction": 0.5, "physical_core": ["0", "10"]}, {"cpu": 83, "busy_fraction": 0.5, "physical_core": ["0", "11"]}, {"cpu": 84, "busy_fraction": 0.5, "physical_core": ["0", "12"]}, {"cpu": 108, "busy_fraction": 0.5, "physical_core": ["1", "0"]}, {"cpu": 110, "busy_fraction": 0.5, "physical_core": ["1", "2"]}, {"cpu": 114, "busy_fraction": 0.5, "physical_core": ["1", "6"]}, {"cpu": 116, "busy_fraction": 0.5, "physical_core": ["1", "8"]}, {"cpu": 118, "busy_fraction": 0.5, "physical_core": ["1", "10"]}, {"cpu": 113, "busy_fraction": 0.5024751243781094, "physical_core": ["1", "5"]}, {"cpu": 50, "busy_fraction": 0.5024875621890548, "physical_core": ["1", "14"]}], "selection_unix": 1795537433.2186549, "selection_scope": "At job start; fixed affinity during job; no priority changes to other processes", "all_existing_threads_pinned": true}
+[selection] fast8: initial 8 um, refine 2 um; trial=1
+20240104_1827_1311to1413
+1311to1413
+ 20240104_1827_1311to1413 |  1312:1413 (n=102) |  [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | =1 (workers=8)
+: S1/S2  492 fov x 102 
+[] /WRF=2024-01-04_19:00:00S1/S2WRF 4.33..7.19 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=a78418b698bceadb73c4df6d2b5f64e4 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 3 fov x 1  = 3  x 1 
+ch2: 3 fov x 1  = 3  x 1 
+ch3: 3 fov x 1  = 3  x 1 
+ch4: 3 fov x 1  = 3  x 1 
+ch5: 3 fov x 1  = 3  x 1 
+ch6: 3 fov x 1  = 3  x 1 
+ch7: 3 fov x 1  = 3  x 1 
+ch8: 3 fov x 1  = 3  x 1 
+ch9: 3 fov x 1  = 3  x 1 
+ch10: 3 fov x 1  = 3  x 1 
+ch11: 3 fov x 1  = 3  x 1 
+ch12: 3 fov x 1  = 3  x 1 
+ch13: 3 fov x 1  = 3  x 1 
+ch14: 3 fov x 1  = 3  x 1 
+ch15: 3 fov x 1  = 3  x 1 
+ch16: 3 fov x 1  = 3  x 1 
+ch17: 3 fov x 1  = 3  x 1 
+ch18: 3 fov x 1  = 3  x 1 
+ch19: 3 fov x 1  = 3  x 2 
+ch20: 3 fov x 1  = 3  x 2 
+ch21: 3 fov x 1  = 3  x 2 
+ch22: 3 fov x 1  = 3  x 2 
+ch23: 3 fov x 1  = 3  x 2 
+ch24: 3 fov x 1  = 3  x 2 
+ch25: 3 fov x 1  = 3  x 2 
+ch26: 3 fov x 1  = 3  x 2 
+[identity] inputs=6609089a80ccae779821aaaf508d7c38 run=5c00f30d7a503d797d834c5dad3ce491 mode=continue physics=MPH
+S1  helper  3  ( 0, NaN 0,  3)
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 8).
+[pool] 8 workers; reused=0; native_diag=/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/scratch/20261125T002358462_tp1eb3e322_5ad6_4438_84ba_278571c2e171
+ch1: prep  (3 ,  3, )
+ch2: prep  (3 ,  3, )
+ch3: prep  (3 ,  3, )
+ch4: prep  (3 ,  3, )
+ch5: prep  (3 ,  3, )
+ch6: prep  (3 ,  3, )
+ch7: prep  (3 ,  3, )
+ch8: prep  (3 ,  3, )
+  [prep] grp1 3  PSD+
+ch9: dd/4 check 4 layers, unstable fallback 1 layers, 0.271 seconds
+ch9: prep  (3 ,  3, +dd/4)
+ch10: prep  (3 ,  3, )
+ch11: prep  (3 ,  3, )
+ch12: prep  (3 ,  3, )
+ch13: prep  (3 ,  3, )
+ch14: prep  (3 ,  3, )
+ch15: prep  (3 ,  3, )
+ch16: prep  (3 ,  3, )
+ch17: prep  (3 ,  3, )
+ch18: prep  (3 ,  3, )
+  [prep] grp2 3  PSD+
+ch19: dd/4 check 10 layers, unstable fallback 0 layers, 0.278 seconds
+ch19: prep  (3 ,  3, +dd/4)
+ch20: prep  (3 ,  3, )
+ch21: prep  (3 ,  3, )
+ch22: prep  (3 ,  3, )
+ch23: prep  (3 ,  3, )
+ch24: prep  (3 ,  3, )
+ch25: prep  (3 ,  3, )
+ch26: prep  (3 ,  3, )
+[] MAT 71 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  2.5 s (RT  3,  0,  0,  74 s)
+ch1 :  3 |  74 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  3,  0,  0,  74 s)
+ch2 :  3 |  74 s
+
+=== RT ch3 CH3-18.7V GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.2 s (RT  6,  0,  0,  74 s)
+ch3 :  3 |  74 s
+
+=== RT ch4 CH4-18.7H GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  6,  0,  0,  74 s)
+ch4 :  3 |  74 s
+
+=== RT ch5 CH5-23.8V GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.2 s (RT  9,  0,  0,  75 s)
+ch5 :  3 |  75 s
+
+=== RT ch6 CH6-23.8H GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  9,  0,  0,  75 s)
+ch6 :  3 |  75 s
+
+=== RT ch7 CH7-36.5V GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  12,  0,  0,  75 s)
+ch7 :  3 |  75 s
+
+=== RT ch8 CH8-36.5H GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  12,  0,  0,  75 s)
+ch8 :  3 |  75 s
+
+=== RT ch9 CH9-89V GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  1.5 s (RT  15,  0,  0,  77 s)
+ch9 :  3 |  77 s
+
+=== RT ch10 CH10-89H GHz (grp1, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  15,  0,  0,  77 s)
+ch10 :  3 |  77 s
+
+=== RT ch11 CH11-50.3V GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  18,  0,  0,  77 s)
+ch11 :  3 |  77 s
+
+=== RT ch12 CH12-50.3H GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  18,  0,  0,  77 s)
+ch12 :  3 |  77 s
+
+=== RT ch13 CH13-52.61V GH (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  21,  0,  0,  77 s)
+ch13 :  3 |  77 s
+
+=== RT ch14 CH14-52.61H GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  21,  0,  0,  77 s)
+ch14 :  3 |  77 s
+
+=== RT ch15 CH15-53.24V GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  24,  0,  0,  77 s)
+ch15 :  3 |  77 s
+
+=== RT ch16 CH16-53.24H GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  24,  0,  0,  77 s)
+ch16 :  3 |  77 s
+
+=== RT ch17 CH17-53.75V GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  27,  0,  0,  78 s)
+ch17 :  3 |  78 s
+
+=== RT ch18 CH18-53.75H GHz (grp2, 3  x 1 ) ===
+  [ 1/1] 3  0.1 s (RT  27,  0,  0,  78 s)
+ch18 :  3 |  78 s
+
+=== RT ch19 CH19-118.7503+3.2V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  3.9 s (RT  33,  0,  0,  82 s)
+ch19 :  3 |  82 s
+
+=== RT ch20 CH20-118.7503+2.1V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  3.7 s (RT  39,  0,  0,  85 s)
+ch20 :  3 |  85 s
+
+=== RT ch21 CH21-118.7503+1.4V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  2.0 s (RT  45,  0,  0,  88 s)
+ch21 :  3 |  88 s
+
+=== RT ch22 CH22-118.7503+1.2V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  1.9 s (RT  51,  0,  0,  90 s)
+ch22 :  3 |  90 s
+
+=== RT ch23 CH23-165.5+0.75V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  1.9 s (RT  57,  0,  0,  91 s)
+ch23 :  3 |  92 s
+
+=== RT ch24 CH24-183.31+2.0V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  2.0 s (RT  63,  0,  0,  94 s)
+ch24 :  3 |  94 s
+
+=== RT ch25 CH25-183.31+3.4V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  3.0 s (RT  69,  0,  0,  97 s)
+ch25 :  3 |  97 s
+
+=== RT ch26 CH26-183.31+7.0V GHz (grp2, 3  x 2 ) ===
+  [ 1/1] 3  3.6 s (RT  75,  0,  0,  100 s)
+ch26 :  3 |  100 s
+
+RT :  75,  0,  0 |  0 RT  |  1.7 min
+00:25:40 FY3G MWRI  DOTLRT-MPH 
+       Bias         RMSE          
+     1   NaN   NaN
+     2   NaN   NaN
+     3   NaN   NaN
+     4   NaN   NaN
+     5   NaN   NaN
+     6   NaN   NaN
+     7   NaN   NaN
+     8   NaN   NaN
+     9   NaN   NaN
+    10   NaN   NaN
+    11   NaN   NaN
+    12   NaN   NaN
+    13   NaN   NaN
+    14   NaN   NaN
+    15   NaN   NaN
+    16   NaN   NaN
+    17   NaN   NaN
+    18   NaN   NaN
+    19   NaN   NaN
+    20   NaN   NaN
+    21   NaN   NaN
+    22   NaN   NaN
+    23   NaN   NaN
+    24   NaN   NaN
+    25   NaN   NaN
+    26   NaN   NaN
+
+[] ///home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/sealand_resume_dd16_20261125/finite/DOTLRT_TB_20240104_1827_1311to1413_MPH_G16.mat
+Parallel pool using the 'Processes' profile is shutting down.
+Elapsed time is 114.810584 seconds.
+SEALAND16_VALIDATION_PASS checks=78 order_delta_K=0 workers=8 nfail=0
+SOFTMIE_BUILD_FREQ_GHZ=    89.000
+SOFTMIE_DISK_HIT_FREQ_GHZ=    89.000
+SOFTMIE_BUILD_FREQ_GHZ=   115.550
+SOFTMIE_DISK_HIT_FREQ_GHZ=   115.550
+SOFTMIE_BUILD_FREQ_GHZ=   121.950
+SOFTMIE_DISK_HIT_FREQ_GHZ=   121.950
+SOFTMIE_BUILD_FREQ_GHZ=   116.650
+SOFTMIE_DISK_HIT_FREQ_GHZ=   116.650
+SOFTMIE_BUILD_FREQ_GHZ=   120.850
+SOFTMIE_DISK_HIT_FREQ_GHZ=   120.850
+SOFTMIE_BUILD_FREQ_GHZ=   117.350
+SOFTMIE_DISK_HIT_FREQ_GHZ=   117.350
+SOFTMIE_BUILD_FREQ_GHZ=   120.150
+SOFTMIE_DISK_HIT_FREQ_GHZ=   120.150
+SOFTMIE_BUILD_FREQ_GHZ=   117.550
+SOFTMIE_DISK_HIT_FREQ_GHZ=   117.550
+SOFTMIE_BUILD_FREQ_GHZ=   119.950
+SOFTMIE_DISK_HIT_FREQ_GHZ=   119.950
+SOFTMIE_BUILD_FREQ_GHZ=   164.750
+SOFTMIE_DISK_HIT_FREQ_GHZ=   164.750
+SOFTMIE_BUILD_FREQ_GHZ=   166.250
+SOFTMIE_DISK_HIT_FREQ_GHZ=   166.250
+SOFTMIE_BUILD_FREQ_GHZ=   181.310
+SOFTMIE_DISK_HIT_FREQ_GHZ=   181.310
+SOFTMIE_BUILD_FREQ_GHZ=   185.310
+SOFTMIE_DISK_HIT_FREQ_GHZ=   185.310
+SOFTMIE_BUILD_FREQ_GHZ=   179.910
+SOFTMIE_DISK_HIT_FREQ_GHZ=   179.910
+SOFTMIE_BUILD_FREQ_GHZ=   186.710
+SOFTMIE_DISK_HIT_FREQ_GHZ=   186.710
+SOFTMIE_BUILD_FREQ_GHZ=   176.310
+SOFTMIE_DISK_HIT_FREQ_GHZ=   176.310
+SOFTMIE_BUILD_FREQ_GHZ=   190.310
+SOFTMIE_DISK_HIT_FREQ_GHZ=   190.310

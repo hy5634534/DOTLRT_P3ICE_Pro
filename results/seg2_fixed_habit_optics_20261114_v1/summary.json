@@ -1,0 +1,208 @@
+{
+  "scope": "seg2_ID1_ID4_fixed_columns_optics_only",
+  "rt_calls": 0,
+  "workers_started": 0,
+  "default_changed": false,
+  "physical_selection_rules_changed": false,
+  "seg2_layers": 98,
+  "rows": 1680,
+  "frequency_plan": [
+    {
+      "channel": 9,
+      "group": 1,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 89.0,
+      "ARTS_frequency_GHz": 89.0,
+      "sideband_weight": 1.0
+    },
+    {
+      "channel": 10,
+      "group": 1,
+      "polarization": "H",
+      "sideband": 1,
+      "rt_frequency_GHz": 89.0,
+      "ARTS_frequency_GHz": 89.0,
+      "sideband_weight": 1.0
+    },
+    {
+      "channel": 19,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 115.5503,
+      "ARTS_frequency_GHz": 115.5503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 19,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 121.9503,
+      "ARTS_frequency_GHz": 121.9503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 20,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 116.6503,
+      "ARTS_frequency_GHz": 116.6503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 20,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 120.85029999999999,
+      "ARTS_frequency_GHz": 120.8503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 21,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 117.35029999999999,
+      "ARTS_frequency_GHz": 117.3503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 21,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 120.1503,
+      "ARTS_frequency_GHz": 120.1503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 22,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 117.5503,
+      "ARTS_frequency_GHz": 117.5503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 22,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 119.9503,
+      "ARTS_frequency_GHz": 119.9503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 23,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 164.75,
+      "ARTS_frequency_GHz": 165.5,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 23,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 166.25,
+      "ARTS_frequency_GHz": 165.5,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 24,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 181.31,
+      "ARTS_frequency_GHz": 181.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 24,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 185.31,
+      "ARTS_frequency_GHz": 185.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 25,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 179.91,
+      "ARTS_frequency_GHz": 179.91,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 25,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 186.71,
+      "ARTS_frequency_GHz": 186.71,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 26,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 176.31,
+      "ARTS_frequency_GHz": 176.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 26,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 190.31,
+      "ARTS_frequency_GHz": 190.31,
+      "sideband_weight": 0.5
+    }
+  ],
+  "input_proofs": [
+    {
+      "group": 1,
+      "pixels": 5,
+      "sha256": "8ef286330e4ef38e0e9158e280e6184db08fd8fdecc5db63979a5773f9f6ae79"
+    },
+    {
+      "group": 2,
+      "pixels": 5,
+      "sha256": "e31f3187c6800348c2ef2e170f983a7a57a50b7e56b1f0470d236dfba776da21"
+    }
+  ],
+  "max_production_r_replay_error": 0.0,
+  "max_mass_closure_relative_error": 1.1102230246251565e-15,
+  "fallback_bins": 0,
+  "temperature_clamped_layer_keys": 30,
+  "r_by_habit": {
+    "1": {
+      "min": 1.0248186507469619,
+      "max": 2.3012466285226703
+    },
+    "4": {
+      "min": 1.374749676093863,
+      "max": 6.881992864091503
+    }
+  },
+  "script_sha256": "639559910ad2e69e368f8087c6e6abb3c9dabf7a33528ad2b427d4672258ed7b",
+  "limits": [
+    "All positive-weight seg2 bins are in both habit tables; soft-sphere fallback not exercised or approximated.",
+    "Optics reconstructed from saved inputs/LUT using native formulas; no native optical kernel or RT executed.",
+    "Layer coefficient sums are not optical depth; no vertical thickness weighting or brightness prediction.",
+    "Equal sideband weights recorded; no nonlinear RT or channel brightness synthesis attempted.",
+    "Effective number after r is diagnostic: production scales optics and does not overwrite WRF or P3 inputs.",
+    "Only seg2 compared; all other segments untouched. No claim about h improvement."
+  ]
+}

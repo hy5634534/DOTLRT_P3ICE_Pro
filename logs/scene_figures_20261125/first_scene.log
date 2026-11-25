@@ -1,0 +1,57 @@
+FROZEN_PRODUCT_COUNT 1 RT=0
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+SCENE_PASS 20240102_1833_1200to1400 JPG=27 seconds=61.1
+SUMMARY scenes=1 failed=0 RT=0
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/Plot_Completed_SeaLand.py:41: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+  image = ax.pcolormesh(lon, lat, np.ma.masked_invalid(values), shading='auto',

@@ -1,0 +1,750 @@
+{"policy": "normal_idle_physical_cores_v1", "nice": 0, "workers": 32, "cpus": [16, 17, 20, 24, 34, 52, 53, 56, 57, 58, 61, 90, 93, 95, 101, 102, 103, 107, 126, 127, 131, 132, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143], "sample_seconds": 2.0, "ranking": [{"cpu": 16, "busy_fraction": 0.0, "physical_core": ["0", "16"]}, {"cpu": 17, "busy_fraction": 0.0, "physical_core": ["0", "17"]}, {"cpu": 24, "busy_fraction": 0.0, "physical_core": ["0", "24"]}, {"cpu": 34, "busy_fraction": 0.0, "physical_core": ["0", "34"]}, {"cpu": 52, "busy_fraction": 0.0, "physical_core": ["1", "16"]}, {"cpu": 93, "busy_fraction": 0.002487562189054715, "physical_core": ["0", "21"]}, {"cpu": 102, "busy_fraction": 0.002487562189054715, "physical_core": ["0", "30"]}, {"cpu": 137, "busy_fraction": 0.002487562189054715, "physical_core": ["1", "29"]}, {"cpu": 107, "busy_fraction": 0.0025000000000000022, "physical_core": ["0", "35"]}, {"cpu": 127, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "19"]}, {"cpu": 136, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "28"]}, {"cpu": 139, "busy_fraction": 0.0025000000000000022, "physical_core": ["1", "31"]}, {"cpu": 90, "busy_fraction": 0.0025125628140703626, "physical_core": ["0", "18"]}, {"cpu": 135, "busy_fraction": 0.0025125628140703626, "physical_core": ["1", "27"]}, {"cpu": 138, "busy_fraction": 0.00497512437810943, "physical_core": ["1", "30"]}, {"cpu": 140, "busy_fraction": 0.00497512437810943, "physical_core": ["1", "32"]}, {"cpu": 95, "busy_fraction": 0.004987562189054717, "physical_core": ["0", "23"]}, {"cpu": 53, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "17"]}, {"cpu": 61, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "25"]}, {"cpu": 126, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "18"]}, {"cpu": 142, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "34"]}, {"cpu": 134, "busy_fraction": 0.007462686567164145, "physical_core": ["1", "26"]}, {"cpu": 58, "busy_fraction": 0.007475124378109432, "physical_core": ["1", "22"]}, {"cpu": 56, "busy_fraction": 0.007500000000000007, "physical_core": ["1", "20"]}, {"cpu": 101, "busy_fraction": 0.007500000000000007, "physical_core": ["0", "29"]}, {"cpu": 132, "busy_fraction": 0.007500000000000007, "physical_core": ["1", "24"]}, {"cpu": 57, "busy_fraction": 0.009938305388327795, "physical_core": ["1", "21"]}, {"cpu": 20, "busy_fraction": 0.00995024875621886, "physical_core": ["0", "20"]}, {"cpu": 143, "busy_fraction": 0.010037688442211035, "physical_core": ["1", "35"]}, {"cpu": 103, "busy_fraction": 0.01243781094527363, "physical_core": ["0", "31"]}, {"cpu": 131, "busy_fraction": 0.012462686567164205, "physical_core": ["1", "23"]}, {"cpu": 141, "busy_fraction": 0.01490074380572387, "physical_core": ["1", "33"]}, {"cpu": 105, "busy_fraction": 0.04726368159203981, "physical_core": ["0", "33"]}, {"cpu": 100, "busy_fraction": 0.04976368159203981, "physical_core": ["0", "28"]}, {"cpu": 97, "busy_fraction": 0.09375, "physical_core": ["0", "25"]}, {"cpu": 94, "busy_fraction": 0.12060301507537691, "physical_core": ["0", "22"]}, {"cpu": 91, "busy_fraction": 0.16584158415841582, "physical_core": ["0", "19"]}, {"cpu": 99, "busy_fraction": 0.20449004975124374, "physical_core": ["0", "27"]}, {"cpu": 104, "busy_fraction": 0.20500000000000002, "physical_core": ["0", "32"]}, {"cpu": 98, "busy_fraction": 0.2810945273631841, "physical_core": ["0", "26"]}, {"cpu": 9, "busy_fraction": 0.4975, "physical_core": ["0", "9"]}, {"cpu": 119, "busy_fraction": 0.4975, "physical_core": ["1", "11"]}, {"cpu": 36, "busy_fraction": 0.49776119402985075, "physical_core": ["1", "0"]}, {"cpu": 112, "busy_fraction": 0.49827105826160506, "physical_core": ["1", "4"]}, {"cpu": 3, "busy_fraction": 0.5, "physical_core": ["0", "3"]}, {"cpu": 5, "busy_fraction": 0.5, "physical_core": ["0", "5"]}, {"cpu": 6, "busy_fraction": 0.5, "physical_core": ["0", "6"]}, {"cpu": 8, "busy_fraction": 0.5, "physical_core": ["0", "8"]}, {"cpu": 10, "busy_fraction": 0.5, "physical_core": ["0", "10"]}, {"cpu": 12, "busy_fraction": 0.5, "physical_core": ["0", "12"]}, {"cpu": 13, "busy_fraction": 0.5, "physical_core": ["0", "13"]}, {"cpu": 37, "busy_fraction": 0.5, "physical_core": ["1", "1"]}, {"cpu": 39, "busy_fraction": 0.5, "physical_core": ["1", "3"]}, {"cpu": 41, "busy_fraction": 0.5, "physical_core": ["1", "5"]}, {"cpu": 43, "busy_fraction": 0.5, "physical_core": ["1", "7"]}, {"cpu": 48, "busy_fraction": 0.5, "physical_core": ["1", "12"]}, {"cpu": 49, "busy_fraction": 0.5, "physical_core": ["1", "13"]}, {"cpu": 50, "busy_fraction": 0.5, "physical_core": ["1", "14"]}, {"cpu": 79, "busy_fraction": 0.5, "physical_core": ["0", "7"]}, {"cpu": 83, "busy_fraction": 0.5, "physical_core": ["0", "11"]}, {"cpu": 86, "busy_fraction": 0.5, "physical_core": ["0", "14"]}, {"cpu": 110, "busy_fraction": 0.5, "physical_core": ["1", "2"]}, {"cpu": 116, "busy_fraction": 0.5, "physical_core": ["1", "8"]}, {"cpu": 117, "busy_fraction": 0.5, "physical_core": ["1", "9"]}, {"cpu": 118, "busy_fraction": 0.5, "physical_core": ["1", "10"]}, {"cpu": 123, "busy_fraction": 0.5, "physical_core": ["1", "15"]}, {"cpu": 15, "busy_fraction": 0.5002611940298507, "physical_core": ["0", "15"]}, {"cpu": 0, "busy_fraction": 0.500975935828877, "physical_core": ["0", "0"]}, {"cpu": 76, "busy_fraction": 0.502226368159204, "physical_core": ["0", "4"]}, {"cpu": 42, "busy_fraction": 0.5022388059701492, "physical_core": ["1", "6"]}, {"cpu": 74, "busy_fraction": 0.5024875621890548, "physical_core": ["0", "2"]}, {"cpu": 1, "busy_fraction": 0.507829551799401, "physical_core": ["0", "1"]}], "selection_unix": 1795573665.7222733, "selection_scope": "At job start; fixed affinity during job; no priority changes to other processes", "command": ["/home/public/MATLAB/R2022b/bin/matlab", "-singleCompThread", "-batch", "run('/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_SeaLand.m');"], "pid": 115812, "memory_available_KiB": 375420424, "same_user_threads": 1033, "load_balance": "Application must distribute independent records and restore original indices; launcher only configures CPU policy"}
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
+RT_RESOURCE_POLICY {"policy": "normal_idle_physical_cores_v1", "nice": 0, "workers": 32, "cpus": [16, 17, 20, 24, 34, 52, 53, 56, 57, 58, 61, 90, 93, 95, 101, 102, 103, 107, 126, 127, 131, 132, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143], "sample_seconds": 2.0, "ranking": [{"cpu": 52, "busy_fraction": 0.0, "physical_core": ["1", "16"]}, {"cpu": 53, "busy_fraction": 0.0, "physical_core": ["1", "17"]}, {"cpu": 58, "busy_fraction": 0.0, "physical_core": ["1", "22"]}, {"cpu": 61, "busy_fraction": 0.0, "physical_core": ["1", "25"]}, {"cpu": 101, "busy_fraction": 0.0, "physical_core": ["0", "29"]}, {"cpu": 102, "busy_fraction": 0.0, "physical_core": ["0", "30"]}, {"cpu": 103, "busy_fraction": 0.0, "physical_core": ["0", "31"]}, {"cpu": 107, "busy_fraction": 0.0, "physical_core": ["0", "35"]}, {"cpu": 126, "busy_fraction": 0.0, "physical_core": ["1", "18"]}, {"cpu": 132, "busy_fraction": 0.0, "physical_core": ["1", "24"]}, {"cpu": 134, "busy_fraction": 0.0, "physical_core": ["1", "26"]}, {"cpu": 135, "busy_fraction": 0.0, "physical_core": ["1", "27"]}, {"cpu": 136, "busy_fraction": 0.0, "physical_core": ["1", "28"]}, {"cpu": 137, "busy_fraction": 0.0, "physical_core": ["1", "29"]}, {"cpu": 139, "busy_fraction": 0.0, "physical_core": ["1", "31"]}, {"cpu": 140, "busy_fraction": 0.0, "physical_core": ["1", "32"]}, {"cpu": 141, "busy_fraction": 0.0, "physical_core": ["1", "33"]}, {"cpu": 142, "busy_fraction": 0.0, "physical_core": ["1", "34"]}, {"cpu": 143, "busy_fraction": 0.0, "physical_core": ["1", "35"]}, {"cpu": 138, "busy_fraction": 0.00497512437810943, "physical_core": ["1", "30"]}, {"cpu": 95, "busy_fraction": 0.0050000000000000044, "physical_core": ["0", "23"]}, {"cpu": 127, "busy_fraction": 0.0050000000000000044, "physical_core": ["1", "19"]}, {"cpu": 56, "busy_fraction": 0.005025125628140725, "physical_core": ["1", "20"]}, {"cpu": 57, "busy_fraction": 0.005025125628140725, "physical_core": ["1", "21"]}, {"cpu": 131, "busy_fraction": 0.00990099009900991, "physical_core": ["1", "23"]}, {"cpu": 93, "busy_fraction": 0.00995024875621886, "physical_core": ["0", "21"]}, {"cpu": 90, "busy_fraction": 0.010000000000000009, "physical_core": ["0", "18"]}, {"cpu": 24, "busy_fraction": 0.020000000000000018, "physical_core": ["0", "24"]}, {"cpu": 16, "busy_fraction": 0.05970149253731338, "physical_core": ["0", "16"]}, {"cpu": 34, "busy_fraction": 0.06999999999999995, "physical_core": ["0", "34"]}, {"cpu": 17, "busy_fraction": 0.08499999999999996, "physical_core": ["0", "17"]}, {"cpu": 20, "busy_fraction": 0.17000000000000004, "physical_core": ["0", "20"]}], "selection_unix": 1795573676.4360745, "selection_scope": "At job start; fixed affinity during job; no priority changes to other processes", "all_existing_threads_pinned": true}
+[selection] fast8: initial 8 um, refine 2 um; trial=1
+EXISTING_RESULT_PRESERVED scene=20240102_1833_1200to1400 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240102_1833_1200to1400/DOTLRT_TB_20240102_1833_1200to1400_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240104_1827_1300to1400 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240104_1827_1300to1400/DOTLRT_TB_20240104_1827_1300to1400_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240104_1827_1500to1600 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240104_1827_1500to1600/DOTLRT_TB_20240104_1827_1500to1600_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240104_2046_10to160 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240104_2218_150to350 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240104_2218_150to350/DOTLRT_TB_20240104_2218_150to350_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240106_2212_380to480 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240106_2212_380to480/DOTLRT_TB_20240106_2212_380to480_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240107_2209_1150to1350 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240107_2209_1150to1350/DOTLRT_TB_20240107_2209_1150to1350_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240108_2033_180to280 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240108_2033_180to280/DOTLRT_TB_20240108_2033_180to280_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240108_2120_1100to1250 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240108_2120_1100to1250/DOTLRT_TB_20240108_2120_1100to1250_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240110_2027_300to500 optical_dd_um=8 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240110_2027_300to500/DOTLRT_TB_20240110_2027_300to500_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240111_1937_300to500 optical_dd_um=16 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240111_1937_300to500/DOTLRT_TB_20240111_1937_300to500_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240111_2023_1300to1400 optical_dd_um=16 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240111_2023_1300to1400/DOTLRT_TB_20240111_2023_1300to1400_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240112_1934_1100to1300 optical_dd_um=16 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240112_1934_1100to1300/DOTLRT_TB_20240112_1934_1100to1300_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240113_1844_1150to1250 optical_dd_um=16 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16.mat
+EXISTING_RESULT_PRESERVED scene=20240113_2103_300to400 optical_dd_um=16 new_RT=0 file=/home/heym/project/FY3G/data/snow_sea/20240113_2103_300to400/DOTLRT_TB_20240113_2103_300to400_MPH_G16.mat
+20240114_2059_1400to1580
+1400to1580
+ 20240114_2059_1400to1580 |  1401:1580 (n=180) |  [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | =1 (workers=32)
+: S1/S2  492 fov x 180 
+[] /WRF=2024-01-14_21:00:00S1/S2WRF 39.26..44.33 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=a78418b698bceadb73c4df6d2b5f64e4 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 180  = 88560  x 1 
+ch2: 492 fov x 180  = 88560  x 1 
+ch3: 492 fov x 180  = 88560  x 1 
+ch4: 492 fov x 180  = 88560  x 1 
+ch5: 492 fov x 180  = 88560  x 1 
+ch6: 492 fov x 180  = 88560  x 1 
+ch7: 492 fov x 180  = 88560  x 1 
+ch8: 492 fov x 180  = 88560  x 1 
+ch9: 492 fov x 180  = 88560  x 1 
+ch10: 492 fov x 180  = 88560  x 1 
+ch11: 492 fov x 180  = 88560  x 1 
+ch12: 492 fov x 180  = 88560  x 1 
+ch13: 492 fov x 180  = 88560  x 1 
+ch14: 492 fov x 180  = 88560  x 1 
+ch15: 492 fov x 180  = 88560  x 1 
+ch16: 492 fov x 180  = 88560  x 1 
+ch17: 492 fov x 180  = 88560  x 1 
+ch18: 492 fov x 180  = 88560  x 1 
+ch19: 492 fov x 180  = 88560  x 2 
+ch20: 492 fov x 180  = 88560  x 2 
+ch21: 492 fov x 180  = 88560  x 2 
+ch22: 492 fov x 180  = 88560  x 2 
+ch23: 492 fov x 180  = 88560  x 2 
+ch24: 492 fov x 180  = 88560  x 2 
+ch25: 492 fov x 180  = 88560  x 2 
+ch26: 492 fov x 180  = 88560  x 2 
+[identity] inputs=7c744ca64fa6cdd5802f07ec7ec57adc run=2572fb6db677ca94b945f3a8d4083193 mode=continue physics=MPH
+S1  helper  88560  ( 10652, NaN 10652,  77908)
+[]  P3 ICE  (59 , /, //, +): /home/heym/project/FY3G/data/snow_sea/20240114_2059_1400to1580/P3_Atmos_20240114_2059_1400to1580.mat
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 32).
+[pool] 32 workers; reused=0; native_diag=/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/scratch/20261125T102905058_tp38aa500f_23c4_4403_9026_243764c5824d
+ch1: prep  (88560 ,  77908, )
+ch2: prep  (88560 ,  77908, )
+ch3: prep  (88560 ,  77908, )
+ch4: prep  (88560 ,  77908, )
+ch5: prep  (88560 ,  77908, )
+ch6: prep  (88560 ,  77908, )
+ch7: prep  (88560 ,  77908, )
+ch8: prep  (88560 ,  77908, )
+  [prep] grp1 88560  PSD+
+ch9: dd/4 check 82151 layers, unstable fallback 1015 layers, 34.032 seconds
+ch9: prep  (88560 ,  77908, +dd/4)
+ch10: prep  (88560 ,  77908, )
+ch11: prep  (88560 ,  78431, )
+ch12: prep  (88560 ,  78431, )
+ch13: prep  (88560 ,  78431, )
+ch14: prep  (88560 ,  78431, )
+ch15: prep  (88560 ,  78431, )
+ch16: prep  (88560 ,  78431, )
+ch17: prep  (88560 ,  78431, )
+ch18: prep  (88560 ,  78431, )
+  [prep] grp2 88560  PSD+
+ch19: dd/4 check 82847 layers, unstable fallback 1075 layers, 33.984 seconds
+ch19: prep  (88560 ,  78431, +dd/4)
+ch20: prep  (88560 ,  78431, )
+ch21: prep  (88560 ,  78431, )
+ch22: prep  (88560 ,  78431, )
+ch23: prep  (88560 ,  78431, )
+ch24: prep  (88560 ,  78431, )
+ch25: prep  (88560 ,  78431, )
+ch26: prep  (88560 ,  78431, )
+[] MAT 443 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  80.7 s (RT  70296,  0,  0,  565 s)
+ch1 :  70296 |  565 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  59.0 s (RT  70296,  0,  0,  667 s)
+ch2 :  70296 |  668 s
+
+=== RT ch3 CH3-18.7V GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  86.3 s (RT  148204,  0,  0,  796 s)
+ch3 :  77908 |  798 s
+
+=== RT ch4 CH4-18.7H GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  63.3 s (RT  148204,  0,  0,  903 s)
+ch4 :  77908 |  904 s
+
+=== RT ch5 CH5-23.8V GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  86.6 s (RT  226112,  0,  0,  1035 s)
+ch5 :  77908 |  1038 s
+
+=== RT ch6 CH6-23.8H GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  63.9 s (RT  226112,  0,  0,  1145 s)
+ch6 :  77908 |  1146 s
+
+=== RT ch7 CH7-36.5V GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  89.9 s (RT  304020,  0,  0,  1282 s)
+ch7 :  77908 |  1283 s
+
+=== RT ch8 CH8-36.5H GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  69.6 s (RT  304020,  0,  0,  1407 s)
+ch8 :  77908 |  1409 s
+
+=== RT ch9 CH9-89V GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  310.8 s (RT  381928,  0,  0,  1766 s)
+ch9 :  77908 |  1768 s
+
+=== RT ch10 CH10-89H GHz (grp1, 88560  x 1 ) ===
+  [ 1/1] 88560  87.2 s (RT  381928,  0,  0,  1906 s)
+ch10 :  77908 |  1907 s
+
+=== RT ch11 CH11-50.3V GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  92.8 s (RT  460359,  0,  0,  2013 s)
+ch11 :  78431 |  2016 s
+
+=== RT ch12 CH12-50.3H GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  61.8 s (RT  460359,  0,  0,  2090 s)
+ch12 :  78431 |  2093 s
+
+=== RT ch13 CH13-52.61V GH (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  90.6 s (RT  538790,  0,  0,  2194 s)
+ch13 :  78431 |  2196 s
+
+=== RT ch14 CH14-52.61H GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  66.4 s (RT  538790,  0,  0,  2274 s)
+ch14 :  78431 |  2275 s
+
+=== RT ch15 CH15-53.24V GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  88.8 s (RT  617221,  0,  0,  2375 s)
+ch15 :  78431 |  2378 s
+
+=== RT ch16 CH16-53.24H GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  66.8 s (RT  617221,  0,  0,  2456 s)
+ch16 :  78431 |  2460 s
+
+=== RT ch17 CH17-53.75V GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  90.8 s (RT  695652,  0,  0,  2565 s)
+ch17 :  78431 |  2569 s
+
+=== RT ch18 CH18-53.75H GHz (grp2, 88560  x 1 ) ===
+  [ 1/1] 88560  64.4 s (RT  695652,  0,  0,  2649 s)
+ch18 :  78431 |  2652 s
+
+=== RT ch19 CH19-118.7503+3.2V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  580.4 s (RT  852514,  0,  0,  3244 s)
+ch19 :  78431 |  3245 s
+
+=== RT ch20 CH20-118.7503+2.1V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  594.5 s (RT  1009376,  0,  0,  3854 s)
+ch20 :  78431 |  3856 s
+
+=== RT ch21 CH21-118.7503+1.4V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  518.4 s (RT  1166238,  0,  0,  4387 s)
+ch21 :  78431 |  4388 s
+
+=== RT ch22 CH22-118.7503+1.2V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  521.3 s (RT  1323100,  0,  0,  4918 s)
+ch22 :  78431 |  4922 s
+
+=== RT ch23 CH23-165.5+0.75V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  657.6 s (RT  1479962,  0,  0,  5593 s)
+ch23 :  78431 |  5596 s
+
+=== RT ch24 CH24-183.31+2.0V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  699.9 s (RT  1636824,  0,  0,  6309 s)
+ch24 :  78431 |  6313 s
+
+=== RT ch25 CH25-183.31+3.4V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  699.0 s (RT  1793686,  0,  0,  7025 s)
+ch25 :  78431 |  7028 s
+
+=== RT ch26 CH26-183.31+7.0V GHz (grp2, 88560  x 2 ) ===
+  [ 1/1] 88560  688.9 s (RT  1950548,  0,  0,  7732 s)
+ch26 :  78431 |  7733 s
+
+RT :  1950548,  0,  0 |  0 RT  |  128.9 min
+12:37:59 FY3G MWRI  DOTLRT-MPH 
+       Bias         RMSE          
+    1.0000    0.5979    4.2524
+    2.0000    5.6971    8.5699
+    3.0000   -1.1949    8.3577
+    4.0000    2.4029   13.9858
+    5.0000   -3.8486    8.9579
+    6.0000   -0.5574   13.9748
+    7.0000   -2.6279   11.8475
+    8.0000   -0.8975   22.1121
+    9.0000   -0.0132    8.2146
+   10.0000   -3.6307   16.4593
+   11.0000   -1.6756    4.6206
+   12.0000   -5.9891   10.2356
+   13.0000   -0.4547    0.9440
+   14.0000   -4.2679    4.4329
+   15.0000   -0.2018    0.6765
+   16.0000   -1.3418    1.5039
+   17.0000   -0.6514    0.8906
+   18.0000   -2.3911    2.4700
+   19.0000   -0.0421    4.1600
+   20.0000   -0.7421    2.2455
+   21.0000   -0.9995    1.4030
+   22.0000    0.7322    1.1209
+   23.0000    0.6006   10.4803
+   24.0000    0.4854    2.4079
+   25.0000   -0.9176    3.4062
+   26.0000    0.6475    6.4208
+
+[] ///home/heym/project/FY3G/data/snow_sea/20240114_2059_1400to1580/DOTLRT_TB_20240114_2059_1400to1580_MPH_G16.mat
+Parallel pool using the 'Processes' profile is shutting down.
+Elapsed time is 7773.474050 seconds.
+20240115_1836_1280to1380
+1280to1380
+ 20240115_1836_1280to1380 |  1281:1380 (n=100) |  [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | =1 (workers=32)
+: S1/S2  492 fov x 100 
+[] /WRF=2024-01-15_18:30:00S1/S2WRF 43.18..45.98 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=a78418b698bceadb73c4df6d2b5f64e4 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 100  = 49200  x 1 
+ch2: 492 fov x 100  = 49200  x 1 
+ch3: 492 fov x 100  = 49200  x 1 
+ch4: 492 fov x 100  = 49200  x 1 
+ch5: 492 fov x 100  = 49200  x 1 
+ch6: 492 fov x 100  = 49200  x 1 
+ch7: 492 fov x 100  = 49200  x 1 
+ch8: 492 fov x 100  = 49200  x 1 
+ch9: 492 fov x 100  = 49200  x 1 
+ch10: 492 fov x 100  = 49200  x 1 
+ch11: 492 fov x 100  = 49200  x 1 
+ch12: 492 fov x 100  = 49200  x 1 
+ch13: 492 fov x 100  = 49200  x 1 
+ch14: 492 fov x 100  = 49200  x 1 
+ch15: 492 fov x 100  = 49200  x 1 
+ch16: 492 fov x 100  = 49200  x 1 
+ch17: 492 fov x 100  = 49200  x 1 
+ch18: 492 fov x 100  = 49200  x 1 
+ch19: 492 fov x 100  = 49200  x 2 
+ch20: 492 fov x 100  = 49200  x 2 
+ch21: 492 fov x 100  = 49200  x 2 
+ch22: 492 fov x 100  = 49200  x 2 
+ch23: 492 fov x 100  = 49200  x 2 
+ch24: 492 fov x 100  = 49200  x 2 
+ch25: 492 fov x 100  = 49200  x 2 
+ch26: 492 fov x 100  = 49200  x 2 
+[identity] inputs=141e8b1413650cf99027ed5aecd4a2f0 run=436cc9da4fb931a94ee1c5ca6f014953 mode=continue physics=MPH
+S1  helper  49200  ( 35, NaN 35,  49165)
+[]  P3 ICE  (59 , /, //, +): /home/heym/project/FY3G/data/snow_sea/20240115_1836_1280to1380/P3_Atmos_20240115_1836_1280to1380.mat
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 32).
+[pool] 32 workers; reused=0; native_diag=/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/scratch/20261125T123840956_tpc1971e1a_b03b_4ec5_b1e5_4279511a58a6
+ch1: prep  (49200 ,  49165, )
+ch2: prep  (49200 ,  49165, )
+ch3: prep  (49200 ,  49165, )
+ch4: prep  (49200 ,  49165, )
+ch5: prep  (49200 ,  49165, )
+ch6: prep  (49200 ,  49165, )
+ch7: prep  (49200 ,  49165, )
+ch8: prep  (49200 ,  49165, )
+  [prep] grp1 49200  PSD+
+ch9: dd/4 check 35764 layers, unstable fallback 499 layers, 14.064 seconds
+ch9: prep  (49200 ,  49165, +dd/4)
+ch10: prep  (49200 ,  49165, )
+ch11: prep  (49200 ,  49197, )
+ch12: prep  (49200 ,  49197, )
+ch13: prep  (49200 ,  49197, )
+ch14: prep  (49200 ,  49197, )
+ch15: prep  (49200 ,  49197, )
+ch16: prep  (49200 ,  49197, )
+ch17: prep  (49200 ,  49197, )
+ch18: prep  (49200 ,  49197, )
+  [prep] grp2 49200  PSD+
+ch19: dd/4 check 36098 layers, unstable fallback 486 layers, 14.269 seconds
+ch19: prep  (49200 ,  49197, +dd/4)
+ch20: prep  (49200 ,  49197, )
+ch21: prep  (49200 ,  49197, )
+ch22: prep  (49200 ,  49197, )
+ch23: prep  (49200 ,  49197, )
+ch24: prep  (49200 ,  49197, )
+ch25: prep  (49200 ,  49197, )
+ch26: prep  (49200 ,  49197, )
+[] MAT 251 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  38.4 s (RT  44165,  0,  0,  309 s)
+ch1 :  44165 |  312 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  27.6 s (RT  44165,  0,  0,  357 s)
+ch2 :  44165 |  359 s
+
+=== RT ch3 CH3-18.7V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  41.3 s (RT  93330,  0,  0,  420 s)
+ch3 :  49165 |  422 s
+
+=== RT ch4 CH4-18.7H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  27.3 s (RT  93330,  0,  0,  469 s)
+ch4 :  49165 |  470 s
+
+=== RT ch5 CH5-23.8V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  41.3 s (RT  142495,  0,  0,  532 s)
+ch5 :  49165 |  533 s
+
+=== RT ch6 CH6-23.8H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  22.5 s (RT  142495,  0,  0,  575 s)
+ch6 :  49165 |  576 s
+
+=== RT ch7 CH7-36.5V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  41.3 s (RT  191660,  0,  0,  639 s)
+ch7 :  49165 |  640 s
+
+=== RT ch8 CH8-36.5H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  25.6 s (RT  191660,  0,  0,  686 s)
+ch8 :  49165 |  687 s
+
+=== RT ch9 CH9-89V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  153.1 s (RT  240825,  0,  0,  858 s)
+ch9 :  49165 |  859 s
+
+=== RT ch10 CH10-89H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  47.6 s (RT  240825,  0,  0,  927 s)
+ch10 :  49165 |  930 s
+
+=== RT ch11 CH11-50.3V GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  44.4 s (RT  290022,  0,  0,  982 s)
+ch11 :  49197 |  984 s
+
+=== RT ch12 CH12-50.3H GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  29.7 s (RT  290022,  0,  0,  1022 s)
+ch12 :  49197 |  1024 s
+
+=== RT ch13 CH13-52.61V GH (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  44.3 s (RT  339219,  0,  0,  1077 s)
+ch13 :  49197 |  1078 s
+
+=== RT ch14 CH14-52.61H GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  25.7 s (RT  339219,  0,  0,  1112 s)
+ch14 :  49197 |  1114 s
+
+=== RT ch15 CH15-53.24V GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  42.5 s (RT  388416,  0,  0,  1165 s)
+ch15 :  49197 |  1167 s
+
+=== RT ch16 CH16-53.24H GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  31.1 s (RT  388416,  0,  0,  1207 s)
+ch16 :  49197 |  1209 s
+
+=== RT ch17 CH17-53.75V GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  42.5 s (RT  437613,  0,  0,  1260 s)
+ch17 :  49197 |  1261 s
+
+=== RT ch18 CH18-53.75H GHz (grp2, 49200  x 1 ) ===
+  [ 1/1] 49200  26.7 s (RT  437613,  0,  0,  1294 s)
+ch18 :  49197 |  1296 s
+
+=== RT ch19 CH19-118.7503+3.2V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  272.1 s (RT  536007,  0,  0,  1576 s)
+ch19 :  49197 |  1578 s
+
+=== RT ch20 CH20-118.7503+2.1V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  282.2 s (RT  634401,  0,  0,  1868 s)
+ch20 :  49197 |  1869 s
+
+=== RT ch21 CH21-118.7503+1.4V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  275.2 s (RT  732795,  0,  0,  2153 s)
+ch21 :  49197 |  2153 s
+
+=== RT ch22 CH22-118.7503+1.2V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  267.0 s (RT  831189,  0,  0,  2430 s)
+ch22 :  49197 |  2432 s
+
+=== RT ch23 CH23-165.5+0.75V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  294.7 s (RT  929583,  0,  0,  2735 s)
+ch23 :  49197 |  2737 s
+
+=== RT ch24 CH24-183.31+2.0V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  344.1 s (RT  1027977,  0,  0,  3088 s)
+ch24 :  49197 |  3089 s
+
+=== RT ch25 CH25-183.31+3.4V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  429.3 s (RT  1126371,  0,  0,  3525 s)
+ch25 :  49197 |  3526 s
+
+=== RT ch26 CH26-183.31+7.0V GHz (grp2, 49200  x 2 ) ===
+  [ 1/1] 49200  308.8 s (RT  1224765,  0,  0,  3844 s)
+ch26 :  49197 |  3846 s
+
+RT :  1224765,  0,  0 |  0 RT  |  64.1 min
+13:42:48 FY3G MWRI  DOTLRT-MPH 
+       Bias         RMSE          
+    1.0000   -1.5849    5.2876
+    2.0000    2.7473    9.0246
+    3.0000   -3.1892    9.8801
+    4.0000   -0.3342   16.8512
+    5.0000   -5.4722    9.8357
+    6.0000   -3.2618   15.3911
+    7.0000   -3.9503   13.8753
+    8.0000   -3.1872   26.7472
+    9.0000   -3.1269   11.1844
+   10.0000   -8.9695   20.1209
+   11.0000   -3.0907    5.9529
+   12.0000   -7.9515   12.9264
+   13.0000   -0.9685    1.5090
+   14.0000   -4.8608    5.0880
+   15.0000   -0.5423    1.0309
+   16.0000   -1.6902    1.9276
+   17.0000   -0.9235    1.1403
+   18.0000   -2.5960    2.6863
+   19.0000   -0.6099    8.3464
+   20.0000   -0.9109    4.7709
+   21.0000   -0.9883    2.1934
+   22.0000    0.8636    1.6701
+   23.0000    0.4046   19.4624
+   24.0000    0.9446    5.6131
+   25.0000   -0.3559    8.5538
+   26.0000    1.2839   14.4295
+
+[] ///home/heym/project/FY3G/data/snow_sea/20240115_1836_1280to1380/DOTLRT_TB_20240115_1836_1280to1380_MPH_G16.mat
+Parallel pool using the 'Processes' profile is shutting down.
+Elapsed time is 3876.420694 seconds.
+20240117_1829_1300to1450
+1300to1450
+ 20240117_1829_1300to1450 |  1301:1450 (n=150) |  [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | =1 (workers=32)
+: S1/S2  492 fov x 150 
+[] /WRF=2024-01-17_18:30:00S1/S2WRF 36.15..40.36 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=a78418b698bceadb73c4df6d2b5f64e4 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 150  = 73800  x 1 
+ch2: 492 fov x 150  = 73800  x 1 
+ch3: 492 fov x 150  = 73800  x 1 
+ch4: 492 fov x 150  = 73800  x 1 
+ch5: 492 fov x 150  = 73800  x 1 
+ch6: 492 fov x 150  = 73800  x 1 
+ch7: 492 fov x 150  = 73800  x 1 
+ch8: 492 fov x 150  = 73800  x 1 
+ch9: 492 fov x 150  = 73800  x 1 
+ch10: 492 fov x 150  = 73800  x 1 
+ch11: 492 fov x 150  = 73800  x 1 
+ch12: 492 fov x 150  = 73800  x 1 
+ch13: 492 fov x 150  = 73800  x 1 
+ch14: 492 fov x 150  = 73800  x 1 
+ch15: 492 fov x 150  = 73800  x 1 
+ch16: 492 fov x 150  = 73800  x 1 
+ch17: 492 fov x 150  = 73800  x 1 
+ch18: 492 fov x 150  = 73800  x 1 
+ch19: 492 fov x 150  = 73800  x 2 
+ch20: 492 fov x 150  = 73800  x 2 
+ch21: 492 fov x 150  = 73800  x 2 
+ch22: 492 fov x 150  = 73800  x 2 
+ch23: 492 fov x 150  = 73800  x 2 
+ch24: 492 fov x 150  = 73800  x 2 
+ch25: 492 fov x 150  = 73800  x 2 
+ch26: 492 fov x 150  = 73800  x 2 
+[identity] inputs=3b9f26de27a6945bd4a866c556bbc8cc run=5ca6e1906503b84c478642c9056c202b mode=continue physics=MPH
+S1  helper  73800  ( 1922, NaN 1922,  71878)
+[]  P3 ICE  (59 , /, //, +): /home/heym/project/FY3G/data/snow_sea/20240117_1829_1300to1450/P3_Atmos_20240117_1829_1300to1450.mat
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 32).
+[pool] 32 workers; reused=0; native_diag=/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/scratch/20261125T134317635_tp6e0473c9_0e24_4b1a_80b5_f06b857cd411
+ch1: prep  (73800 ,  71878, )
+ch2: prep  (73800 ,  71878, )
+ch3: prep  (73800 ,  71878, )
+ch4: prep  (73800 ,  71878, )
+ch5: prep  (73800 ,  71878, )
+ch6: prep  (73800 ,  71878, )
+ch7: prep  (73800 ,  71878, )
+ch8: prep  (73800 ,  71878, )
+  [prep] grp1 73800  PSD+
+ch9: dd/4 check 49963 layers, unstable fallback 749 layers, 16.182 seconds
+ch9: prep  (73800 ,  71878, +dd/4)
+ch10: prep  (73800 ,  71878, )
+ch11: prep  (73800 ,  71995, )
+ch12: prep  (73800 ,  71995, )
+ch13: prep  (73800 ,  71995, )
+ch14: prep  (73800 ,  71995, )
+ch15: prep  (73800 ,  71995, )
+ch16: prep  (73800 ,  71995, )
+ch17: prep  (73800 ,  71995, )
+ch18: prep  (73800 ,  71995, )
+  [prep] grp2 73800  PSD+
+ch19: dd/4 check 51419 layers, unstable fallback 680 layers, 18.000 seconds
+ch19: prep  (73800 ,  71995, +dd/4)
+ch20: prep  (73800 ,  71995, )
+ch21: prep  (73800 ,  71995, )
+ch22: prep  (73800 ,  71995, )
+ch23: prep  (73800 ,  71995, )
+ch24: prep  (73800 ,  71995, )
+ch25: prep  (73800 ,  71995, )
+ch26: prep  (73800 ,  71995, )
+[] MAT 332 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  71.7 s (RT  65181,  0,  0,  442 s)
+ch1 :  65181 |  444 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  57.7 s (RT  65181,  0,  0,  538 s)
+ch2 :  65181 |  540 s
+
+=== RT ch3 CH3-18.7V GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  74.5 s (RT  137059,  0,  0,  655 s)
+ch3 :  71878 |  658 s
+
+=== RT ch4 CH4-18.7H GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  55.8 s (RT  137059,  0,  0,  752 s)
+ch4 :  71878 |  753 s
+
+=== RT ch5 CH5-23.8V GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  78.1 s (RT  208937,  0,  0,  873 s)
+ch5 :  71878 |  875 s
+
+=== RT ch6 CH6-23.8H GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  56.5 s (RT  208937,  0,  0,  974 s)
+ch6 :  71878 |  975 s
+
+=== RT ch7 CH7-36.5V GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  73.5 s (RT  280815,  0,  0,  1086 s)
+ch7 :  71878 |  1087 s
+
+=== RT ch8 CH8-36.5H GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  54.4 s (RT  280815,  0,  0,  1177 s)
+ch8 :  71878 |  1178 s
+
+=== RT ch9 CH9-89V GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  198.6 s (RT  352693,  0,  0,  1411 s)
+ch9 :  71878 |  1415 s
+
+=== RT ch10 CH10-89H GHz (grp1, 73800  x 1 ) ===
+  [ 1/1] 73800  67.5 s (RT  352693,  0,  0,  1528 s)
+ch10 :  71878 |  1529 s
+
+=== RT ch11 CH11-50.3V GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  78.3 s (RT  424688,  0,  0,  1620 s)
+ch11 :  71995 |  1623 s
+
+=== RT ch12 CH12-50.3H GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  54.5 s (RT  424688,  0,  0,  1690 s)
+ch12 :  71995 |  1691 s
+
+=== RT ch13 CH13-52.61V GH (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  73.1 s (RT  496683,  0,  0,  1775 s)
+ch13 :  71995 |  1776 s
+
+=== RT ch14 CH14-52.61H GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  54.7 s (RT  496683,  0,  0,  1842 s)
+ch14 :  71995 |  1845 s
+
+=== RT ch15 CH15-53.24V GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  78.3 s (RT  568678,  0,  0,  1935 s)
+ch15 :  71995 |  1936 s
+
+=== RT ch16 CH16-53.24H GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  59.0 s (RT  568678,  0,  0,  2009 s)
+ch16 :  71995 |  2011 s
+
+=== RT ch17 CH17-53.75V GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  75.5 s (RT  640673,  0,  0,  2097 s)
+ch17 :  71995 |  2098 s
+
+=== RT ch18 CH18-53.75H GHz (grp2, 73800  x 1 ) ===
+  [ 1/1] 73800  56.0 s (RT  640673,  0,  0,  2166 s)
+ch18 :  71995 |  2168 s
+
+=== RT ch19 CH19-118.7503+3.2V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  376.2 s (RT  784663,  0,  0,  2555 s)
+ch19 :  71995 |  2557 s
+
+=== RT ch20 CH20-118.7503+2.1V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  390.8 s (RT  928653,  0,  0,  2960 s)
+ch20 :  71995 |  2962 s
+
+=== RT ch21 CH21-118.7503+1.4V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  552.2 s (RT  1072643,  0,  0,  3531 s)
+ch21 :  71995 |  3533 s
+
+=== RT ch22 CH22-118.7503+1.2V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  428.8 s (RT  1216633,  0,  0,  3974 s)
+ch22 :  71995 |  3975 s
+
+=== RT ch23 CH23-165.5+0.75V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  423.9 s (RT  1360623,  0,  0,  4410 s)
+ch23 :  71995 |  4411 s
+
+=== RT ch24 CH24-183.31+2.0V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  438.6 s (RT  1504613,  0,  0,  4862 s)
+ch24 :  71995 |  4864 s
+
+=== RT ch25 CH25-183.31+3.4V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  453.9 s (RT  1648603,  0,  0,  5329 s)
+ch25 :  71995 |  5330 s
+
+=== RT ch26 CH26-183.31+7.0V GHz (grp2, 73800  x 2 ) ===
+  [ 1/1] 73800  465.4 s (RT  1792593,  0,  0,  5807 s)
+ch26 :  71995 |  5809 s
+
+RT :  1792593,  0,  0 |  0 RT  |  96.8 min
+15:20:07 FY3G MWRI  DOTLRT-MPH 
+       Bias         RMSE          
+    1.0000   -1.3876    4.6590
+    2.0000    4.2677    8.5364
+    3.0000   -1.8796    9.1951
+    4.0000    2.3945   16.4212
+    5.0000   -3.8135    8.5938
+    6.0000    0.0507   14.4829
+    7.0000   -0.6684   11.2729
+    8.0000    3.1988   23.9285
+    9.0000   -0.7072    8.6508
+   10.0000   -2.8618   12.9383
+   11.0000   -0.7926    3.7619
+   12.0000   -3.9379    9.2425
+   13.0000   -0.4315    1.0522
+   14.0000   -4.2205    4.3851
+   15.0000   -0.1637    0.8175
+   16.0000   -1.3979    1.6063
+   17.0000   -0.6997    0.9548
+   18.0000   -2.4240    2.5159
+   19.0000   -0.7240    7.5130
+   20.0000   -0.9969    4.1403
+   21.0000   -1.0256    1.8868
+   22.0000    0.7766    1.4387
+   23.0000   -1.7211   17.8775
+   24.0000    0.4307    4.3159
+   25.0000   -1.3111    6.8858
+   26.0000   -0.3901   11.9777
+
+[] ///home/heym/project/FY3G/data/snow_sea/20240117_1829_1300to1450/DOTLRT_TB_20240117_1829_1300to1450_MPH_G16.mat
+Parallel pool using the 'Processes' profile is shutting down.
+Elapsed time is 5846.566069 seconds.
+20240117_1915_330to430
+330to430
+ 20240117_1915_330to430 |  331:430 (n=100) |  [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | =1 (workers=32)
+: S1/S2  492 fov x 100 
+[] /WRF=2024-01-17_19:00:00S1/S2WRF 25.00..27.81 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=a78418b698bceadb73c4df6d2b5f64e4 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 100  = 49200  x 1 
+ch2: 492 fov x 100  = 49200  x 1 
+ch3: 492 fov x 100  = 49200  x 1 
+ch4: 492 fov x 100  = 49200  x 1 
+ch5: 492 fov x 100  = 49200  x 1 
+ch6: 492 fov x 100  = 49200  x 1 
+ch7: 492 fov x 100  = 49200  x 1 
+ch8: 492 fov x 100  = 49200  x 1 
+ch9: 492 fov x 100  = 49200  x 1 
+ch10: 492 fov x 100  = 49200  x 1 
+ch11: 492 fov x 100  = 49200  x 1 
+ch12: 492 fov x 100  = 49200  x 1 
+ch13: 492 fov x 100  = 49200  x 1 
+ch14: 492 fov x 100  = 49200  x 1 
+ch15: 492 fov x 100  = 49200  x 1 
+ch16: 492 fov x 100  = 49200  x 1 
+ch17: 492 fov x 100  = 49200  x 1 
+ch18: 492 fov x 100  = 49200  x 1 
+ch19: 492 fov x 100  = 49200  x 2 
+ch20: 492 fov x 100  = 49200  x 2 
+ch21: 492 fov x 100  = 49200  x 2 
+ch22: 492 fov x 100  = 49200  x 2 
+ch23: 492 fov x 100  = 49200  x 2 
+ch24: 492 fov x 100  = 49200  x 2 
+ch25: 492 fov x 100  = 49200  x 2 
+ch26: 492 fov x 100  = 49200  x 2 
+[identity] inputs=36265453c869224537a31af6a71a569c run=89aa4986e412c2a6667acb832e3fb484 mode=continue physics=MPH
+S1  helper  49200  ( 0, NaN 0,  49200)
+[]  P3 ICE  (59 , /, //, +): /home/heym/project/FY3G/data/snow_sea/20240117_1915_330to430/P3_Atmos_20240117_1915_330to430.mat
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 32).
+[pool] 32 workers; reused=0; native_diag=/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/scratch/20261125T152043742_tp47cc368a_815c_41a0_aa6f_cbfe2d60ec78
+ch1: prep  (49200 ,  49200, )
+ch2: prep  (49200 ,  49200, )
+ch3: prep  (49200 ,  49200, )
+ch4: prep  (49200 ,  49200, )
+ch5: prep  (49200 ,  49200, )
+ch6: prep  (49200 ,  49200, )
+ch7: prep  (49200 ,  49200, )
+ch8: prep  (49200 ,  49200, )
+  [prep] grp1 49200  PSD+
+ch9: dd/4 check 37024 layers, unstable fallback 685 layers, 11.961 seconds
+ch9: prep  (49200 ,  49200, +dd/4)
+ch10: prep  (49200 ,  49200, )
+ch11: prep  (49200 ,  49200, )
+ch12: prep  (49200 ,  49200, )
+ch13: prep  (49200 ,  49200, )
+ch14: prep  (49200 ,  49200, )
+ch15: prep  (49200 ,  49200, )
+ch16: prep  (49200 ,  49200, )
+ch17: prep  (49200 ,  49200, )
+ch18: prep  (49200 ,  49200, )
+  [prep] grp2 49200  PSD+
+ch19: dd/4 check 35929 layers, unstable fallback 679 layers, 11.888 seconds
+ch19: prep  (49200 ,  49200, +dd/4)
+ch20: prep  (49200 ,  49200, )
+ch21: prep  (49200 ,  49200, )
+ch22: prep  (49200 ,  49200, )
+ch23: prep  (49200 ,  49200, )
+ch24: prep  (49200 ,  49200, )
+ch25: prep  (49200 ,  49200, )
+ch26: prep  (49200 ,  49200, )
+[] MAT 261 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  42.3 s (RT  44200,  0,  0,  324 s)
+ch1 :  44200 |  325 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  24.2 s (RT  44200,  0,  0,  369 s)
+ch2 :  44200 |  369 s
+
+=== RT ch3 CH3-18.7V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  43.0 s (RT  93400,  0,  0,  432 s)
+ch3 :  49200 |  432 s
+
+=== RT ch4 CH4-18.7H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  26.1 s (RT  93400,  0,  0,  477 s)
+ch4 :  49200 |  479 s
+
+=== RT ch5 CH5-23.8V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  40.9 s (RT  142600,  0,  0,  539 s)
+ch5 :  49200 |  540 s
+
+=== RT ch6 CH6-23.8H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  28.0 s (RT  142600,  0,  0,  587 s)
+ch6 :  49200 |  588 s
+
+=== RT ch7 CH7-36.5V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  41.3 s (RT  191800,  0,  0,  649 s)
+ch7 :  49200 |  651 s
+
+=== RT ch8 CH8-36.5H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  27.0 s (RT  191800,  0,  0,  698 s)
+ch8 :  49200 |  698 s
+
+=== RT ch9 CH9-89V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  150.1 s (RT  241000,  0,  0,  867 s)
+ch9 :  49200 |  867 s
+
+=== RT ch10 CH10-89H GHz (grp1, 49200  x 1 ) ===

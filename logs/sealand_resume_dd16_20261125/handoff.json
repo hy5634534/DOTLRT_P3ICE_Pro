@@ -1,0 +1,16 @@
+{
+  "status": "launched_and_resource_verified",
+  "current_scene": "20240111_1937_300to500",
+  "completed_scenes_preserved": 10,
+  "remaining_scenes": 136,
+  "total_scenes": 146,
+  "workers": 32,
+  "physical_cores": 32,
+  "nice": 0,
+  "optical_dd_um": 16,
+  "stage": "P3_PSD_habit_preprocessing",
+  "finite_order_delta_K": 0,
+  "new_results_complete": false,
+  "production_state": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/sealand_resume_dd16_20261125/status.json",
+  "updated_utc": "2026-11-24T16:32:08.333682+00:00"
+}

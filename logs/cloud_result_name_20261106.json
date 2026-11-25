@@ -1,0 +1,13 @@
+{
+  "status": "default_result_name_updated",
+  "result_template": "DOTLRT_TB_<scene>_MPH_G16.mat",
+  "rain_psd": "original_exponential",
+  "cloud_psd": "gamma",
+  "physics_changed": false,
+  "metadata_provenance_preserved": true,
+  "name_check_exit_code": 0,
+  "existing_mismatched_product_protected": true,
+  "RT_calls": 0,
+  "full_scene_started": false,
+  "backup": "archive/before_cloud_result_name_20261106_v1"
+}

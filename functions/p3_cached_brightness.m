@@ -9,6 +9,9 @@ for j=1:numel(C.frs)
         'optics',C.optical_hashes{j},'orbit',C.orbit,'zen',t.zen,'freq',C.frs(j), ...
         'streams',C.ns,'surface_angles',C.nsa,'nz',C.nz,'scf',C.scf, ...
         'surface',[t.tsk t.u10 t.v10 t.sss],'atm',t.atm,'ice',ice);
+    if isfield(C,'cloud_psd')&&strcmp(C.cloud_psd,'gamma')
+        signature.cloud_psd=C.cloud_psd;signature.liquid_parameters=t.cloud_gamma_parameters;
+    end
     key=p3_hash_value(signature);HV=[];hit=false;
     if C.use_tb_cache
         if memory_only

@@ -1,0 +1,8 @@
+{
+  "production": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m",
+  "production_sha256": "4ae98b6d2a0f44c3946c7b34c2e150d7620e1b766a4c657a08f4067ed474f4b5",
+  "runtime": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_runtime_20261106.m",
+  "runtime_sha256": "629fea5d0317f80d05ee18ed5ea09cc2b777454ae9f429c6e6d151ae9007db54",
+  "production_modified": false,
+  "changes": "Test-only input attachment, native dispatch/cache identity and output provenance; original selection/RT scheduling retained"
+}

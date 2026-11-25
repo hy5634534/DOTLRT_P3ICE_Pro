@@ -1,0 +1,5 @@
+{
+  "reason": "Canceled finite validation to avoid duplicate Mie table construction under new kernel hash. Reuse frozen table-factory identity verified with exact SHA256 for3 complete frequencies.",
+  "native_failure": false,
+  "formal_task_started": false
+}

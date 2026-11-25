@@ -1,8 +1,8 @@
 function config=p3_resource_policy(config)
 % Resource-only policy, outside the frozen physics/cache source inventory.
 % Worker count follows the caller config (main-program top num_workers);
-% fallback 12 only when the caller omits it; requests up to 32 are allowed.
-recommended=12;limit=32;
+% fallback 32 only when the caller omits it; requests up to 32 are allowed.
+recommended=32;limit=32;
 if ~isfield(config,'num_workers'),config.num_workers=recommended;end
 validateattributes(config.num_workers,{'numeric'},{'scalar','integer','positive'});
 if config.num_workers>limit

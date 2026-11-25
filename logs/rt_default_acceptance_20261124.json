@@ -1,0 +1,22 @@
+{
+  "user_authorized": true,
+  "adopted_unix": 1795533234.7329242,
+  "default_optical_integration_um": 16,
+  "existing_results_unchanged": true,
+  "filename_step_suffix": false,
+  "main": "DOTLRT_FY3G_MWRI_Main_Ver8.m",
+  "build": {
+    "compiled": true,
+    "name": "mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1",
+    "mex_md5": "a78418b698bceadb73c4df6d2b5f64e4"
+  },
+  "evidence": "/home/heym/ISMAR/forward_performance/fullscene_dd16_comparison_20261124/Reports/Pro_full_difference.json",
+  "historical8_small_difference_K": 0.00870280518307709,
+  "normal_priority": true,
+  "physical_cores": 32,
+  "load_balance": "deterministic shuffled scheduling and restore output order",
+  "scheduler_not_guaranteed_full_utilization": true,
+  "observed_maximum_raw_difference_K": 0.3095838406868552,
+  "prior_0_2K_gate_passed": false,
+  "explicit_user_acceptance_of_completed_full_scene": true
+}

@@ -1,0 +1,17 @@
+{
+  "status": "stopped_by_user_resume_ready",
+  "completed_scenes": 10,
+  "next_scene": "20240111_1937_300to500",
+  "restart_scene_from_channel": 1,
+  "mode": "continue",
+  "reuse_complete_result": true,
+  "completed_SHA256_unchanged": true,
+  "completed_payloads_fully_checked": 1,
+  "completed_identity_checks": 10,
+  "RT_calls": 0,
+  "worker_count": 0,
+  "production_restarted": false,
+  "remaining_target_processes": 0,
+  "unrelated_ISMAR_untouched": true,
+  "checked_utc": "2026-11-23T02:30:02.686072+00:00"
+}

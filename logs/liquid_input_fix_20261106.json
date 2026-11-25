@@ -1,0 +1,90 @@
+{
+  "status": "fixed_and_verified_not_restarted",
+  "baseline_exit_code": 0,
+  "RT_regression_exit_code": 0,
+  "input_audit": {
+    "stage": "verify",
+    "groups": [
+      {
+        "group": 1,
+        "invalid_density_layers": 97,
+        "affected_columns": 61,
+        "zero_vapor_layers": 0,
+        "negative_density_layers": 0,
+        "zero_density_layers": 97,
+        "nonfinite_density_layers": 0,
+        "nonpositive_qv_layers": 0,
+        "invalid_density_positive_rain_layers": 0,
+        "sample_linear_indices": [
+          16237,
+          16496,
+          16504,
+          17753,
+          17754,
+          17755
+        ],
+        "mass_mapping_relative_error": 3.343872633347249e-16,
+        "helper_passed": true
+      },
+      {
+        "group": 2,
+        "invalid_density_layers": 106,
+        "affected_columns": 62,
+        "zero_vapor_layers": 0,
+        "negative_density_layers": 0,
+        "zero_density_layers": 106,
+        "nonfinite_density_layers": 0,
+        "nonpositive_qv_layers": 0,
+        "invalid_density_positive_rain_layers": 0,
+        "sample_linear_indices": [
+          14778,
+          14779,
+          15779,
+          16237,
+          16496,
+          16504
+        ],
+        "mass_mapping_relative_error": 3.00514414441459e-16,
+        "helper_passed": true
+      }
+    ],
+    "RT_calls": 0,
+    "workers": 0
+  },
+  "regression": {
+    "passed": true,
+    "records": [
+      {
+        "mode": "control",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      },
+      {
+        "mode": "rain",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      },
+      {
+        "mode": "cloud",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      }
+    ],
+    "full_scene": false,
+    "max_workers": 2
+  },
+  "production_sha256": "4ae98b6d2a0f44c3946c7b34c2e150d7620e1b766a4c657a08f4067ed474f4b5",
+  "full_scene_restarted": false,
+  "default_changed": false,
+  "mex_recompiled": false,
+  "previous_full_run": "results/liquid_psd_full_20261106_v1/status.json",
+  "backup": "archive/before_liquid_input_fix_20261106_v1",
+  "invocation_issue": "Initial RT test used a relative output directory and was rejected by Pro isolation; corrected to an absolute Pro path and passed",
+  "modified": {
+    "tests/private/liquid_psd_input.m": "94bf1593ac63750ae28f548229b0aeee7c38f46ad8827dff210d9ab3b12b570e",
+    "analysis/run_liquid_full_scene.py": "0eb27d29954d19adcd82c2e85dc6a47be9b2f86380de69fda0e9a0c900946fee"
+  }
+}

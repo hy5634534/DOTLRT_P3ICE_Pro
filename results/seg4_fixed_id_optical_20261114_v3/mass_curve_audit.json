@@ -1,0 +1,356 @@
+{
+  "status": "fixed_seg4_mass_curves_complete",
+  "rt_calls": 0,
+  "physical_rules_changed": false,
+  "selection_changed": false,
+  "layers": 7,
+  "max_r_replay_abs_error": 5.329070518200751e-15,
+  "max_derivative_abs_error": 6.086814209993463e-05,
+  "sample_rule": "Union of top three transport-depth and absolute r-induced-depth-change layers at fixed FOV268/line34, CH9/23/24/26; no observations",
+  "definitions": {
+    "slope": "d ln(m_ARTS) / d ln(Dmax), from exact native linear Dveq(log10 Dmax) interpolation",
+    "weights": "P3 mass times unchanged PSD, normalized over ARTS-covered seg4 bins",
+    "log_ratio_std": "Spread after removing the weighted constant log-mass-ratio offset; descriptive only, no acceptance threshold"
+  },
+  "source_sha256": {
+    "results/seg2_optical_contributions_20261114_v1/diagnostic_inputs.mat": "fbff3e58db6af1c02606d23d7641126996d5209edab468b1b0a7ad475a8025d5",
+    "data/habit_lut_arts34_v1.mat": "27b408a8dfa88ad794e731d7852226e75f1b5de55086551f2403765ed988dab1",
+    "results/seg4_fixed_id_optical_20261114_v3/layer_contributions.csv": "391eb4dbaa05230cab4e6e509ef9afbed2eabdc08d660e6ee105b6bf86225afb"
+  },
+  "rows": [
+    {
+      "group": 1,
+      "fov": 268,
+      "line": 34,
+      "level": 20,
+      "habit_id": 8,
+      "arts_id": 20,
+      "r": 0.6217992538950964,
+      "coverage": 0.9999999924683748,
+      "pressure_hPa": 464.77147096702754,
+      "Frime": 0.22619799973068414,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.268498959266283,
+      "mass_weighted_log_mass_ratio_mean": 0.44970811004711875,
+      "mass_weighted_log_mass_ratio_std": 0.23019366654845042,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        1.0207798825664405,
+        1.6155830025052993,
+        2.1240115717238064
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.7879999999999999,
+          "P3_mass_kg": 1.984062439509841e-08,
+          "ARTS_mass_kg": 2.0246049263214837e-08,
+          "ARTS_to_P3_mass": 1.02043407808358,
+          "ARTS_local_mass_slope": 2.550557614869926
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 2.4679999999999995,
+          "P3_mass_kg": 1.7362462369117296e-07,
+          "ARTS_mass_kg": 2.8087906584942995e-07,
+          "ARTS_to_P3_mass": 1.6177375068010573,
+          "ARTS_local_mass_slope": 4.108349401799884
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 5.827999999999999,
+          "P3_mass_kg": 8.884697670474449e-07,
+          "ARTS_mass_kg": 1.8904720897571623e-06,
+          "ARTS_to_P3_mass": 2.1277843769963756,
+          "ARTS_local_mass_slope": 1.7564043571604928
+        }
+      ]
+    },
+    {
+      "group": 1,
+      "fov": 268,
+      "line": 34,
+      "level": 21,
+      "habit_id": 8,
+      "arts_id": 20,
+      "r": 0.6562572848349105,
+      "coverage": 0.9999999999287634,
+      "pressure_hPa": 417.5885620116002,
+      "Frime": 0.2172649957977413,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.280950382119372,
+      "mass_weighted_log_mass_ratio_mean": 0.3953496394788494,
+      "mass_weighted_log_mass_ratio_std": 0.23080025706073046,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.9479812673138075,
+        1.4579360774290218,
+        1.9756324503126317
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.6759999999999999,
+          "P3_mass_kg": 1.465781839158349e-08,
+          "ARTS_mass_kg": 1.389256281833347e-08,
+          "ARTS_to_P3_mass": 0.9477919869924551,
+          "ARTS_local_mass_slope": 1.9659408423392395
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 2.052,
+          "P3_mass_kg": 1.2086695789907727e-07,
+          "ARTS_mass_kg": 1.7613766898972674e-07,
+          "ARTS_to_P3_mass": 1.4572855315577644,
+          "ARTS_local_mass_slope": 1.936342163234327
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 4.836,
+          "P3_mass_kg": 6.161615154235654e-07,
+          "ARTS_mass_kg": 1.217127910352062e-06,
+          "ARTS_to_P3_mass": 1.9753390627056233,
+          "ARTS_local_mass_slope": 2.8363507865114856
+        }
+      ]
+    },
+    {
+      "group": 1,
+      "fov": 268,
+      "line": 34,
+      "level": 22,
+      "habit_id": 8,
+      "arts_id": 20,
+      "r": 0.789780318346848,
+      "coverage": 1.0,
+      "pressure_hPa": 371.2366198705091,
+      "Frime": 0.2219772497708847,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.2963046108330847,
+      "mass_weighted_log_mass_ratio_mean": 0.21330415153033688,
+      "mass_weighted_log_mass_ratio_std": 0.21263066086742405,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.8576962253482772,
+        1.2879352059822997,
+        1.867070132674803
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.5,
+          "P3_mass_kg": 8.314498937263354e-09,
+          "ARTS_mass_kg": 7.122837979920521e-09,
+          "ARTS_to_P3_mass": 0.8566767563103377,
+          "ARTS_local_mass_slope": 2.301008941141752
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 1.268,
+          "P3_mass_kg": 4.8721388384822316e-08,
+          "ARTS_mass_kg": 6.30695913861154e-08,
+          "ARTS_to_P3_mass": 1.2944949533860746,
+          "ARTS_local_mass_slope": 1.8888757408417975
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 2.9319999999999995,
+          "P3_mass_kg": 2.395546521324494e-07,
+          "ARTS_mass_kg": 4.5056818211469034e-07,
+          "ARTS_to_P3_mass": 1.8808575751038716,
+          "ARTS_local_mass_slope": 1.706186563617242
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "fov": 268,
+      "line": 34,
+      "level": 17,
+      "habit_id": 2,
+      "arts_id": 29,
+      "r": 0.5924112885671798,
+      "coverage": 0.9834223352664816,
+      "pressure_hPa": 605.8035188864303,
+      "Frime": 0.9319460167487276,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 3.1512164330512786,
+      "mass_weighted_log_mass_ratio_mean": 0.39526334156032145,
+      "mass_weighted_log_mass_ratio_std": 0.5310871059858583,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.5898961425726537,
+        1.517338108169557,
+        3.4765811906197928
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 1.276,
+          "P3_mass_kg": 5.637000869108694e-07,
+          "ARTS_mass_kg": 3.3382732924419236e-07,
+          "ARTS_to_P3_mass": 0.5922073403848458,
+          "ARTS_local_mass_slope": 3.39729066910031
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 2.732,
+          "P3_mass_kg": 2.394667063813029e-06,
+          "ARTS_mass_kg": 3.6324578679559056e-06,
+          "ARTS_to_P3_mass": 1.5168947378312967,
+          "ARTS_local_mass_slope": 2.9284435905556534
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 5.276,
+          "P3_mass_kg": 8.362014484852878e-06,
+          "ARTS_mass_kg": 2.906830555551132e-05,
+          "ARTS_to_P3_mass": 3.4762323849314347,
+          "ARTS_local_mass_slope": 3.0996215528336606
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "fov": 268,
+      "line": 34,
+      "level": 20,
+      "habit_id": 26,
+      "arts_id": 23,
+      "r": 0.7562504486058128,
+      "coverage": 0.9997449168884721,
+      "pressure_hPa": 463.6779890036433,
+      "Frime": 0.8597266036361769,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.5626911134873946,
+      "mass_weighted_log_mass_ratio_mean": 0.2003155374849202,
+      "mass_weighted_log_mass_ratio_std": 0.3795439637087297,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.7557346559433527,
+        1.1752881338242291,
+        2.696819659659371
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.94,
+          "P3_mass_kg": 1.5302168493262155e-07,
+          "ARTS_mass_kg": 1.320562247441528e-07,
+          "ARTS_to_P3_mass": 0.8629902670480968,
+          "ARTS_local_mass_slope": 2.5773458428693656
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 2.2199999999999998,
+          "P3_mass_kg": 7.832144822563106e-07,
+          "ARTS_mass_kg": 9.203598853763044e-07,
+          "ARTS_to_P3_mass": 1.1751058059152593,
+          "ARTS_local_mass_slope": 2.553611720605918
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 4.908,
+          "P3_mass_kg": 3.5361339718698812e-06,
+          "ARTS_mass_kg": 9.542370576265013e-06,
+          "ARTS_to_P3_mass": 2.6985319708401994,
+          "ARTS_local_mass_slope": 2.8178832938752483
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "fov": 268,
+      "line": 34,
+      "level": 21,
+      "habit_id": 26,
+      "arts_id": 23,
+      "r": 0.8017370000694937,
+      "coverage": 0.9999899462832075,
+      "pressure_hPa": 416.52186416154393,
+      "Frime": 0.8426069708461041,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.450306970569544,
+      "mass_weighted_log_mass_ratio_mean": 0.173172031309825,
+      "mass_weighted_log_mass_ratio_std": 0.2929623715968633,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.8461963572207549,
+        1.0949206050945608,
+        1.9664628161457238
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.8759999999999999,
+          "P3_mass_kg": 1.192772666342687e-07,
+          "ARTS_mass_kg": 1.0948106635864541e-07,
+          "ARTS_to_P3_mass": 0.917870349044293,
+          "ARTS_local_mass_slope": 2.743548559520107
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 1.756,
+          "P3_mass_kg": 4.4709153630026056e-07,
+          "ARTS_mass_kg": 3.7764487847167675e-07,
+          "ARTS_to_P3_mass": 0.8446701576968695,
+          "ARTS_local_mass_slope": 1.604854034042051
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 3.8199999999999994,
+          "P3_mass_kg": 1.9575833659254947e-06,
+          "ARTS_mass_kg": 3.7676285247800024e-06,
+          "ARTS_to_P3_mass": 1.9246324781671638,
+          "ARTS_local_mass_slope": 2.4299789842617043
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "fov": 268,
+      "line": 34,
+      "level": 22,
+      "habit_id": 26,
+      "arts_id": 23,
+      "r": 0.8497043504628089,
+      "coverage": 0.9999999998198026,
+      "pressure_hPa": 370.2653534249407,
+      "Frime": 0.8226448540930721,
+      "P3_mass_exponent": 1.9,
+      "mass_weighted_mean_ARTS_slope": 2.204286839135154,
+      "mass_weighted_log_mass_ratio_mean": 0.1520961538693421,
+      "mass_weighted_log_mass_ratio_std": 0.14149110008687252,
+      "mass_ratio_P3_mass_weighted_quantiles": [
+        0.956726011082385,
+        1.1358389471096355,
+        1.542705354528405
+      ],
+      "examples": [
+        {
+          "covered_P3_mass_quantile": 0.05,
+          "D_mm": 0.86,
+          "P3_mass_kg": 1.0220888104196761e-07,
+          "ARTS_mass_kg": 1.0403701322848104e-07,
+          "ARTS_to_P3_mass": 1.017886236184924,
+          "ARTS_local_mass_slope": 2.7905921344901055
+        },
+        {
+          "covered_P3_mass_quantile": 0.5,
+          "D_mm": 1.2519999999999998,
+          "P3_mass_kg": 2.08636265896714e-07,
+          "ARTS_mass_kg": 2.4891535723199785e-07,
+          "ARTS_to_P3_mass": 1.1930589160142664,
+          "ARTS_local_mass_slope": 1.0329299354233799
+        },
+        {
+          "covered_P3_mass_quantile": 0.95,
+          "D_mm": 2.364,
+          "P3_mass_kg": 6.980262798528139e-07,
+          "ARTS_mass_kg": 1.0761103925978388e-06,
+          "ARTS_to_P3_mass": 1.541647390159505,
+          "ARTS_local_mass_slope": 2.423939717626858
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No habit reselection or replacement; original IDs and native fallback unchanged.",
+    "Curve shape is not optical or brightness accuracy; no h evaluation.",
+    "Covered-bin slope statistics exclude fallback; r replay includes all fallback."
+  ]
+}

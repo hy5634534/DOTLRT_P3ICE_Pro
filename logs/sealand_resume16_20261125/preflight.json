@@ -1,0 +1,72 @@
+{
+  "completed": [
+    {
+      "scene": "20240102_1833_1200to1400",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240102_1833_1200to1400/DOTLRT_TB_20240102_1833_1200to1400_MPH_G16.mat",
+      "size": 150093768,
+      "mtime_ns": 1795295493727153345
+    },
+    {
+      "scene": "20240104_1827_1300to1400",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240104_1827_1300to1400/DOTLRT_TB_20240104_1827_1300to1400_MPH_G16.mat",
+      "size": 81897401,
+      "mtime_ns": 1795303858066198468
+    },
+    {
+      "scene": "20240104_1827_1500to1600",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240104_1827_1500to1600/DOTLRT_TB_20240104_1827_1500to1600_MPH_G16.mat",
+      "size": 78052170,
+      "mtime_ns": 1795311162319652470
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G16.mat",
+      "size": 114687520,
+      "mtime_ns": 1795320055574250396
+    },
+    {
+      "scene": "20240104_2218_150to350",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240104_2218_150to350/DOTLRT_TB_20240104_2218_150to350_MPH_G16.mat",
+      "size": 149392997,
+      "mtime_ns": 1795334371325878393
+    },
+    {
+      "scene": "20240106_2212_380to480",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240106_2212_380to480/DOTLRT_TB_20240106_2212_380to480_MPH_G16.mat",
+      "size": 77795567,
+      "mtime_ns": 1795340203081099097
+    },
+    {
+      "scene": "20240107_2209_1150to1350",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240107_2209_1150to1350/DOTLRT_TB_20240107_2209_1150to1350_MPH_G16.mat",
+      "size": 148875511,
+      "mtime_ns": 1795352851294766289
+    },
+    {
+      "scene": "20240108_2033_180to280",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240108_2033_180to280/DOTLRT_TB_20240108_2033_180to280_MPH_G16.mat",
+      "size": 78889787,
+      "mtime_ns": 1795364134950597140
+    },
+    {
+      "scene": "20240108_2120_1100to1250",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240108_2120_1100to1250/DOTLRT_TB_20240108_2120_1100to1250_MPH_G16.mat",
+      "size": 115538144,
+      "mtime_ns": 1795375685375842385
+    },
+    {
+      "scene": "20240110_2027_300to500",
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240110_2027_300to500/DOTLRT_TB_20240110_2027_300to500_MPH_G16.mat",
+      "size": 149606070,
+      "mtime_ns": 1795392538119047453
+    }
+  ],
+  "next_scene": "20240111_1937_300to500",
+  "user_threads": 1027,
+  "nproc": [
+    16384,
+    2061427
+  ],
+  "checked_utc": "2026-11-24T16:09:07.290724+00:00",
+  "available_GiB": 360.61204528808594
+}

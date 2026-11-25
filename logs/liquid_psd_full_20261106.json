@@ -1,0 +1,96 @@
+{
+  "status": "failed",
+  "scene": "20240113_1844_1150to1250",
+  "pixels": 49200,
+  "channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "max_workers": 12,
+  "whole_scene_authorized": true,
+  "integration_scope_authorized": true,
+  "default_changed": false,
+  "joint_trial": false,
+  "order": [
+    "baseline_CH1_CH2_10.65GHz",
+    "rain",
+    "cloud",
+    "h_and_cold_tail"
+  ],
+  "baseline_reuse_basis": "Descriptor identity exactly equal; channels3:26 three-column replay zero; CH1/2 recomputed at10.65GHz",
+  "input_number_audit": {
+    "missing_number_layers": 0,
+    "affected_geometry_columns": 0,
+    "maximum_bad_qrain_kgkg": 0,
+    "positive_layers": 1029529.0,
+    "full_RT": false
+  },
+  "output_root": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_v1",
+  "destinations": {
+    "rain": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment.mat",
+    "cloud": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_CloudGamma.mat"
+  },
+  "evaluation": "Common valid samples; final h primary, raw auxiliary; per-channel and means; six cold-tail errors relative to same-input G16; no OMB acceptance",
+  "integration": {
+    "passed": true,
+    "records": [
+      {
+        "mode": "control",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      },
+      {
+        "mode": "rain",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      },
+      {
+        "mode": "cloud",
+        "max_delta_K": 0,
+        "serial_parallel_bitwise": true,
+        "nfail": 0
+      }
+    ],
+    "full_scene": false,
+    "max_workers": 2
+  },
+  "integration_exit_code": 0,
+  "baseline_exit_code": 0,
+  "control_storage_test_exit_code": 0,
+  "evaluation_test_exit_code": 0,
+  "observation_TA_obs_max_difference_K": 0,
+  "supervisor_pid": 68471,
+  "supervisor_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/liquid_psd_full_supervisor_20261106.log",
+  "live_status": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_v1/status.json",
+  "last_error": "RuntimeError('rain MATLAB exit 1')",
+  "completed_products": {
+    "Control": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_v1/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_LiquidControl_F1065.mat"
+  },
+  "published": {}
+}

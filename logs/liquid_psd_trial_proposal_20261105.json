@@ -1,0 +1,653 @@
+{
+  "schema": 1,
+  "status": "complete_separate_rain_and_cloud_small_sample",
+  "scene": "20240113_1844_1150to1250",
+  "purpose": "Separate rain two-moment reconstruction and cloud-water Gamma sensitivity tests",
+  "production_defaults_changed": false,
+  "controls": {
+    "habit_family": "G16",
+    "streams": 8,
+    "ice_optical_step_um": 8,
+    "vertical_levels": 60,
+    "surface": "ocean",
+    "channels": "1:26, current frequency routes including CH1/2 10.65 GHz",
+    "workers_default": 0,
+    "workers_max": 12
+  },
+  "sequence": [
+    "Verify actual WRF QNRAIN availability, units, dimensions and native rain PSD rules",
+    "Run frozen baseline and capture current G16 real-column control",
+    "Prepare isolated native source and test driver, then request compilation approval",
+    "Verify candidate control replay max_abs_delta_TB_K <= 1e-8 and unchanged ice IDs",
+    "Test rain-only reconstruction with QRAIN and QNRAIN, native shape and slope limits",
+    "Test cloud-only Gamma: mu=2, gamma=1, Lambda=213000 m^-1, amplitude from unchanged cloud water mass",
+    "Report separate channel DeltaTB, mass/number closure, masks, failures and timings before considering joint use"
+  ],
+  "verification_limits": {
+    "no_full_scene": true,
+    "no_mex_compilation_yet": true,
+    "no_overwrite_of_existing_assets": true,
+    "no_candidate_combination_yet": true,
+    "low_frequency_TB_may_change": true,
+    "small_sample_does_not_establish_h_improvement": true,
+    "missing_or_invalid_rain_number_must_be_reported_not_silently_filled": true
+  },
+  "input_audit_completed": true,
+  "numerical_tests_completed": true,
+  "scope_confirmation": "Approved by user; no compilation authorized",
+  "control_calculation_completed": true,
+  "control_RT_failures": 0,
+  "control_workers": 0,
+  "diagnostic": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/diagnostic.mat",
+  "summary": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/summary.json",
+  "native_plan": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/liquid_psd_native_plan_20261105.json",
+  "baseline_exit_code": 0,
+  "preparation_exit_code": 0,
+  "matlab_static_exit_code": 0,
+  "python_static_tests": 3,
+  "unit_mass_relative_error": 3.469446951953614e-16,
+  "input_mass_mapping_relative_error": 2.641306841266237e-16,
+  "candidate_RT_computed": true,
+  "compilation_completed": true,
+  "cloud_gamma_shortcut": "Candidate only: correct Gamma mass moment in old exponential Rayleigh shortcut; extend p=2 integration tail; production untouched",
+  "test_file_sha256": {
+    "tests/test_liquid_psd_trial.m": "5581e5854203c8e59d1e08a94562475e534c1b2b4893467cca68faa93cd5328a",
+    "tests/build_liquid_psd_mex.m": "26d43893ac840b7aded15c8a06c1b7df5fbec3f0ac1f73cc7d3231b86bc34ca4",
+    "tests/private/liquid_psd_input.m": "e62c1e8990e83c56da35c0e8b9f6688f4b9ca4f772bce08d03ccb94fbb20b055",
+    "tests/private/liquid_psd_parameters.m": "29d0316cf7e27f459aca4fd5da411fbc3fbb88bcf0d03d393375d281d8b0d734",
+    "tests/test_liquid_psd_parameters.m": "b5ac4ce12d65900285b33fbf623f5b84f13aee6ac33a518c1abd33f27c1f96a3",
+    "tests/test_liquid_psd_native.py": "9c8b4a9d5dbd8d470eb603190fed858afd6e48d007abbaf61aeeaa4eac46424e",
+    "tests/prepare_liquid_psd_native.py": "35a09fdfdd500538e017af1ac6265f071aea27c1548c7ce884e8797e6b916866"
+  },
+  "compilation_authorization": "User approved new-name LIQPSD_V1 compilation and control/rain/cloud three-column 26-channel tests",
+  "approved_native_plan_sha256": "a1ac7831671b0773b085c9690f3f793ce311a4beb2ac53b4f04e0bf4179d7999",
+  "compilation_exit_code": 0,
+  "compilation_record": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/liquid_psd_native_build_20261105.json",
+  "mask_audit": "FOV1 has baseline raw_valid_range exclusions in some low channels; preserve per-channel control mask, no filling or changed QC",
+  "driver_mask_fix": "Respect stored control valid mask; validate exact mask equality in all three variants",
+  "RT_exit_code": 0,
+  "final_validation_exit_code": 0,
+  "default_adopted": false,
+  "joint_trial_run": false,
+  "h_evaluated": false,
+  "RT_summary": {
+    "max_control_K": 0,
+    "max_native_HV_delta_K": [
+      11.785381058159516,
+      0.3782431125554524
+    ],
+    "channel_max_abs_delta_K": [
+      [
+        6.839877351996478,
+        0.005659155172622832
+      ],
+      [
+        11.36281193522953,
+        0.009522641163485446
+      ],
+      [
+        6.235214464937286,
+        0.001550284883904851
+      ],
+      [
+        11.785381058159516,
+        0.002686152680325904
+      ],
+      [
+        3.456064547614801,
+        0.0012711169163708291
+      ],
+      [
+        8.028531985501417,
+        0.0022814830214485937
+      ],
+      [
+        2.3047572569117847,
+        0.00653135982847175
+      ],
+      [
+        10.47904979411041,
+        0.012194250005364893
+      ],
+      [
+        1.2136851749004336,
+        0.01607260213063455
+      ],
+      [
+        1.6557262877650487,
+        0.03693657975605902
+      ],
+      [
+        1.5955610200331307,
+        0.013860181062625543
+      ],
+      [
+        1.191419254501625,
+        0.02690701590279332
+      ],
+      [
+        0.8097966748870817,
+        0.004337919468156315
+      ],
+      [
+        0.7645306562570227,
+        0.004337919468156315
+      ],
+      [
+        0.42494220010175354,
+        0.002940823848348373
+      ],
+      [
+        0.41507687452275377,
+        0.002940823848348373
+      ],
+      [
+        0.16930083716403033,
+        0.001474334335483718
+      ],
+      [
+        0.1676963620292895,
+        0.001474334335483718
+      ],
+      [
+        0.007481656379241031,
+        0.12922003717983443
+      ],
+      [
+        0.022573192893815985,
+        0.0798853949621332
+      ],
+      [
+        0.01701546783061758,
+        0.03161170994007989
+      ],
+      [
+        0.012073051481110042,
+        0.018509545025295893
+      ],
+      [
+        0.4103264325382838,
+        0.3782431125554524
+      ],
+      [
+        0.0013687121410725922,
+        0.0948556571371455
+      ],
+      [
+        0.01104320268152037,
+        0.21491406905002464
+      ],
+      [
+        0.13754318505769447,
+        0.35734677586393104
+      ]
+    ],
+    "channel_min_delta_K": [
+      [
+        3.9263686883082585,
+        1.194953824779077e-08
+      ],
+      [
+        6.608846807619443,
+        1.911421065869945e-08
+      ],
+      [
+        3.477560142073344e-07,
+        -0.0008754660754277666
+      ],
+      [
+        5.989853377741383e-07,
+        -0.0015204155817230003
+      ],
+      [
+        3.4531529990999843e-07,
+        -0.0012711169163708291
+      ],
+      [
+        6.134015109182656e-07,
+        -0.0022814830214485937
+      ],
+      [
+        -0.16207183882892195,
+        -0.00653135982847175
+      ],
+      [
+        2.2674457227367384e-06,
+        -0.012194250005364893
+      ],
+      [
+        -1.066320288992074,
+        -0.012760178260066368
+      ],
+      [
+        -1.6557262877650487,
+        -0.03693657975605902
+      ],
+      [
+        -1.5955610200331307,
+        -0.013860181062625543
+      ],
+      [
+        -1.191419254501625,
+        -0.02690701590279332
+      ],
+      [
+        -0.8097966748870817,
+        -0.0009279870125169509
+      ],
+      [
+        -0.7645306562570227,
+        -0.0025507487925438
+      ],
+      [
+        -0.42494220010175354,
+        0.0001569564568910664
+      ],
+      [
+        -0.41507687452275377,
+        -0.000142635060029761
+      ],
+      [
+        -0.16930083716403033,
+        0.00014275747329861588
+      ],
+      [
+        -0.1676963620292895,
+        0.00010583776543171552
+      ],
+      [
+        -0.007481656379241031,
+        -0.12922003717983443
+      ],
+      [
+        -0.003366143065278493,
+        -0.0798853949621332
+      ],
+      [
+        -5.068301766186778e-05,
+        -0.03161170994007989
+      ],
+      [
+        1.8015673049376346e-05,
+        -0.018509545025295893
+      ],
+      [
+        -0.012960515353768187,
+        -0.3782431125554524
+      ],
+      [
+        -0.0013687121410725922,
+        -0.0948556571371455
+      ],
+      [
+        -0.0038789595269861366,
+        -0.21491406905002464
+      ],
+      [
+        -0.006570321185137118,
+        -0.35734677586393104
+      ]
+    ],
+    "channel_max_delta_K": [
+      [
+        6.839877351996478,
+        0.005659155172622832
+      ],
+      [
+        11.36281193522953,
+        0.009522641163485446
+      ],
+      [
+        6.235214464937286,
+        0.001550284883904851
+      ],
+      [
+        11.785381058159516,
+        0.002686152680325904
+      ],
+      [
+        3.456064547614801,
+        -5.776026341663965e-07
+      ],
+      [
+        8.028531985501417,
+        -1.0051871583982575e-06
+      ],
+      [
+        2.3047572569117847,
+        -2.3443533905265213e-06
+      ],
+      [
+        10.47904979411041,
+        -4.2650805198718444e-06
+      ],
+      [
+        1.2136851749004336,
+        0.01607260213063455
+      ],
+      [
+        1.1993929263942391,
+        0.01582923164147587
+      ],
+      [
+        0.12382156343880979,
+        0.006129713657429647
+      ],
+      [
+        0.12382156343880979,
+        0.006129713657429647
+      ],
+      [
+        0.10266191438583405,
+        0.004337919468156315
+      ],
+      [
+        0.10266191438583405,
+        0.004337919468156315
+      ],
+      [
+        0.07803631725681726,
+        0.002940823848348373
+      ],
+      [
+        0.07803631725681726,
+        0.002940823848348373
+      ],
+      [
+        0.04800702103779031,
+        0.001474334335483718
+      ],
+      [
+        0.04800702103779031,
+        0.001474334335483718
+      ],
+      [
+        0.00025474594963270647,
+        0.012947940528761137
+      ],
+      [
+        0.022573192893815985,
+        0.008753564330220343
+      ],
+      [
+        0.01701546783061758,
+        0.004192104492631188
+      ],
+      [
+        0.012073051481110042,
+        0.002766234689374869
+      ],
+      [
+        0.4103264325382838,
+        0.03684245419725585
+      ],
+      [
+        0.0005701518292653418,
+        0.00012275565282493517
+      ],
+      [
+        0.01104320268152037,
+        0.0015590372787244178
+      ],
+      [
+        0.13754318505769447,
+        0.013931745221327674
+      ]
+    ],
+    "valid_mask": [
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "valid_count_per_channel": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "seconds": [
+      45.07440800000001,
+      38.752157000000004,
+      39.819977
+    ],
+    "state_reset_bitwise": true,
+    "beam_convolution": false,
+    "h_evaluated": false,
+    "frequency_GHz": [
+      10.65,
+      10.65,
+      18.7,
+      18.7,
+      23.8,
+      23.8,
+      36.5,
+      36.5,
+      89,
+      89,
+      50.3,
+      50.3,
+      52.61,
+      52.61,
+      53.24,
+      53.24,
+      53.75,
+      53.75,
+      [
+        115.5503,
+        121.9503
+      ],
+      [
+        116.6503,
+        120.85029999999999
+      ],
+      [
+        117.35029999999999,
+        120.1503
+      ],
+      [
+        117.5503,
+        119.9503
+      ],
+      [
+        164.75,
+        166.25
+      ],
+      [
+        181.31,
+        185.31
+      ],
+      [
+        179.91,
+        186.71
+      ],
+      [
+        176.31,
+        190.31
+      ]
+    ],
+    "polarization_index": [
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "polarization_convention": "Native index 1=H, 2=V; arithmetic mean of actual channel sidebands"
+  },
+  "own_temporary_native_files_removed": [
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/dotlrt_p3habit_diag.txt",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/fort.88"
+  ],
+  "diagnostic_sha256": "f11d910f3fc14d6f1d461763b50efe39880269b0b936a64e64c7c6c78af5818f",
+  "summary_sha256": "641aa81f81b4486b49c216aa5a49716b323752896bdd0cc9946ebc58adbfa836"
+}

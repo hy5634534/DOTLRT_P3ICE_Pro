@@ -1,0 +1,18 @@
+{
+  "files": [
+    "DOTLRT_FY3G_MWRI_Main_SeaLand.m",
+    "functions/sealand/p3_sealand_rt_native.m",
+    "p3_resource_policy.m",
+    "README.md",
+    "AGENTS.md",
+    "rt_apply_resources.py"
+  ],
+  "completed_scenes": 10,
+  "resume_scene": "20240111_1937_300to500",
+  "kernel": "mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1",
+  "optical_dd_um": 16,
+  "cloud_psd": "original_exponential",
+  "rain_psd": "original_exponential",
+  "new_MEX_compilation": false,
+  "Mie_cache_reuse": "verified_frozen_table_factory_identity"
+}

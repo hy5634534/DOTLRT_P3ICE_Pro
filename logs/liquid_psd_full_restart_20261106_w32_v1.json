@@ -1,0 +1,63 @@
+{
+  "status": "supervisor_started",
+  "pid": 55767,
+  "command": [
+    "/home/public/anaconda3/bin/python3",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/run_liquid_full_scene.py",
+    "--output",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_w32_v1"
+  ],
+  "output_root": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_w32_v1",
+  "live_status": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_w32_v1/status.json",
+  "supervisor_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/liquid_psd_full_supervisor_20261106_w32_v1.log",
+  "max_workers": 32,
+  "pixels": 49200,
+  "channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "order": [
+    "baseline_low",
+    "baseline_merge",
+    "rain",
+    "cloud",
+    "h_and_cold_tail"
+  ],
+  "destinations": {
+    "rain": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment.mat",
+    "cloud": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_CloudGamma.mat"
+  },
+  "authorization": "User killed prior processes and explicitly requested restart with32 workers",
+  "default_changed": false,
+  "mex_recompiled": false,
+  "joint_trial": false,
+  "backup": "archive/before_liquid_workers32_20261106_v1",
+  "previous_run": "results/liquid_psd_full_20261106_v2",
+  "previous_processes_observed_stopped": true,
+  "resource_only_change": true,
+  "workers32_scientific_equivalence_not_yet_checked": true
+}

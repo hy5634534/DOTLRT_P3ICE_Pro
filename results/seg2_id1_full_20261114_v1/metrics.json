@@ -1,0 +1,137 @@
+{
+  "status": "complete",
+  "scene": "20240113_1844_1150to1250",
+  "models": {
+    "Control": {
+      "mean_h_26": 0.6457726346969384,
+      "mean_h_high": 0.4859073643449869,
+      "mean_h_low": 0.7456884286669079,
+      "channels_improved": 0,
+      "channels_worsened": 0,
+      "high_mean_improved": false,
+      "high_all_no_worse": true,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 0.5003541149033595,
+          "control_error_K": 0.5003541149033595
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 3.297725797917991,
+          "control_error_K": 3.297725797917991
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 1.7523889635297394,
+          "control_error_K": 1.7523889635297394
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 1.0755141699492015,
+          "control_error_K": 1.0755141699492015
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 4.067902479413419,
+          "control_error_K": 4.067902479413419
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 2.2288165058456855,
+          "control_error_K": 2.2288165058456855
+        }
+      ],
+      "cold_pass_count": 6,
+      "high_mean_and_cold_pass": false
+    },
+    "Seg2ID1": {
+      "mean_h_26": 0.6479193420249642,
+      "mean_h_high": 0.4914888033978541,
+      "mean_h_low": 0.7456884286669079,
+      "channels_improved": 2,
+      "channels_worsened": 8,
+      "high_mean_improved": false,
+      "high_all_no_worse": false,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 0.4923390204320981,
+          "control_error_K": 0.5003541149033595
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 3.2911294268079985,
+          "control_error_K": 3.297725797917991
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 1.7283006220649497,
+          "control_error_K": 1.7523889635297394
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 1.0419636152549003,
+          "control_error_K": 1.0755141699492015
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 3.995602315584307,
+          "control_error_K": 4.067902479413419
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 2.190242639665513,
+          "control_error_K": 2.2288165058456855
+        }
+      ],
+      "cold_pass_count": 6,
+      "high_mean_and_cold_pass": false
+    }
+  },
+  "files": {
+    "Control": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_CloudGamma.mat",
+    "Seg2ID1": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg2_id1_full_20261114_v1/candidate/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_Seg2ID1.mat"
+  },
+  "common_masks_equal": true,
+  "h_lower_is_better": true,
+  "low_frequency_allowed_to_change": false,
+  "acceptance": "Report per-channel and mean h; retain six CH9/23/26 cold-tail checks against same-input G16; no OMB acceptance",
+  "h_definition": "0..400K, 1K bins, zeros 0.1, log10, observed nonempty-bin denominator; final is primary, raw diagnostic",
+  "joint_test": false,
+  "default_changed": false,
+  "independent_scenes": 1,
+  "experiment": "Only seg2 cold branch internal ID4/ARTS8 -> ID1/ARTS1",
+  "low_valid_TB_bitwise_identical": true,
+  "saved_seg4_ids_identical": true,
+  "high_mean_no_worse": false,
+  "all_high_channels_no_worse": false,
+  "cold_six_no_worse": true,
+  "joint_non_degradation_pass": false,
+  "automatic_default_switch": false,
+  "independent_validation_pending": true
+}

@@ -1,0 +1,107 @@
+{
+  "status": "cleanup_complete",
+  "recorded_utc": "2026-11-14T18:52:40.452992+00:00",
+  "decision": "Keep original G16; reject seg2 cold ARTS8/internal4 -> ARTS1/internal1 replacement; no independent validation.",
+  "scope": "Only this seg2 ID1 expanded/integration/full trial. Earlier diagnostic assets, source code and summaries retained.",
+  "production_configuration": {
+    "habit_family": "G16",
+    "rain_psd": "original_exponential",
+    "cloud_psd": "gamma",
+    "streams": 8,
+    "ice_optics_step_um": 8,
+    "vertical_levels": 60,
+    "surface": "ocean",
+    "low_frequency": "HG",
+    "high_frequency": "MPH",
+    "seg2_cold_internal_id": 4,
+    "seg2_cold_ARTS_id": 8,
+    "seg2_warm_internal_id": 1,
+    "native_r_unchanged": true
+  },
+  "outcome": {
+    "scene": "20240113_1844_1150to1250",
+    "workers": 12,
+    "completed_utc": "2026-11-14T17:24:51.422281+00:00",
+    "mean_h_control": 0.4859073643449869,
+    "mean_h_candidate": 0.4914888033978541,
+    "mean_h_relative_degradation_percent": 1.1486631943500525,
+    "high_channels_improved": 2,
+    "high_channels_worsened": 8,
+    "cold_pass_count": 6,
+    "low_valid_TB_bitwise_identical": true,
+    "rt_failures": 0,
+    "saved_seg4_ids_identical": true,
+    "joint_acceptance_passed": false
+  },
+  "evidence_files": [
+    "results/seg2_id1_full_20261114_v1/metrics.json",
+    "results/seg2_id1_full_20261114_v1/channels.csv",
+    "results/seg2_id1_full_20261114_v1/postcheck.json",
+    "results/seg2_id1_full_20261114_v1/status.json",
+    "results/seg2_id1_expanded_20261114_v1/summary.json",
+    "tests/seg2_id1_integration_20261114_v2/summary.json"
+  ],
+  "planned_deletions": [
+    {
+      "path": "results/seg2_id1_full_20261114_v1/candidate/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_Seg2ID1.mat",
+      "bytes": 35691808,
+      "sha256": "677a0c59b49ac91b358a2d9a684e01dc7d86857dc6688e227aff4723e87db12a"
+    },
+    {
+      "path": "results/seg2_id1_full_20261114_v1/full_scene.log",
+      "bytes": 8847,
+      "sha256": "25f7b5319737e59ed91b89d9dae4d2cd43fdda74b68b89043f4829b5c8a9ef4a"
+    },
+    {
+      "path": "results/seg2_id1_expanded_20261114_v1/diagnostic.mat",
+      "bytes": 28552,
+      "sha256": "38c18df04fa8cbe9e105163f445a66c1b66590a556e0ad4364d108805ac56c04"
+    },
+    {
+      "path": "results/seg2_id1_expanded_20261114_v1/fort.88",
+      "bytes": 803088,
+      "sha256": "0851ade26599c9c91662743bd834bd3aa9d6f266430a39922a738424860864cc"
+    },
+    {
+      "path": "tests/seg2_id1_integration_20261114_v2/diagnostic.mat",
+      "bytes": 11688,
+      "sha256": "5477996f1c72df1b76c5c80aa7d307bd32088b2a0ebfca026f901ff9b8f556c2"
+    },
+    {
+      "path": "logs/seg2_id1_full_20261114_v1.launch.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scratch/seg2_id1_full_20261114.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "protected_sha256": {
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m": "c2fddcbf5bc4b38d4b82615751fa69590e87a4f91cec88d184a114632716b992",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/functions/p3_rt_native.m": "8b4c957ee8c588685c69cd7fbed97c46eb770e00038c4f2f836ecdfb79584065",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/functions/p3_cached_brightness.m": "ff18314969a99a6c56d2c3e6b1ad189b17be2e250154b62ec97a8a8e26367a98",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/data/habit_selection_map_L3.mat": "28c97182f6d5b793bd191dd11fa961039c5a5907f2622cbaeac7bfd318add61b",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/data/habit_lut_arts34_v1.mat": "27b408a8dfa88ad794e731d7852226e75f1b5de55086551f2403765ed988dab1",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/mex/mex_matlab_mrt_P3ICE_TBONLY_DD8_H34_LIQPSD_V1.mexa64": "926207b209a0516c8f818172a88c0b8f7ff24148f7e81539f0b7ef8c11d9126e",
+    "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_CloudGamma.mat": "c0d3e1315015086ba3c06d708e7b419155c489ade00b2548e0d67808a3c5cb1d",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg2_rt_sensitivity_20261114_v2/diagnostic.mat": "9da26d8acf49e81c01efa43710a421d3ddc61167cc7556feeb0333f79db23c20"
+  },
+  "total_delete_bytes": 36543983,
+  "note": "Raw trial MAT intentionally removed after retaining metrics/checksums. Post-analysis requires regenerating the trial.",
+  "completed_utc": "2026-11-14T18:53:19.449791+00:00",
+  "deleted_files": 7,
+  "deleted_bytes": 36543983,
+  "removed_empty_directories": [
+    "results/seg2_id1_full_20261114_v1/candidate",
+    "tests/seg2_id1_integration_20261114_v1/serial",
+    "tests/seg2_id1_integration_20261114_v1",
+    "tests/seg2_id1_integration_20261114_v2/serial",
+    "tests/seg2_id1_integration_20261114_v2/parallel2"
+  ],
+  "protected_hashes_unchanged": true,
+  "summaries_retained": true,
+  "source_code_retained": true,
+  "production_configuration_unchanged": true
+}

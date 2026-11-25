@@ -1,0 +1,1 @@
+{"passed":true,"records":[{"mode":"control","max_delta_K":0,"serial_parallel_bitwise":true,"nfail":0},{"mode":"rain","max_delta_K":0,"serial_parallel_bitwise":true,"nfail":0},{"mode":"cloud","max_delta_K":0,"serial_parallel_bitwise":true,"nfail":0}],"full_scene":false,"max_workers":2}

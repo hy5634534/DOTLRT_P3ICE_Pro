@@ -1,0 +1,10 @@
+{
+  "main_sha256": "da413aa9a5cbbdd1ec43478f41bf156ffd81c79f828ec7aadbc352b89e5290a3",
+  "before_sha256": "58498ae28352f7233ade1b73a075805e6f5adef5d53598b0ccfbd48b4570b8ec",
+  "surface_adapter_sha256": "edf882f134460d2b54e6f74896220837b99c69ec40488af21a6ac12bd2a8a33f",
+  "resource_policy_sha256": "c28b19cc64d74bd241b9156227cfea5c1d51cf1f72db803038c8cf8fff210df0",
+  "integration_um": 16,
+  "workers": 32,
+  "nice": 0,
+  "load_balance": "seed42_shuffle_restore_v1"
+}

@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_awaiting_explicit_compilation_approval",
+  "name": "mex_matlab_mrt_P3ICE_TBONLY_DD8_H34_LIQPSD_JOINT_V1",
+  "native_plan": "logs/liquid_joint_native_plan_20261106.json",
+  "baseline_exit_code": 0,
+  "python_static_tests": 7,
+  "python_exit_codes": [
+    0,
+    0
+  ],
+  "MATLAB_final_checks_exit_code": 0,
+  "MATLAB_clean_files": 7,
+  "inherited_runtime_messages": 45,
+  "new_runtime_messages": 0,
+  "initial_analyzer_failure": "Initial zero-message assertion included the inherited runtime; baseline comparison confirmed all45 messages identical. No inherited code cleanup or tolerance changes.",
+  "build_without_approval_blocked": true,
+  "new_RT_without_compiled_candidate_blocked": true,
+  "parameters": {
+    "status": "prepared_not_compiled",
+    "unit": {
+      "passed": true,
+      "quadrature_mass_relative_error": 3.469446951953614e-16,
+      "rain_mass_relative_error": 3.469446951953614e-16,
+      "cloud_mass_relative_error": 2.335842771410701e-16,
+      "limiter_cases": 2,
+      "invalid_number_rejected": true
+    },
+    "joint_mass_relative_error": 4.866698013082384e-16,
+    "overlap_layers": 56,
+    "old_three_modes_parameters_bitwise": true,
+    "workers": 0,
+    "new_RT_calls": 0,
+    "default_changed": false,
+    "full_scene_started": false,
+    "input_fixture": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/diagnostic.mat"
+  },
+  "compiled": false,
+  "candidate_RT_calls": 0,
+  "full_scene_started": false,
+  "full_scene_already_authorized": true,
+  "full_scene_workers": 32,
+  "output": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment_CloudGamma.mat",
+  "reviewed_code_sha256": {
+    "tests/private/liquid_psd_parameters.m": "9b16c682e8758e421d938da418bc19dc0d5186d28d6d258a87c7386c49eef536",
+    "tests/liquid_scene_attach.m": "6e67e8dfd66fbe280d498897c4ddd82b7807ba8662ef222187da0cb5ffef38da",
+    "tests/liquid_scene_native.m": "01e16838f690b0f50cb7b67ee2ba979aaccc954cd7459161af09e7e0f27ffe52",
+    "tests/liquid_scene_assets.m": "75ddb71c262a5c72fcf2529edf869a25a60f3b2ebb761f7370bb7deb8dd0c910",
+    "tests/run_liquid_psd_scene.m": "7fc9fb67ec2cd92e3f29b13fe3474404ca61451d35c49b37a0570a32b1981df1",
+    "tests/build_liquid_joint_mex.m": "e02571d0ac0e77d9303525de055cb33fd81f5c2e99f04cb6509b88d208dd11d4",
+    "tests/test_liquid_joint_trial.m": "b8d0672504fcea345df67449df005b61ab2212636697c1c9bf912a2e3cdee2c2",
+    "tests/prepare_liquid_joint.py": "d7586f8cb563d05f66ec1587ad8bf6504f7e9ae20fe879c520add58f38f5e091",
+    "tests/test_liquid_joint_native.py": "0e1f0c0ee7af411ec692e7edcc38f195ea7eb01abb2f975cfe644e496b28c221",
+    "tests/liquid_scene_runtime_joint_20261106.m": "1e9ed668c30c31d38da52e803c755d7ddea105e67e5b4820fef79dc55916b754",
+    "tests/liquid_scene_cached_brightness.m": "6f12e26cf313d55a58b1bd6d7aeb6e85cd12bdbc25432ce7dca63c3e5e9e6951"
+  }
+}

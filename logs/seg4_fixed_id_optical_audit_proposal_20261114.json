@@ -1,0 +1,245 @@
+{
+  "status": "proposed_not_started",
+  "scope": "G16 fixed-ID seg4 optical importance audit, no candidate expansion or new matching rule",
+  "inputs": "results/seg2_optical_contributions_20261114_v1/diagnostic_inputs.mat",
+  "mass_evidence": "results/seg4_mass_path_priority_20261114_v1/summary.json",
+  "column_contexts": {
+    "imaging": [
+      [
+        1,
+        34
+      ],
+      [
+        260,
+        34
+      ],
+      [
+        268,
+        34
+      ],
+      [
+        93,
+        33
+      ],
+      [
+        77,
+        49
+      ]
+    ],
+    "sounding": [
+      [
+        1,
+        34
+      ],
+      [
+        260,
+        34
+      ],
+      [
+        268,
+        34
+      ],
+      [
+        428,
+        14
+      ],
+      [
+        368,
+        33
+      ]
+    ]
+  },
+  "frequency_plan": [
+    {
+      "channel": 9,
+      "group": 1,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 89.0,
+      "ARTS_frequency_GHz": 89.0,
+      "sideband_weight": 1.0
+    },
+    {
+      "channel": 10,
+      "group": 1,
+      "polarization": "H",
+      "sideband": 1,
+      "rt_frequency_GHz": 89.0,
+      "ARTS_frequency_GHz": 89.0,
+      "sideband_weight": 1.0
+    },
+    {
+      "channel": 19,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 115.5503,
+      "ARTS_frequency_GHz": 115.5503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 19,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 121.9503,
+      "ARTS_frequency_GHz": 121.9503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 20,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 116.6503,
+      "ARTS_frequency_GHz": 116.6503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 20,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 120.85029999999999,
+      "ARTS_frequency_GHz": 120.8503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 21,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 117.35029999999999,
+      "ARTS_frequency_GHz": 117.3503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 21,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 120.1503,
+      "ARTS_frequency_GHz": 120.1503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 22,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 117.5503,
+      "ARTS_frequency_GHz": 117.5503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 22,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 119.9503,
+      "ARTS_frequency_GHz": 119.9503,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 23,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 164.75,
+      "ARTS_frequency_GHz": 165.5,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 23,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 166.25,
+      "ARTS_frequency_GHz": 165.5,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 24,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 181.31,
+      "ARTS_frequency_GHz": 181.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 24,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 185.31,
+      "ARTS_frequency_GHz": 185.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 25,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 179.91,
+      "ARTS_frequency_GHz": 179.91,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 25,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 186.71,
+      "ARTS_frequency_GHz": 186.71,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 26,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 1,
+      "rt_frequency_GHz": 176.31,
+      "ARTS_frequency_GHz": 176.31,
+      "sideband_weight": 0.5
+    },
+    {
+      "channel": 26,
+      "group": 2,
+      "polarization": "V",
+      "sideband": 2,
+      "rt_frequency_GHz": 190.31,
+      "ARTS_frequency_GHz": 190.31,
+      "sideband_weight": 0.5
+    }
+  ],
+  "preserve": [
+    "G16 saved layer IDs",
+    "P3 PSD and 8 um grid",
+    "native r normalization",
+    "native temperature and frequency interpolation",
+    "native soft-sphere fallback",
+    "60 levels, ocean surface, 8 streams production defaults"
+  ],
+  "checks": [
+    "Replay all 115 existing seg4 r values within 1e-12",
+    "Mass closure <=1e-12",
+    "Audit positive-weight out-of-LUT bins before optical evaluation",
+    "Independent optical interpolation/integration checks without RT",
+    "Use native forward layer widths; keep sideband-resolved coefficients and diagnostic optical-depth means distinct from channel TB"
+  ],
+  "stops": [
+    "Do not omit, extrapolate or approximate unsupported optical bins",
+    "If existing cache or routine cannot reproduce a required fallback, stop and report the gap",
+    "No new phase model, matching threshold, clipping or candidate replacement"
+  ],
+  "new_optics_requires_confirmation": true,
+  "may_read_more_than_5_source_files": true,
+  "may_exceed_5_minutes": true,
+  "no_RT": true,
+  "no_compile": true,
+  "no_full_scene": true,
+  "no_default_change": true,
+  "no_observation_tuning": true,
+  "outputs": "One new diagnostic directory inside Pro; no scene or brightness cache"
+}

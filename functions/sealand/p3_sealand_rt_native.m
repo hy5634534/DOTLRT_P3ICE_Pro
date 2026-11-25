@@ -18,8 +18,10 @@ else
 end
 if strcmp(C.path,'HG')
     clock=tic;
-    o=p3_low_hg_rt(orbit,t.zen,[C.frs(j) 0 0 200 .05],C.ns,C.nsa,sf,C.nz,t.atm);
-    native_seconds=toc(clock);HV=reshape(o{1},1,2);
+    % The accepted TB-only kernel retains HG with scf=0 and the original liquid PSD.
+    fn=str2func(C.low_mex);
+    HV=reshape(fn(orbit,t.zen,1,[C.frs(j) 0 0 200 .05],C.ns,C.nsa,sf,C.nz,t.atm,0),1,2);
+    native_seconds=toc(clock);
 else
     setenv('P3_SOFTMIE_CACHE_DIR',C.mie_cache_root);
     hf=1;flags=[1 0 0 1];

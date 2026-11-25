@@ -1,0 +1,28 @@
+{
+  "pid": 20575,
+  "project": "Pro_preparation",
+  "default_changed": false,
+  "state": "complete",
+  "step": "baseline_and_build_passed",
+  "environment": {
+    "workers": 8,
+    "cpus": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "user_threads": 1718,
+    "available_memory_KiB": 344707880,
+    "nproc": [
+      16384,
+      2061427
+    ]
+  },
+  "updated_unix": 1795506908.4623344,
+  "child_pid": 23595
+}

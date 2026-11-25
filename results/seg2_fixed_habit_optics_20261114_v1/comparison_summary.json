@@ -1,0 +1,873 @@
+{
+  "source_layers_sha256": "3c0108cd4ba1bbdd837cf77f86027b9b8374f58e965737462289e7d86bc6a896",
+  "scope": "ID1 divided by ID4, paired same layer and frequency; not a production replacement",
+  "unique_layers": 98,
+  "r_unique": {
+    "1": {
+      "min": 1.0248186507469619,
+      "median": 1.648670242893306,
+      "max": 2.3012466285226703
+    },
+    "4": {
+      "min": 1.374749676093863,
+      "median": 3.0171593113356794,
+      "max": 6.881992864091503
+    }
+  },
+  "ID1_r_closer_to_one_layers": 94,
+  "ID4_r_closer_to_one_layers": 4,
+  "channels": {
+    "9": {
+      "absorption_before_r_m1": {
+        "min": 0.6691946375924054,
+        "median": 1.4136949759769035,
+        "max": 6.155477371364633
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9164942135768345,
+        "median": 1.0785199734018827,
+        "max": 1.1201907739019017
+      },
+      "scattering_before_r_m1": {
+        "min": 0.2618769375821057,
+        "median": 1.279115871253786,
+        "max": 36.050943634166586
+      },
+      "scattering_after_r_m1": {
+        "min": 0.4382324502316942,
+        "median": 0.9451140398028403,
+        "max": 5.65488246625922
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.43898114984245185,
+        "median": 0.9450912792048275,
+        "max": 5.652898255425617
+      },
+      "scattering_ID1_greater_layers_sidebands": 24,
+      "layer_sideband_pairs": 52,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.46508533130790786,
+        "median": 0.8720963814175358,
+        "max": 1.0657579288072905
+      }
+    },
+    "10": {
+      "absorption_before_r_m1": {
+        "min": 0.6691946375924054,
+        "median": 1.4136949759769035,
+        "max": 6.155477371364633
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9164942135768345,
+        "median": 1.0785199734018827,
+        "max": 1.1201907739019017
+      },
+      "scattering_before_r_m1": {
+        "min": 0.2618769375821057,
+        "median": 1.279115871253786,
+        "max": 36.050943634166586
+      },
+      "scattering_after_r_m1": {
+        "min": 0.4382324502316942,
+        "median": 0.9451140398028403,
+        "max": 5.65488246625922
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.43898114984245185,
+        "median": 0.9450912792048275,
+        "max": 5.652898255425617
+      },
+      "scattering_ID1_greater_layers_sidebands": 24,
+      "layer_sideband_pairs": 52,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.46508533130790786,
+        "median": 0.8720963814175358,
+        "max": 1.0657579288072905
+      }
+    },
+    "19": {
+      "absorption_before_r_m1": {
+        "min": 1.38904003545407,
+        "median": 2.691225981050779,
+        "max": 6.173695285858601
+      },
+      "absorption_after_r_m1": {
+        "min": 0.918508790336402,
+        "median": 1.0266892142265531,
+        "max": 1.0795426785771907
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9960943875558697,
+        "median": 5.4717165871026126,
+        "max": 36.12528066760461
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7704620017666615,
+        "median": 2.0692026226715585,
+        "max": 5.676053557684465
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7716106368220196,
+        "median": 2.0682691878450603,
+        "max": 5.672314752709719
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8693165832726064,
+        "median": 1.2867878563292638,
+        "max": 2.260654849429252
+      }
+    },
+    "20": {
+      "absorption_before_r_m1": {
+        "min": 1.389044195193821,
+        "median": 2.691318092323651,
+        "max": 6.173100513876447
+      },
+      "absorption_after_r_m1": {
+        "min": 0.918624763669365,
+        "median": 1.0266827424627083,
+        "max": 1.079488153747609
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9960973700931653,
+        "median": 5.471897823871734,
+        "max": 36.12295134913615
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7704643087083367,
+        "median": 2.0692558348941343,
+        "max": 5.675687344136554
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7716404337298239,
+        "median": 2.0683117198696905,
+        "max": 5.67200315410984
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8693753646378514,
+        "median": 1.2867982073918014,
+        "max": 2.2604748165316453
+      }
+    },
+    "21": {
+      "absorption_before_r_m1": {
+        "min": 1.3890469218588495,
+        "median": 2.6913716822523543,
+        "max": 6.172710781279049
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9186962694225778,
+        "median": 1.0266768081541864,
+        "max": 1.0794524171729636
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9960991482341605,
+        "median": 5.471998603965474,
+        "max": 36.12138359350526
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7704656840700371,
+        "median": 2.0692843671955607,
+        "max": 5.675440862988355
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7716582032085281,
+        "median": 2.068334206862187,
+        "max": 5.671793435924898
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8694104179961922,
+        "median": 1.2868033119782352,
+        "max": 2.2603536621606803
+      }
+    },
+    "22": {
+      "absorption_before_r_m1": {
+        "min": 1.3890477126522252,
+        "median": 2.691386285300367,
+        "max": 6.172597770032194
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9187163830088233,
+        "median": 1.0266748530196133,
+        "max": 1.079442053346288
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9960996403474909,
+        "median": 5.472025398287425,
+        "max": 36.12092266729997
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7704660647112961,
+        "median": 2.0692917819083183,
+        "max": 5.675368396596802
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7716631217048796,
+        "median": 2.068339997057323,
+        "max": 5.671731778627491
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8694201204337733,
+        "median": 1.2868045636754024,
+        "max": 2.260318044967044
+      }
+    },
+    "23": {
+      "absorption_before_r_m1": {
+        "min": 1.3894012276511252,
+        "median": 2.7046594005672295,
+        "max": 6.205443781355172
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9238708162750696,
+        "median": 1.031735096365176,
+        "max": 1.0822370892606812
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9964233760902541,
+        "median": 5.489436097015394,
+        "max": 36.25963523520386
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7707164687809593,
+        "median": 2.0758121963560936,
+        "max": 5.697176708984208
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7731413937844293,
+        "median": 2.0739910752181636,
+        "max": 5.690290347317332
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8721083256180773,
+        "median": 1.288705514475837,
+        "max": 2.2710981750916854
+      }
+    },
+    "24": {
+      "absorption_before_r_m1": {
+        "min": 1.3895727071371058,
+        "median": 2.7106607467027857,
+        "max": 6.223343975777158
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9260427396657025,
+        "median": 1.0340603790760832,
+        "max": 1.0837988239848062
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9967535816557035,
+        "median": 5.497288096070561,
+        "max": 36.339822661462385
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7709718771480066,
+        "median": 2.078792136855923,
+        "max": 5.709783625165759
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7739651239967882,
+        "median": 2.076563617921354,
+        "max": 5.701023799408813
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8734608920711024,
+        "median": 1.2897880464534517,
+        "max": 2.277360719670145
+      }
+    },
+    "25": {
+      "absorption_before_r_m1": {
+        "min": 1.3895558607054321,
+        "median": 2.7105023312916163,
+        "max": 6.224557749077737
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9258394254162985,
+        "median": 1.0340258127084154,
+        "max": 1.0838908548421482
+      },
+      "scattering_before_r_m1": {
+        "min": 0.9967276729922157,
+        "median": 5.49698874778172,
+        "max": 36.344614148365416
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7709518372391553,
+        "median": 2.0787048411748,
+        "max": 5.71053693473394
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7738912829677266,
+        "median": 2.076494546011607,
+        "max": 5.701665418262493
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8733371731295158,
+        "median": 1.289772030591728,
+        "max": 2.277735617780707
+      }
+    },
+    "26": {
+      "absorption_before_r_m1": {
+        "min": 1.38950988772154,
+        "median": 2.7100210031381433,
+        "max": 6.227519625748404
+      },
+      "absorption_after_r_m1": {
+        "min": 0.9252855331274088,
+        "median": 1.0337694291971258,
+        "max": 1.084115204828827
+      },
+      "scattering_before_r_m1": {
+        "min": 0.996652648267163,
+        "median": 5.496029323581825,
+        "max": 36.35577922255499
+      },
+      "scattering_after_r_m1": {
+        "min": 0.7708938068952761,
+        "median": 2.0784114769207878,
+        "max": 5.712292292329089
+      },
+      "transport_scattering_after_r_m1": {
+        "min": 0.7736777382725513,
+        "median": 2.0762584933501205,
+        "max": 5.703160636774774
+      },
+      "scattering_ID1_greater_layers_sidebands": 86,
+      "layer_sideband_pairs": 92,
+      "unweighted_layer_sum_transport_ratio": {
+        "min": 0.8729793098953809,
+        "median": 1.28970809693619,
+        "max": 2.278609716931227
+      }
+    }
+  },
+  "maximum_r_source_points": [
+    {
+      "group": 1,
+      "fov": 93,
+      "line": 33,
+      "level": 23,
+      "channel": 9,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.0248186507469619,
+          "N_seg2_m3": 0.0006632290740902434,
+          "effective_N_after_r_m3": 0.00067968952484532,
+          "P3_mass_kgm3": 9.68759246331588e-14,
+          "absorption_after_r_m1": 3.6681660159260474e-16,
+          "scattering_after_r_m1": 1.92880606496786e-17,
+          "g": 0.0007123596360980955
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.0006632290740902434,
+          "effective_N_after_r_m3": 0.00456433775514707,
+          "P3_mass_kgm3": 9.68759246331588e-14,
+          "absorption_after_r_m1": 4.001791351287828e-16,
+          "scattering_after_r_m1": 3.592861826215658e-18,
+          "g": 0.00038524293591846203
+        }
+      }
+    },
+    {
+      "group": 1,
+      "fov": 93,
+      "line": 33,
+      "level": 23,
+      "channel": 10,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.0248186507469619,
+          "N_seg2_m3": 0.0006632290740902434,
+          "effective_N_after_r_m3": 0.00067968952484532,
+          "P3_mass_kgm3": 9.68759246331588e-14,
+          "absorption_after_r_m1": 3.6681660159260474e-16,
+          "scattering_after_r_m1": 1.92880606496786e-17,
+          "g": 0.0007123596360980955
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.0006632290740902434,
+          "effective_N_after_r_m3": 0.00456433775514707,
+          "P3_mass_kgm3": 9.68759246331588e-14,
+          "absorption_after_r_m1": 4.001791351287828e-16,
+          "scattering_after_r_m1": 3.592861826215658e-18,
+          "g": 0.00038524293591846203
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 19,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 7.519485364583713e-15,
+          "scattering_after_r_m1": 5.338534981303903e-16,
+          "g": 0.0011996536225002694
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.184208328260643e-15,
+          "scattering_after_r_m1": 9.928405737727216e-17,
+          "g": 0.0006493527318804873
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 19,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.383918256226015e-15,
+          "scattering_after_r_m1": 6.624975799330087e-16,
+          "g": 0.0013355074010100874
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 9.119458312399154e-15,
+          "scattering_after_r_m1": 1.2315382201011397e-16,
+          "g": 0.0007230149701307953
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 20,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 7.668059767834734e-15,
+          "scattering_after_r_m1": 5.559641996902127e-16,
+          "g": 0.001227477715711758
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.344954419284451e-15,
+          "scattering_after_r_m1": 1.033866731735439e-16,
+          "g": 0.0006644341652214026
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 20,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.235343852974992e-15,
+          "scattering_after_r_m1": 6.403868783731862e-16,
+          "g": 0.0013160419239114842
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.95871222137535e-15,
+          "scattering_after_r_m1": 1.1905120621384334e-16,
+          "g": 0.0007124564865804828
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 21,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 7.76260711535811e-15,
+          "scattering_after_r_m1": 5.700346461373759e-16,
+          "g": 0.0012440601229922253
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.447247386299602e-15,
+          "scattering_after_r_m1": 1.0599742868025936e-16,
+          "g": 0.000673423581192095
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 21,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.140796505451616e-15,
+          "scattering_after_r_m1": 6.263164319260231e-16,
+          "g": 0.0013029392289175734
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.856419254360199e-15,
+          "scattering_after_r_m1": 1.1644045070712675e-16,
+          "g": 0.0007053500575929156
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 22,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 7.789620643221932e-15,
+          "scattering_after_r_m1": 5.740547736937082e-16,
+          "g": 0.0012486486490292782
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.47647394830393e-15,
+          "scattering_after_r_m1": 1.0674335882503584e-16,
+          "g": 0.0006759112170211637
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 22,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.113782977587794e-15,
+          "scattering_after_r_m1": 6.222963043696907e-16,
+          "g": 0.0012990867732357123
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 8.82719269235587e-15,
+          "scattering_after_r_m1": 1.156945205623514e-16,
+          "g": 0.0007032607391082525
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 23,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.5572127903285576e-14,
+          "scattering_after_r_m1": 2.2540478937724744e-15,
+          "g": 0.0024546586962138142
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.6851645485722125e-14,
+          "scattering_after_r_m1": 4.1747182178749035e-16,
+          "g": 0.001330814071378994
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 23,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.5572127903285576e-14,
+          "scattering_after_r_m1": 2.2540478937724744e-15,
+          "g": 0.0024546586962138142
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.6851645485722125e-14,
+          "scattering_after_r_m1": 4.1747182178749035e-16,
+          "g": 0.001330814071378994
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 24,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.879627921769561e-14,
+          "scattering_after_r_m1": 3.2866678862793508e-15,
+          "g": 0.002991597492640647
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 2.0294205248807513e-14,
+          "scattering_after_r_m1": 6.076447201901275e-16,
+          "g": 0.0016229709523687228
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 24,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.9652749290646994e-14,
+          "scattering_after_r_m1": 3.5849558452107234e-15,
+          "g": 0.0031184365883232855
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 2.12063881095486e-14,
+          "scattering_after_r_m1": 6.625146774686119e-16,
+          "g": 0.0016920733737574947
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 25,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.8496514692162626e-14,
+          "scattering_after_r_m1": 3.182267100653372e-15,
+          "g": 0.0029415863366648747
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.9974941247548133e-14,
+          "scattering_after_r_m1": 5.884402351426546e-16,
+          "g": 0.0015957403520988436
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 25,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.995251381617998e-14,
+          "scattering_after_r_m1": 3.689356630836704e-15,
+          "g": 0.003157984881799398
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 2.1525652110807976e-14,
+          "scattering_after_r_m1": 6.817191625160803e-16,
+          "g": 0.001713631099286996
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 26,
+      "sideband": 1,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.7725691626506376e-14,
+          "scattering_after_r_m1": 2.9138079376151345e-15,
+          "g": 0.002796530690950807
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 1.9153976672881158e-14,
+          "scattering_after_r_m1": 5.390572735920187e-16,
+          "g": 0.0015168090001418258
+        }
+      }
+    },
+    {
+      "group": 2,
+      "fov": 428,
+      "line": 14,
+      "level": 20,
+      "channel": 26,
+      "sideband": 2,
+      "by_habit": {
+        "1": {
+          "r": 1.024818650746962,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.006562019268012492,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 2.0723336881836226e-14,
+          "scattering_after_r_m1": 3.957815793874945e-15,
+          "g": 0.0032501001333708206
+        },
+        "4": {
+          "r": 6.881992864091503,
+          "N_seg2_m3": 0.006403102893599386,
+          "effective_N_after_r_m3": 0.04406610842179463,
+          "P3_mass_kgm3": 9.352824500186072e-13,
+          "absorption_after_r_m1": 2.234661668547495e-14,
+          "scattering_after_r_m1": 7.311021240667138e-16,
+          "g": 0.001763864525917001
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Ratios alone do not establish optical importance; absolute coefficients retained.",
+    "Column coefficient sums lack vertical thickness weighting and are not optical depths.",
+    "Changing the fixed habit also changes unit-particle optics; r cannot be isolated by this contrast alone.",
+    "No TB, h, or cold-tail acceptance tests; no recommendation to replace ID4 based on r alone."
+  ]
+}

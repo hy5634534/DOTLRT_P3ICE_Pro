@@ -1,0 +1,271 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "scene": "20240113_1844_1150to1250",
+  "pid": 66407,
+  "max_workers": 32,
+  "joint_test": true,
+  "default_changed": false,
+  "products": {
+    "joint": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment_CloudGamma.mat"
+  },
+  "published": {
+    "joint": {
+      "file": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment_CloudGamma.mat",
+      "sha256": "7e8fdf46b9f7d205df01342cb56f33d218a1e897626db22660c0ba68767a71f6"
+    }
+  },
+  "source_sha256": {
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_assets.m": "75ddb71c262a5c72fcf2529edf869a25a60f3b2ebb761f7370bb7deb8dd0c910",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_attach.m": "6e67e8dfd66fbe280d498897c4ddd82b7807ba8662ef222187da0cb5ffef38da",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_cached_brightness.m": "6f12e26cf313d55a58b1bd6d7aeb6e85cd12bdbc25432ce7dca63c3e5e9e6951",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_native.m": "01e16838f690b0f50cb7b67ee2ba979aaccc954cd7459161af09e7e0f27ffe52",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_runtime_20261106.m": "629fea5d0317f80d05ee18ed5ea09cc2b777454ae9f429c6e6d151ae9007db54",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_runtime_joint_20261106.m": "1e9ed668c30c31d38da52e803c755d7ddea105e67e5b4820fef79dc55916b754",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/run_liquid_psd_scene.m": "7fc9fb67ec2cd92e3f29b13fe3474404ca61451d35c49b37a0570a32b1981df1",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/private/liquid_psd_input.m": "94bf1593ac63750ae28f548229b0aeee7c38f46ad8827dff210d9ab3b12b570e",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/private/liquid_psd_parameters.m": "9b16c682e8758e421d938da418bc19dc0d5186d28d6d258a87c7386c49eef536",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m": "4ae98b6d2a0f44c3946c7b34c2e150d7620e1b766a4c657a08f4067ed474f4b5",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/mex/mex_matlab_mrt_P3ICE_TBONLY_DD8_H34_LIQPSD_JOINT_V1.mexa64": "176868ee384c4661f6f812442e759e51bc0bf447bbbde1af61cc219c2ba73ccd",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/run_liquid_joint_full_scene.py": "d4fe87a332926a816be8228915b6cf9bcad0a6d45c8c27fe3f8f6bb363cc00a5",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/run_liquid_full_scene.py": "449131682500ccdb998e6f35106530c8733d0fc886d1c28a7f80891010fe582c",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/compare_liquid_scene.py": "6e0a52ecc80c0082e6251f884f16b4894625a392596cbca5851f38ecb694e3d0",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/compare_tb_h.py": "47dedc7d4af86546ec145c1bc2012c9cda93a0fdbbf144ecfa2dd56a239b38c1"
+  },
+  "reference_sha256": {
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_w32_v1/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_LiquidControl_F1065.mat": "950841c8a67583fcc13fa045c15d1d7fd8325c91c081efa5704f07538ab6efb9",
+    "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_RainTwoMoment.mat": "4189112d7176331162d7afcff1d4a920af22b217609a76da55f15b61c8a860df",
+    "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_CloudGamma.mat": "c0d3e1315015086ba3c06d708e7b419155c489ade00b2548e0d67808a3c5cb1d",
+    "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16.mat": "8b3d4484d416c89a0d474e5c2963ca5fdd028bde8f241c44fc9de4dd5e76a345",
+    "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/TA_obs_20240113_1844_1150to1250.mat": "ee1175435c71890da18d7ba7145743b67e695246c801069177e13d9d4387c54d"
+  },
+  "control": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_w32_v1/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_LiquidControl_F1065.mat",
+  "control_basis": "Completed same-input10.65GHz control; CH3:26 use original G16, CH1:2 recomputed; not the historical10.0GHz product",
+  "authorization": "User explicitly approved joint32-worker full scene and subsequent candidate compilation/regression",
+  "updated_utc": "2026-11-06T07:13:25.612015+00:00",
+  "matlab_pid": null,
+  "last_exit_code": 0,
+  "metrics": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_joint_full_20261106_w32_v1/metrics.json",
+  "summary": {
+    "Control": {
+      "mean_h_26": 0.6471572778957733,
+      "mean_h_high": 0.4898854813524113,
+      "mean_h_low": 0.7454521507353744,
+      "channels_improved": 0,
+      "channels_worsened": 0,
+      "high_mean_improved": false,
+      "high_all_no_worse": true,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 0.49867495795834316,
+          "control_error_K": 0.49867495795834316
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 3.291402405305007,
+          "control_error_K": 3.291402405305007
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 1.746638923665671,
+          "control_error_K": 1.746638923665671
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 1.0323806868946406,
+          "control_error_K": 1.0323806868946406
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 4.068113570876562,
+          "control_error_K": 4.068113570876562
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 2.213941008404845,
+          "control_error_K": 2.213941008404845
+        }
+      ],
+      "cold_pass_count": 6,
+      "high_mean_and_cold_pass": false
+    },
+    "RainTwoMoment": {
+      "mean_h_26": 0.6662643252818334,
+      "mean_h_high": 0.49061959200165717,
+      "mean_h_low": 0.7760422835819436,
+      "channels_improved": 14,
+      "channels_worsened": 12,
+      "high_mean_improved": false,
+      "high_all_no_worse": false,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": false,
+          "candidate_error_K": 0.7064527962601233,
+          "control_error_K": 0.49867495795834316
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 2.885115901359427,
+          "control_error_K": 3.291402405305007
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 1.5274629101302253,
+          "control_error_K": 1.746638923665671
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 0.9738961046134591,
+          "control_error_K": 1.0323806868946406
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 4.055808553182743,
+          "control_error_K": 4.068113570876562
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": false,
+          "candidate_error_K": 2.2296359112240225,
+          "control_error_K": 2.213941008404845
+        }
+      ],
+      "cold_pass_count": 4,
+      "high_mean_and_cold_pass": false
+    },
+    "CloudGamma": {
+      "mean_h_26": 0.6457726346969384,
+      "mean_h_high": 0.4859073643449869,
+      "mean_h_low": 0.7456884286669079,
+      "channels_improved": 9,
+      "channels_worsened": 17,
+      "high_mean_improved": true,
+      "high_all_no_worse": false,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": false,
+          "candidate_error_K": 0.5003541149033595,
+          "control_error_K": 0.49867495795834316
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": false,
+          "candidate_error_K": 3.297725797917991,
+          "control_error_K": 3.291402405305007
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": false,
+          "candidate_error_K": 1.7523889635297394,
+          "control_error_K": 1.746638923665671
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": false,
+          "candidate_error_K": 1.0755141699492015,
+          "control_error_K": 1.0323806868946406
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 4.067902479413419,
+          "control_error_K": 4.068113570876562
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": false,
+          "candidate_error_K": 2.2288165058456855,
+          "control_error_K": 2.213941008404845
+        }
+      ],
+      "cold_pass_count": 1,
+      "high_mean_and_cold_pass": false
+    },
+    "RainTwoMoment_CloudGamma": {
+      "mean_h_26": 0.6657513531156256,
+      "mean_h_high": 0.4891176669506452,
+      "mean_h_low": 0.7761474069687382,
+      "channels_improved": 12,
+      "channels_worsened": 14,
+      "high_mean_improved": true,
+      "high_all_no_worse": false,
+      "cold_gates": [
+        {
+          "channel": 9,
+          "metric": "q01_K",
+          "passed": false,
+          "candidate_error_K": 0.7084713277651247,
+          "control_error_K": 0.49867495795834316
+        },
+        {
+          "channel": 9,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 2.891183811345485,
+          "control_error_K": 3.291402405305007
+        },
+        {
+          "channel": 23,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 1.533145019256125,
+          "control_error_K": 1.746638923665671
+        },
+        {
+          "channel": 23,
+          "metric": "mean_below240_K",
+          "passed": true,
+          "candidate_error_K": 0.9918381182646954,
+          "control_error_K": 1.0323806868946406
+        },
+        {
+          "channel": 26,
+          "metric": "q01_K",
+          "passed": true,
+          "candidate_error_K": 4.055567792421584,
+          "control_error_K": 4.068113570876562
+        },
+        {
+          "channel": 26,
+          "metric": "mean_below240_K",
+          "passed": false,
+          "candidate_error_K": 2.237207013373393,
+          "control_error_K": 2.213941008404845
+        }
+      ],
+      "cold_pass_count": 4,
+      "high_mean_and_cold_pass": false
+    }
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "20240102_1833_1200to1400",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240102_1833_1200to1400/DOTLRT_TB_20240102_1833_1200to1400_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240102_1833_1200to1400/wrfout_d01_3km_P3_2024-01-02_18:30:00"
+  },
+  {
+    "scene": "20240104_1827_1300to1400",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240104_1827_1300to1400/DOTLRT_TB_20240104_1827_1300to1400_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240104_1827_1300to1400/wrfout_d01_3km_P3_2024-01-04_18:30:00"
+  },
+  {
+    "scene": "20240104_1827_1500to1600",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240104_1827_1500to1600/DOTLRT_TB_20240104_1827_1500to1600_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240104_1827_1500to1600/wrfout_d01_3km_P3_2024-01-04_18:30:00"
+  },
+  {
+    "scene": "20240104_2046_10to160",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240104_2046_10to160/DOTLRT_TB_20240104_2046_10to160_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240104_2046_10to160/wrfout_d01_3km_P3_2024-01-04_21:00:00"
+  },
+  {
+    "scene": "20240104_2218_150to350",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240104_2218_150to350/DOTLRT_TB_20240104_2218_150to350_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240104_2218_150to350/wrfout_d01_3km_P3_2024-01-04_22:30:00"
+  },
+  {
+    "scene": "20240106_2212_380to480",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240106_2212_380to480/DOTLRT_TB_20240106_2212_380to480_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240106_2212_380to480/wrfout_d01_3km_P3_2024-01-06_22:00:00"
+  },
+  {
+    "scene": "20240107_2209_1150to1350",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240107_2209_1150to1350/DOTLRT_TB_20240107_2209_1150to1350_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240107_2209_1150to1350/wrfout_d01_3km_P3_2024-01-07_22:00:00"
+  },
+  {
+    "scene": "20240108_2033_180to280",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240108_2033_180to280/DOTLRT_TB_20240108_2033_180to280_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240108_2033_180to280/wrfout_d01_3km_P3_2024-01-08_20:30:00"
+  },
+  {
+    "scene": "20240108_2120_1100to1250",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240108_2120_1100to1250/DOTLRT_TB_20240108_2120_1100to1250_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240108_2120_1100to1250/wrfout_d01_3km_P3_2024-01-08_21:30:00"
+  },
+  {
+    "scene": "20240110_2027_300to500",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240110_2027_300to500/DOTLRT_TB_20240110_2027_300to500_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240110_2027_300to500/wrfout_d01_3km_P3_2024-01-10_20:30:00"
+  },
+  {
+    "scene": "20240111_1937_300to500",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240111_1937_300to500/DOTLRT_TB_20240111_1937_300to500_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240111_1937_300to500/wrfout_d01_3km_P3_2024-01-11_19:30:00"
+  },
+  {
+    "scene": "20240111_2023_1300to1400",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240111_2023_1300to1400/DOTLRT_TB_20240111_2023_1300to1400_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240111_2023_1300to1400/wrfout_d01_3km_P3_2024-01-11_20:30:00"
+  },
+  {
+    "scene": "20240112_1934_1100to1300",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240112_1934_1100to1300/DOTLRT_TB_20240112_1934_1100to1300_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240112_1934_1100to1300/wrfout_d01_3km_P3_2024-01-12_19:30:00"
+  },
+  {
+    "scene": "20240113_1844_1150to1250",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240113_1844_1150to1250/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240113_1844_1150to1250/wrfout_d01_3km_P3_2024-01-13_18:30:00"
+  },
+  {
+    "scene": "20240113_2103_300to400",
+    "product": "/home/heym/project/FY3G/data/snow_sea/20240113_2103_300to400/DOTLRT_TB_20240113_2103_300to400_MPH_G16.mat",
+    "wrf": "/home/heym/ERA5_snow_sea/20240113_2103_300to400/wrfout_d01_3km_P3_2024-01-13_21:00:00"
+  }
+]

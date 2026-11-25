@@ -1,0 +1,32 @@
+{
+  "phases": {
+    "startup": {
+      "rss_KiB": 1211892,
+      "pss_KiB": 1020723,
+      "cpu_seconds": 77.99000000000001,
+      "write_bytes": 929792,
+      "max_workers": 0
+    }
+  },
+  "wall_seconds": 84.23228549957275,
+  "exit_code": 0,
+  "environment": {
+    "workers": 8,
+    "cpus": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "user_threads": 1567,
+    "available_memory_KiB": 351389044,
+    "nproc": [
+      16384,
+      2061427
+    ]
+  }
+}

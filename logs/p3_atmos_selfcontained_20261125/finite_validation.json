@@ -1,0 +1,1 @@
+{"passed":true,"RT_calls":0,"report":{"max_legacy_convolution_difference":0,"groups":{"imag":{"shape":[492,200,59],"valid_columns":83990,"rime_excess_points":4,"rime_excess_max_kg_perkgdry":1.2342341302572821E-12},"sound":{"shape":[492,200,59],"valid_columns":85833,"rime_excess_points":3,"rime_excess_max_kg_perkgdry":1.5285144440777549E-38}}}}

@@ -1,0 +1,239 @@
+{
+  "passed": true,
+  "scenes": 15,
+  "RT_calls": 0,
+  "WRF_opens": 0,
+  "original_fields_bitwise_equal": true,
+  "source_sha256": {
+    "DOTLRT_FY3G_MWRI_Main_SeaLand.m": "981132bb02b410bdd31537fe4820b1acaf25a24517974d941b37e07479705e72",
+    "Plot_Completed_SeaLand.py": "0af184961eac4ef7f1c795090c3e0e9ea510b6603c9d9e0f22fb20997d303f74",
+    "functions/sealand/p3_atmos_enrich.m": "436039d1e247b726f001499adac57210dd954a7a024a369642a975dadc388552"
+  },
+  "results": [
+    {
+      "scene": "20240102_1833_1200to1400",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240104_1827_1300to1400",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240104_1827_1500to1600",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240104_2046_10to160",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240104_2218_150to350",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240106_2212_380to480",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240107_2209_1150to1350",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240108_2033_180to280",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240108_2120_1100to1250",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240110_2027_300to500",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240111_1937_300to500",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240111_2023_1300to1400",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240112_1934_1100to1300",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240113_1844_1150to1250",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    },
+    {
+      "scene": "20240113_2103_300to400",
+      "original_fields_bitwise_equal": true,
+      "WRF_matches_frozen_RT_input": true,
+      "stored_only_integral_relative_errors": {
+        "imag_QICE": 0.0,
+        "imag_QNICE": 0.0,
+        "imag_QIR": 0.0,
+        "imag_QIB": 0.0,
+        "sound_QICE": 0.0,
+        "sound_QNICE": 0.0,
+        "sound_QIR": 0.0,
+        "sound_QIB": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "pid": 53460,
+  "RT_calls": 0,
+  "started_utc": "2026-11-25T01:50:17.366899+00:00",
+  "child_pid": 53795,
+  "command": [
+    "/home/public/anaconda3/bin/python3",
+    "/home/heym/rt_runtime_launcher.py",
+    "--workers",
+    "1",
+    "--",
+    "/home/public/MATLAB/R2022b/bin/matlab",
+    "-singleCompThread",
+    "-batch",
+    "run('/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/p3_atmos_selfcontained_20261125/Rebuild_P3_Atmos.m');"
+  ],
+  "finished_scenes": 15,
+  "heartbeat_utc": "2026-11-25T01:59:35.756007+00:00",
+  "exit_code": 0,
+  "TB_SHA256_unchanged": true,
+  "backups_SHA256_verified": true,
+  "finished_utc": "2026-11-25T01:59:49.081782+00:00",
+  "independent_validation_passed": true,
+  "all_stage_verification_passed": true,
+  "RT_remains_stopped": true
+}

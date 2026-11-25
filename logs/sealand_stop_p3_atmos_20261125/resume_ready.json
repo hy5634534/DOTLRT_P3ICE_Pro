@@ -1,0 +1,11 @@
+{
+  "status": "stopped_by_user",
+  "next_scene": "20240114_2059_1400to1580",
+  "resume_from_channel": 1,
+  "completed_count": 15,
+  "main_mode": "continue",
+  "reuse_complete_result": true,
+  "all_target_processes_exited": true,
+  "completed_products_stat_unchanged": true,
+  "checked_utc": "2026-11-25T01:42:41.190198+00:00"
+}

@@ -1,0 +1,41 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
+[selection] fast8: initial 8 um, refine 2 um; trial=1
+20240102_1833_1200to1400
+1200to1400
+场景 20240102_1833_1200to1400 | 线 1201:1400 (n=200) | 通道 [1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26] | 并行=1 (workers=32)
+网格: S1/S2 均为 492 fov x 200 线
+[通用场景] 输入维度/扫描时间检查通过，WRF=2024-01-02_18:30:00，S1/S2观测相对WRF 37.64..43.27 分钟
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=6c9ad939084539bb20d25235f5cf5b79 | v2 冻结 md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch2: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch3: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch4: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch5: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch6: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch7: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch8: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch9: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch10: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch11: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch12: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch13: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch14: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch15: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch16: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch17: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch18: 492 fov x 200 线 = 98400 像元 x 1 边带
+ch19: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch20: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch21: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch22: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch23: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch24: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch25: 492 fov x 200 线 = 98400 像元 x 2 边带
+ch26: 492 fov x 200 线 = 98400 像元 x 2 边带
+[identity] inputs=883856514e85debea8d5e772e1887393 run=4ff17d19456aec84afd305dac6a12570 mode=overwrite physics=MPH
+S1 组 helper 大气 98400 像元 (域外 14410, NaN 14410, 有效 83987)
+{无法执行赋值，因为左侧的大小为 98400×11800，右侧的大小为 98400×59。
+
+出错 DOTLRT_FY3G_MWRI_Main_SeaLand (第 505 行)
+            P3atm.RWC_imag(i1v,:)=squeeze(A1.ap{8});   P3atm.CWC_imag(i1v,:)=squeeze(A1.ap{6});   P3atm.PICE_imag(i1v,:)=squeeze(A1.ap{7});
+} 

@@ -31,8 +31,8 @@ pdir=fileparts(mfilename('fullpath'));
 addpath(pdir, fullfile(pdir,'mex'), fullfile(pdir,'functions'), fullfile(pdir,'functions','vendor'), '-begin');
 addpath(fullfile(pdir,'functions','sealand'),'-begin');
 %% 用户配置：修改本节后直接点击“运行”，无需 cfg 或其他启动入口。
-% 默认：全26通道、ARTS34、fast8、8流＋8 µm，直接运行。
-% 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分8 µm。
+% 默认：全26通道、ARTS34、fast8、8流＋16 µm，直接运行。
+% 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分16 µm。
 dataset = 'snow_sea';
 run_mode = 'batch';                        % 'single'=单场景; 'batch'=批量(场景目录扫描)
 single_scene = '20240104_2046_10to160';
@@ -46,7 +46,7 @@ flag_save = 1;                              % 1=保存 .mat 结果 (results/, �
 flag_imaging = 0;                           % 1=每通道三面板(观测/模拟/O-B)出图
 flag_beam_convolve = 1;                     % 1=波束卷积
 MWRI_frequency_channel = 1:26;              % Default: all 26 channels, spherical HG below 89 GHz and P3 above.
-mode = 'overwrite';                          % 'continue'=已有完整结果时校验复用; 'overwrite'=重算（无断点续传）
+mode = 'continue';                          % 'continue'=已有完整结果时校验复用; 'overwrite'=重算（无断点续传）
 num_workers = 32;                           % 32-worker 正式并行（启动环境约束见 ../AGENTS.md §7）
 % 其他运行选项（一般保持默认）
 wrf_txt_dir = '';                          % 可选配对NCL温湿度TXT；缺省从WRF计算
@@ -61,10 +61,10 @@ physics_mode='MPH';
 habit_family='G16'; % 候选集合模式：G9 / G16 / G27 / G34；默认G16。
 habit_count=34; % 底层LUT/MEX容量保持34；日常只改habit_family。9仅供旧内核回归。
 selection_profile='fast8'; % 'fast8'=8/2 µm初选/复查；'validated'=2/0.5 µm。
-mex_function='mex_matlab_mrt_P3ICE_MPH_FAST_CACHE_V1'; % 旧参考/共享Mie表身份；34种实际RT由rt_policy选择H34内核
+mex_function='mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1'; % 当前已接受16 µm内核；不传液态PSD扩展，保留SeaLand原指数谱
 high_reference_online=false; % Validation/reference option: exact bhmie at approved 4 um.
 use_tb_cache=true;
-rt_profile='tb_only_dd8';            % 默认8 µm亮温专用方案；reference=原4 µm方案。
+rt_profile='tb_only_dd16';           % 已接受16 µm光学积分；保留原SeaLand PSD与海陆地表规则。
 rt_num_streams=8;                     % 8=现有角度精度；6/4=近似试算，先查看亮温差。
 run_label='sealand_v1';
 telsem_root=fullfile(pdir,'data','telsem2_v1');
@@ -102,7 +102,8 @@ end
 assert(ismember(habit_family,{'G9','G16','G27','G34','all'}), ...
     'P3:HabitFamily','habit_family must be G9, G16, G27 or G34');
 if strcmp(habit_family,'G34'),habit_family='all';end
-% Direct execution needs the same pool limits/idle timeout as automated runs.
+% Direct execution applies normal priority, idle physical cores and single threads.
+rt_resource_defaults(pdir,1+logical(flag_parallel)*(num_workers-1));
 resource_config=p3_resource_policy(struct('num_workers',num_workers));
 num_workers=resource_config.num_workers;
 clear resource_config;
@@ -111,8 +112,9 @@ selection_dd=selection_policy.selection_dd_um*1e-6;
 refinement_dd=selection_policy.refinement_dd_um*1e-6;
 fprintf('[selection] %s: initial %.3g um, refine %.3g um; trial=%d\n', ...
     selection_profile,selection_policy.selection_dd_um,selection_policy.refinement_dd_um,selection_policy.trial);
-p3_assert_speed123_assets(pdir);
-rt_policy=p3_rt_optimization_policy(pdir,rt_profile,habit_count);
+assert(strcmp(rt_profile,'tb_only_dd16')&&habit_count==34&&strcmp(physics_mode,'MPH')&&~high_reference_online, ...
+    'SeaLand:AcceptedDefault','SeaLand production requires the accepted16 H34 MPH path');
+rt_policy=p3_default16_policy(pdir);mex_function=rt_policy.kernel;
 if habit_count==9,rt_policy.reference_kernel=mex_function;end
 optical_dd_um=rt_policy.optical_dd_um;
 assert(ismember(rt_num_streams,[4 6 8]),'P3:RTStreams','Supported RT streams are 4,6,8');
@@ -130,9 +132,8 @@ validateattributes(high_reference_online,{'numeric','logical'},{'scalar','finite
 assert(ismember(high_reference_online,[0 1]));
 validateattributes(use_tb_cache,{'numeric','logical'},{'scalar','finite'});
 assert(ismember(use_tb_cache,[0 1]));
-p3_assert_all_channel_assets(pdir,high_reference_online);
 speed_policy=p3_speed123_policy();
-low_mex='mex_matlab_mrt_spherical_HG_reference';
+low_mex=rt_policy.kernel;
 low_hash=p3_file_md5(fullfile(pdir,'mex',[low_mex '.mexa64']));
 online_mex=rt_policy.online_kernel;
 CH=p3_all_channel_routes(MWRI_frequency_channel); % 在读取大文件/启动进程池前拒绝未支持通道
@@ -154,6 +155,17 @@ end
 for idx = 1:length(scene_list)
     tic;
     date = scene_list{idx};
+    if flag_save==1&&isempty(fov_subset)&&isempty(line_subset)&&isempty(experiment_output_dir)&&~capture_rt_fixture&&isequal(MWRI_frequency_channel,1:26)
+        if strcmp(habit_family,'all'),saved_family='G34';else,saved_family=habit_family;end
+        saved_file=fullfile(folderPath,date,sprintf('DOTLRT_TB_%s_%s_%s.mat',date,physics_mode,saved_family));
+        if isfile(saved_file)
+            saved=load(saved_file,'meta_out');
+            assert(p3_tb_product('reuse',saved_file,saved.meta_out.run_identity),'SeaLand:SavedProduct','Invalid completed scene');
+            fprintf('EXISTING_RESULT_PRESERVED scene=%s optical_dd_um=%g new_RT=0 file=%s\n', ...
+                date,saved.meta_out.run_config.optical_dd_um,saved_file);
+            clear saved;continue;
+        end
+    end
     scene_options=struct('scene_root',scene_root,'scene_input_mode',scene_input_mode, ...
         'wrf_filename',wrf_filename,'wrf_root',wrf_root,'mwri_filename',mwri_filename,'wrf_txt_dir',wrf_txt_dir, ...
         'salinity_file',salinity_file,'sea_salinity',sea_salinity);
@@ -350,7 +362,7 @@ for idx = 1:length(scene_list)
         fullfile(pdir,'data','fastem_5.mat'),fullfile(pdir,'mex',[mex_function '.mexa64']), ...
         fullfile(pdir,'mex','mex_matlab_fastem6.mexa64'),fullfile(pdir,'mex','mex_matlab_mrt_P3ICE_L3.mexa64'), ...
         fullfile(pdir,'data','habit_lut_allfreq_v1.mat'), ...
-        fullfile(pdir,'mex',[low_mex '.mexa64']),fullfile(pdir,'mex',[online_mex '.mexa64']), ...
+        fullfile(pdir,'mex',[low_mex '.mexa64']), ...
         fullfile(pdir,'data','region_baseline_v1.manifest'),mfilename('fullpath')};
     assets{end}=[assets{end} '.m'];
     assets=[assets catalog_assets];
@@ -408,6 +420,9 @@ for idx = 1:length(scene_list)
         'surface',surface_identity,'allow_telsem_angle_extrapolation',logical(allow_telsem_angle_extrapolation), ...
         'storage_layout','single_mat_memory_v1', ...
         'rt_profile',rt_profile,'rt_num_streams',rt_num_streams,'habit_mapping',habit_mapping);
+    run_config.mie_table_cache_identity=rt_policy.table_cache_identity;
+    run_config.cloud_psd='original_exponential';run_config.rain_psd='original_exponential';
+    run_config.load_balance='seed42_shuffle_restore_v1';
     run_identity=p3_hash_value(run_config);
     fprintf('[identity] inputs=%s run=%s mode=%s physics=%s\n',input_identity,run_identity,mode,physics_mode);
     if habit_count==34
@@ -526,8 +541,10 @@ for idx = 1:length(scene_list)
                 end
             end
         end
+        P3atm=p3_atmos_enrich(P3atm,WRFfile);
         save(atmos_filename,'-struct','P3atm','-v7.3');
-        fprintf('[保存] 场景 P3 ICE 大气参数廓线 (59 层, 足迹卷积, 成像+探测): %s\n', atmos_filename);
+        clear P3atm;
+        fprintf('[保存] 场景 P3 ICE 自包含廓线 (59 层, 原生/卷积冰相, 密度/层厚/高度, 成像+探测): %s\n', atmos_filename);
     end
 
     % ---- 进程池 (worker 独立 cwd 隔离 Fortran diag 写入) ----
@@ -536,7 +553,7 @@ for idx = 1:length(scene_list)
     if ~exist(fullfile(pdir,'results'),'dir'), mkdir(fullfile(pdir,'results')); end   % 冻结/结果写入前确保目录存在
     cdir=fullfile(scratchroot,'client');
     if ~exist(cdir,'dir'), mkdir(cdir); end
-    mie_cache_root=fullfile(pdir,'scratch','softmie_tables_v1',p3_file_md5(fullfile(pdir,'mex',[mex_function '.mexa64'])));
+    mie_cache_root=fullfile(pdir,'scratch','softmie_tables_v1',rt_policy.table_cache_identity); % Same frozen particle tables for8/16 um integration
     if ~isfolder(mie_cache_root),mkdir(mie_cache_root);end
     old_mie_env=getenv('P3_SOFTMIE_CACHE_DIR');
     mie_env_guard=onCleanup(@()setenv('P3_SOFTMIE_CACHE_DIR',old_mie_env));
@@ -846,6 +863,7 @@ for idx = 1:length(scene_list)
         nbch=ceil(numel(pend)/CHUNK);
         for b=1:nbch
             b0=(b-1)*CHUNK+1; b1=min(b*CHUNK,numel(pend)); idx=pend(b0:b1);
+            stream=RandStream('mt19937ar','Seed',42);schedule=randperm(stream,numel(idx));idx=idx(schedule);
             ts=tic;
             batchCalls=zeros(numel(idx),1);batchHits=batchCalls;
             batchEntries=cell(numel(idx),1);
@@ -862,6 +880,8 @@ for idx = 1:length(scene_list)
                     [batchRows{k},batchCalls(k),batchHits(k),batchEntries{k}]=mph_rt_px(taskIn{i}, P3.p3inA(min(i,size(P3.p3inA,1)),:,:), P3.seg4ids(:,min(i,size(P3.seg4ids,2))), rtC, tline, twrf);
                 end
             end
+            % Return every row and cache entry to its original record index.
+            [~,restore]=sort(schedule);batchRows=batchRows(restore);batchCalls=batchCalls(restore);batchHits=batchHits(restore);batchEntries=batchEntries(restore);
             for ek=1:numel(batchEntries)
                 entries=batchEntries{ek};
                 for ej=1:numel(entries)

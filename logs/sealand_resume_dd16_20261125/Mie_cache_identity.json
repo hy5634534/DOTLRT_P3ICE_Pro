@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "file": "softmie_v1_4056400000000000.bin",
+      "new_sha256": "872985f96cf9d3e16e4076618447c3d7521ad138b52eb229a44183ee0feb63e7",
+      "existing_sha256": "872985f96cf9d3e16e4076618447c3d7521ad138b52eb229a44183ee0feb63e7",
+      "identical": true
+    },
+    {
+      "file": "softmie_v1_405CE3381D7DBF48.bin",
+      "new_sha256": "d62967ab44a0dbafa642ea68b1a81b79324f8d0edf27e7f6eb8d726db7621308",
+      "existing_sha256": "d62967ab44a0dbafa642ea68b1a81b79324f8d0edf27e7f6eb8d726db7621308",
+      "identical": true
+    },
+    {
+      "file": "softmie_v1_405E7CD1B71758E2.bin",
+      "new_sha256": "7fecdb38b26890f17c6805fe3e3938c7bd9bf2b3bff223e4779f0a026902c61c",
+      "existing_sha256": "7fecdb38b26890f17c6805fe3e3938c7bd9bf2b3bff223e4779f0a026902c61c",
+      "identical": true
+    }
+  ],
+  "existing_factory_cache_identity": "6c9ad939084539bb20d25235f5cf5b79",
+  "new_MEX_cache_identity": "a78418b698bceadb73c4df6d2b5f64e4",
+  "existing_frequency_tables": 17,
+  "reason": "Integration step changes PSD integration, not the frozen single-particle Mie table factory; native validates same-format table headers"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "interface_input_type_rejected_before_optics",
+  "cause": "Saved habit ID is integer-typed; explicit double conversion required by reviewed gateway",
+  "optical_integrations": 0,
+  "mex_changed": false,
+  "log": "/tmp/pro_seg4_fixed_optical_audit_20261114_v2.log",
+  "retry_folder": "results/seg4_fixed_id_optical_20261114_v2"
+}

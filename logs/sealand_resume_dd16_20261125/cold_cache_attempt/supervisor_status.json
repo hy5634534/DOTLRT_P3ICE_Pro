@@ -1,0 +1,7 @@
+{
+  "status": "waiting_finite_validation",
+  "supervisor_pid": 74910,
+  "started_utc": "2026-11-24T16:21:16.546081+00:00",
+  "workers": 0,
+  "production_started": false
+}

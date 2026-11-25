@@ -1,0 +1,25 @@
+{
+  "dataset": "snow_sea",
+  "run_mode": "single",
+  "single_scene": "20240113_1844_1150to1250",
+  "num_workers": 8,
+  "flag_parallel": 1,
+  "flag_save": 1,
+  "flag_imaging": 0,
+  "flag_beam_convolve": 1,
+  "mode": "overwrite",
+  "cloud_psd": "gamma",
+  "habit_family": "G16",
+  "rt_num_streams": 8,
+  "reuse_complete_result": false,
+  "experiment_output_dir": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/experiments/dd16_fullscene_20261124/Outputs/Pro_dd8_small_original_schedule_control",
+  "run_label": "Pro_dd8_original_schedule_control",
+  "fov_subset": [
+    1,
+    260,
+    268
+  ],
+  "line_subset": [
+    34
+  ]
+}

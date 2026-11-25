@@ -1,0 +1,32 @@
+{
+  "status": "running",
+  "scene": "20240113_1844_1150to1250",
+  "max_workers": 12,
+  "pid": 2971,
+  "stage": "rain",
+  "products": {
+    "Control": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_v2/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_LiquidControl_F1065.mat"
+  },
+  "published": {},
+  "full_scene_authorization": "User authorized separate rain/cloud full-scene runs and exact publication paths",
+  "default_changed": false,
+  "joint_test": false,
+  "source_sha256": {
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_assets.m": "f2a8cf94dcb262e50d079e91d1a19982aaedf3a4802686546a527d37ac79a484",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_attach.m": "36309692e66ef0797ea8f73472ce151604d86172a05aa88992398837454b7536",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_cached_brightness.m": "6f12e26cf313d55a58b1bd6d7aeb6e85cd12bdbc25432ce7dca63c3e5e9e6951",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_native.m": "d62e8a55787c567912a2a8b3d1df068e1736f238ed615224e6b2ab990428b6d8",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/liquid_scene_runtime_20261106.m": "629fea5d0317f80d05ee18ed5ea09cc2b777454ae9f429c6e6d151ae9007db54",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/run_liquid_psd_scene.m": "bf13c6f7961f41d751e25ff537ae691249f07e8e0c1d29c990f5b9e303e3e4ce",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/merge_liquid_control.m": "0b9a2c354132432c897643d743f4198b2ef96374364cb8522b4a895a71e633f9",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/private/liquid_psd_parameters.m": "29d0316cf7e27f459aca4fd5da411fbc3fbb88bcf0d03d393375d281d8b0d734",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/private/liquid_psd_input.m": "94bf1593ac63750ae28f548229b0aeee7c38f46ad8827dff210d9ab3b12b570e",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m": "4ae98b6d2a0f44c3946c7b34c2e150d7620e1b766a4c657a08f4067ed474f4b5",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/run_liquid_full_scene.py": "0eb27d29954d19adcd82c2e85dc6a47be9b2f86380de69fda0e9a0c900946fee",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/compare_liquid_scene.py": "a507c2ce5dc3b51103e119f5369388f7e15780cfd89a0c9cdd0c45e149d4ec9b",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/mex/mex_matlab_mrt_P3ICE_TBONLY_DD8_H34_LIQPSD_V1.mexa64": "926207b209a0516c8f818172a88c0b8f7ff24148f7e81539f0b7ef8c11d9126e"
+  },
+  "updated_utc": "2026-11-06T01:28:21.401905+00:00",
+  "matlab_pid": 14496,
+  "last_exit_code": 0
+}

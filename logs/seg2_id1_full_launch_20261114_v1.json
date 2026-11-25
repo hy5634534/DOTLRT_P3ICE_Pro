@@ -1,0 +1,48 @@
+{
+  "pid": 86326,
+  "started_utc": "2026-11-14T14:20:21.100300+00:00",
+  "command": [
+    "taskset",
+    "-c",
+    "0,1,2,3,4,5,6,7,8,9,10,11",
+    "/home/public/anaconda3/bin/python3",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/analysis/run_seg2_id1_full_scene.py",
+    "--output",
+    "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg2_id1_full_20261114_v1"
+  ],
+  "max_workers": 12,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "available_memory_kB": 372601824,
+  "nproc_limits": [
+    16384,
+    2061427
+  ],
+  "user_threads_before": 1009,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OMP_THREAD_LIMIT": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "JAVA_TOOL_OPTIONS": "-XX:ActiveProcessorCount=1"
+  },
+  "output": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/seg2_id1_full_20261114_v1",
+  "launch_log": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/logs/seg2_id1_full_20261114_v1.launch.log",
+  "expanded_passed": true,
+  "integration_passed": true,
+  "authorization": "User requested ID1 candidate and both stages; approved expanded inspection, integration and regression; conditional Jan13 full scene",
+  "default_changed": false,
+  "independent_scene_not_started": true
+}

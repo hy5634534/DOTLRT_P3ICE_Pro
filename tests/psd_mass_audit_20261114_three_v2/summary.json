@@ -1,0 +1,50 @@
+{
+  "scope": "saved_three_columns_not_full_scene",
+  "fixture": "DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/diagnostic.mat",
+  "rt_calls": 0,
+  "default_changed": false,
+  "ice": {
+    "1": {
+      "rows": 280,
+      "min_r": 1.0,
+      "max_r": 1.0,
+      "flagged_rows": 0
+    },
+    "2": {
+      "rows": 282,
+      "min_r": 1.0248186507469619,
+      "max_r": 4.687633392327719,
+      "flagged_rows": 198
+    },
+    "3": {
+      "rows": 402,
+      "min_r": 1.0,
+      "max_r": 1.0,
+      "flagged_rows": 0
+    },
+    "4": {
+      "rows": 402,
+      "min_r": 0.18881398186196352,
+      "max_r": 1.3530317510461671,
+      "flagged_rows": 150
+    }
+  },
+  "liquid": {
+    "rain": {
+      "rows": 1512,
+      "min_mass_loss_percent": 0.5558375069660837,
+      "max_mass_loss_percent": 1.0447953250729336,
+      "max_abs_quadrature_error": 7.907211554414317e-07,
+      "min_analytic_over_target": 0.9944416249303379,
+      "max_analytic_over_target": 0.9944416249303393
+    },
+    "cloud": {
+      "rows": 1082,
+      "min_mass_loss_percent": 0.0,
+      "max_mass_loss_percent": 6.238087824073091e-09,
+      "max_abs_quadrature_error": 4.1588510413248514e-11,
+      "min_analytic_over_target": 0.9999999999999996,
+      "max_analytic_over_target": 1.0
+    }
+  }
+}

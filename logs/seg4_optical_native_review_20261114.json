@@ -1,0 +1,33 @@
+{
+  "status": "static_review_complete_not_compiled",
+  "name": "mex_matlab_p3_segment_optics_DD8_H34_DIAG_V1",
+  "python_static_tests": 5,
+  "python_exit_code": 0,
+  "matlab_build_analyzer_messages": 0,
+  "unauthorized_build_guard_passed": true,
+  "compiler_invocations": 0,
+  "optical_integrations": 0,
+  "rt_calls": 0,
+  "production_changed": false,
+  "source_hashes_rechecked": {
+    "variables.f90": "19a5526ee0b531ffec32efcbcb87434cfd724bb29f8e30d74e1e5aaed54ad99d",
+    "seg4_optical_capture.f90": "ad216dacce1d0a03ce02be108b00e67eb6cdfc6d72ca2172bb716633b4664f14",
+    "ice_dielectric_exact.f90": "2a418c2a890e453c097f6e550dcb1388ece14b4fe744ac38940f76624eb776f1",
+    "softmie_lut_disk_v1.f90": "8066d21860df42344538a74da7a1e6a6c69135e046785b177e1fc6859a7f7624",
+    "bhmie.f": "d0bde42d06688dbde6cedf8c6381e0ff55b80c7d7bb51c2d40b64381ef49b9d8",
+    "p3_segment_optics_diag.f90": "2396da9d3b3c0e91e684ac01c428af684ea6699e703ed809929dd7664be4124d",
+    "seg4_optical_gateway.F": "600a8062df5773176a922fadd828c1ecee83a27cb5c776fad5d8c94c6b8b6a41"
+  },
+  "files": [
+    "tests/prepare_seg4_optical_native.py",
+    "tests/seg4_optical_capture.f90",
+    "tests/seg4_optical_gateway.F",
+    "tests/build_seg4_optical_mex.m",
+    "tests/test_seg4_optical_native.py"
+  ],
+  "not_verified": [
+    "Fortran compilation and linkage",
+    "MATLAB MEX ABI at runtime",
+    "numerical optical replay and online fallback execution"
+  ]
+}

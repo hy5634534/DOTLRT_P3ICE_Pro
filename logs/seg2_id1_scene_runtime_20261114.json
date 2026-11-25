@@ -1,0 +1,39 @@
+{
+  "production": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/DOTLRT_FY3G_MWRI_Main_Ver8.m",
+  "production_sha256": "c2fddcbf5bc4b38d4b82615751fa69590e87a4f91cec88d184a114632716b992",
+  "runtime": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/tests/seg2_id1_scene_runtime_20261114.m",
+  "runtime_sha256": "b5f7773b74a852e167e25f8229a45e242e1345e63818c73278c3ac6930b1095b",
+  "changes": [
+    {
+      "old": "pdir=fileparts(mfilename('fullpath'));",
+      "new": "pdir='/home/heym/project/FY3G/DOTLRT_P3ICE_Pro';\naddpath(fullfile(pdir,'tests'));"
+    },
+    {
+      "old": "allowed={'scene_root'",
+      "new": "seg2_experiment_mode='control';\nallowed={'seg2_experiment_mode','scene_root'"
+    },
+    {
+      "old": "MP=load(fullfile(pdir,'data','habit_selection_map_L3.mat')); map=MP.map;",
+      "new": "MP=load(fullfile(pdir,'data','habit_selection_map_L3.mat')); map=MP.map;\n    assert(ismember(seg2_experiment_mode,{'control','id1'}));\n    assert(isequal(map.seg2_habit(:)',[4 1]));\n    if strcmp(seg2_experiment_mode,'id1'),map.seg2_habit(1)=1;end\n    source_meta.seg2_experiment=struct('mode',seg2_experiment_mode,'original_habits',[4 1],'actual_habits',map.seg2_habit);"
+    },
+    {
+      "old": "assets=sort(unique(assets));",
+      "new": "assets=[assets {fullfile(pdir,'tests','seg2_id1_scene_runtime_20261114.m'), ...\n        fullfile(pdir,'tests','seg2_id1_check_choices.m'),fullfile(pdir,'tests','run_seg2_id1_scene.m')}];\n    assets=sort(unique(assets));"
+    },
+    {
+      "old": "run_identity=p3_hash_value(run_config);",
+      "new": "run_config.seg2_experiment=source_meta.seg2_experiment;\n    run_identity=p3_hash_value(run_config);"
+    },
+    {
+      "old": "freeze=struct();",
+      "new": "seg2_id1_check_choices(frozen_choices,pdir);\n    freeze=struct();"
+    },
+    {
+      "old": "TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s.mat',date,physics_mode,result_suffix));",
+      "new": "if strcmp(seg2_experiment_mode,'id1'),seg2_tag='Seg2ID1';else,seg2_tag='Seg2Control';end\n        TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s_%s.mat',date,physics_mode,result_suffix,seg2_tag));"
+    }
+  ],
+  "production_modified": false,
+  "native_modified": false,
+  "numerical_change": "Only in-memory seg2 cold branch internal ID4 to ID1; native r and all other rules preserved"
+}

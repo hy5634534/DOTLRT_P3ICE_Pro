@@ -1,0 +1,12 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
+Building with 'gfortran'.
+/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/experiments/dd16_fullscene_20261124/native/Mie_phase.f90:545:45:
+  545 |             phi23=152*exp(-12.4*x)+3.28*(x**-0.78)*exp(-1.94*x)
+      |                                             1
+Warning: Extension: Unary operator following arithmetic operator (use parentheses) at (1)
+
+MEX completed successfully.
+DD16_BUILD_PASS

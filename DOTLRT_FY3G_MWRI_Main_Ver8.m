@@ -26,11 +26,12 @@
 clc; clearvars -except p3_run_override; close all; tic;
 startdir=pwd; cwdguard=onCleanup(@()cd(startdir));
 % ---- 路径 (整合版: 全部依赖在本项目内; 原项目/共享 SSD 只读) ----
-pdir=fileparts(mfilename('fullpath'));
+pdir='/home/heym/project/FY3G/DOTLRT_P3ICE_Pro';trial_root='/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/runtime_defaults_20261124';
 addpath(pdir, fullfile(pdir,'mex'), fullfile(pdir,'functions'), fullfile(pdir,'functions','vendor'), '-begin');
+addpath(trial_root,'-begin');
 %% 用户配置：修改本节后直接点击“运行”，无需 cfg 或其他启动入口。
-% 默认：全26通道、ARTS34、fast8、8流＋8 µm，直接运行。
-% 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分8 µm。
+% 默认：全26通道、ARTS34、fast8、8流＋16 µm，直接运行。
+% 低于89 GHz使用原球型HG，89 GHz及以上使用MPH；默认光学积分16 µm。
 dataset = 'snow_sea';
 run_mode = 'single';                        % 'single'=单场景; 'batch'=批量(场景目录扫描)
 single_scene = '20240104_2046_10to160';
@@ -58,10 +59,11 @@ physics_mode='MPH';
 habit_family='G16'; % 候选集合模式：G9 / G16 / G27 / G34；默认G16。
 habit_count=34; % 底层LUT/MEX容量保持34；日常只改habit_family。9仅供旧内核回归。
 selection_profile='fast8'; % 'fast8'=8/2 µm初选/复查；'validated'=2/0.5 µm。
-mex_function='mex_matlab_mrt_P3ICE_MPH_FAST_CACHE_V1'; % 旧参考/共享Mie表身份；34种实际RT由rt_policy选择H34内核
+mex_function='mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1'; % 当前16 µm生产内核
 high_reference_online=false; % Validation/reference option: exact bhmie at approved 4 um.
 use_tb_cache=true;
-rt_profile='tb_only_dd8';            % 默认8 µm亮温专用方案；reference=原4 µm方案。
+rt_profile='tb_only_dd16';            % 默认已接受的16 µm亮温专用方案。
+cloud_psd='gamma';                  % 默认云水Gamma；exponential=原指数谱。雨水始终保留原指数谱。
 rt_num_streams=8;                     % 8=现有角度精度；6/4=近似试算，先查看亮温差。
 run_label='speed123_v1';               % 运行标签；续算时保持不变
 fov_subset=[];                        % 整场留空；测试可指定视场编号
@@ -79,7 +81,7 @@ allowed={'scene_root','scene_input_mode','wrf_filename','mwri_filename','wrf_txt
     'use_tb_cache','high_reference_online','flag_parallel','num_workers','CHUNK','keep_worker_pool','native_diag_memory','physics_mode','mex_function','run_label', ...
     'fov_subset','line_subset','selection_profile', ...
     'reuse_complete_result','retain_run_diagnostics','pin_result', ...
-    'rt_profile','rt_num_streams','capture_rt_fixture','habit_count','habit_family','experiment_output_dir'};
+    'rt_profile','cloud_psd','rt_num_streams','capture_rt_fixture','habit_count','habit_family','experiment_output_dir'};
 if exist('p3_run_override','var')
     names=fieldnames(p3_run_override);
     for oi=1:numel(names)
@@ -95,6 +97,7 @@ assert(ismember(habit_family,{'G9','G16','G27','G34','all'}), ...
     'P3:HabitFamily','habit_family must be G9, G16, G27 or G34');
 if strcmp(habit_family,'G34'),habit_family='all';end
 % Direct execution needs the same pool limits/idle timeout as automated runs.
+rt_resource_defaults(pdir,1+logical(flag_parallel)*(num_workers-1));
 resource_config=p3_resource_policy(struct('num_workers',num_workers));
 num_workers=resource_config.num_workers;
 clear resource_config;
@@ -103,10 +106,19 @@ selection_dd=selection_policy.selection_dd_um*1e-6;
 refinement_dd=selection_policy.refinement_dd_um*1e-6;
 fprintf('[selection] %s: initial %.3g um, refine %.3g um; trial=%d\n', ...
     selection_profile,selection_policy.selection_dd_um,selection_policy.refinement_dd_um,selection_policy.trial);
-p3_assert_speed123_assets(pdir);
-rt_policy=p3_rt_optimization_policy(pdir,rt_profile,habit_count);
+% Retired-kernel regression gates replaced by accepted-default identity validation.
+assert(strcmp(rt_profile,'tb_only_dd16')&&strcmp(cloud_psd,'gamma'),'RT:AcceptedDefault','Accepted default uses 16 um with cloud Gamma');
+rt_policy=p3_default16_policy(pdir);assert(habit_count==34,'RT:HabitCatalog','Current accepted production uses H34');mex_function=rt_policy.kernel;
 if habit_count==9,rt_policy.reference_kernel=mex_function;end
-optical_dd_um=rt_policy.optical_dd_um;
+optical_dd_um=16;rt_policy.optical_dd_um=16;rt_policy.kernel='mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1';
+assert(ismember(cloud_psd,{'gamma','exponential'}),'P3:CloudPSD','cloud_psd must be gamma or exponential');
+cloud_kernel='mex_matlab_mrt_P3ICE_TBONLY_DD16_H34_LIQPSD_T1';
+if strcmp(cloud_psd,'gamma')
+    assert(habit_count==34&&strcmp(rt_profile,'tb_only_dd16')&&strcmp(physics_mode,'MPH')&&~high_reference_online, ...
+        'P3:CloudPSDProfile','Cloud Gamma requires H34, tb_only_dd16 and MPH; use exponential for legacy reference/control paths');
+    assert(strcmp(p3_file_md5(fullfile(pdir,'mex',[cloud_kernel '.' mexext])),trial_binary_md5(trial_root)), ...
+        'P3:CloudKernelChanged','Cloud Gamma kernel differs from the validated binary');
+end
 assert(ismember(rt_num_streams,[4 6 8]),'P3:RTStreams','Supported RT streams are 4,6,8');
 if capture_rt_fixture
     assert(~isempty(fov_subset)&&~isempty(line_subset) ...
@@ -122,9 +134,9 @@ validateattributes(high_reference_online,{'numeric','logical'},{'scalar','finite
 assert(ismember(high_reference_online,[0 1]));
 validateattributes(use_tb_cache,{'numeric','logical'},{'scalar','finite'});
 assert(ismember(use_tb_cache,[0 1]));
-p3_assert_all_channel_assets(pdir,high_reference_online);
+% Default16 kernel is verified by p3_default16_policy; retained L3 sentinel runs below.
 speed_policy=p3_speed123_policy();
-low_mex='mex_matlab_mrt_spherical_HG_reference';
+low_mex=rt_policy.kernel;
 low_hash=p3_file_md5(fullfile(pdir,'mex',[low_mex '.mexa64']));
 online_mex=rt_policy.online_kernel;
 CH=p3_all_channel_routes(MWRI_frequency_channel); % 在读取大文件/启动进程池前拒绝未支持通道
@@ -340,7 +352,7 @@ for idx = 1:length(scene_list)
         fullfile(pdir,'data','fastem_5.mat'),fullfile(pdir,'mex',[mex_function '.mexa64']), ...
         fullfile(pdir,'mex','mex_matlab_fastem6.mexa64'),fullfile(pdir,'mex','mex_matlab_mrt_P3ICE_L3.mexa64'), ...
         fullfile(pdir,'data','habit_lut_allfreq_v1.mat'), ...
-        fullfile(pdir,'mex',[low_mex '.mexa64']),fullfile(pdir,'mex',[online_mex '.mexa64']), ...
+        fullfile(pdir,'mex',[low_mex '.mexa64']), ...
         fullfile(pdir,'data','region_baseline_v1.manifest'),mfilename('fullpath')};
     assets{end}=[assets{end} '.m'];
     assets=[assets catalog_assets];
@@ -364,7 +376,11 @@ for idx = 1:length(scene_list)
         for fi=1:numel(legacy_txt),old_scene_assets{end+1}=fullfile(legacy_txt(fi).folder,legacy_txt(fi).name);end
         assets=setdiff(assets,old_scene_assets);assets=[assets D.assets];
     end
-    assets=sort(unique(assets));asset_hashes=cell(numel(assets),2);
+    if strcmp(cloud_psd,'gamma')
+        assets=[assets {fullfile(pdir,'functions','p3_cloud_gamma_parameters.m'), ...
+            fullfile(pdir,'functions','p3_cloud_gamma_attach.m'),fullfile(pdir,'mex',[cloud_kernel '.' mexext])}];
+    end
+    assets=[assets {fullfile(trial_root,'trial_rt_native.m'),fullfile(trial_root,'trial_cached_brightness.m')}];assets=sort(unique(assets));asset_hashes=cell(numel(assets),2);
     for ai=1:numel(assets),asset_hashes(ai,:)={assets{ai},p3_file_md5(assets{ai})};end
     input_identity=p3_hash_value(asset_hashes);
     if legacy_scene
@@ -391,6 +407,8 @@ for idx = 1:length(scene_list)
         'use_tb_cache',logical(use_tb_cache),'scene_inputs',D.identity,'cache_layout',3, ...
         'storage_layout','single_mat_memory_v1', ...
         'rt_profile',rt_profile,'rt_num_streams',rt_num_streams,'habit_mapping',habit_mapping);
+    run_config.rain_psd='original_exponential';run_config.cloud_psd=cloud_psd;
+    if strcmp(cloud_psd,'gamma'),run_config.liquid_psd_kernel=cloud_kernel;end
     run_identity=p3_hash_value(run_config);
     fprintf('[identity] inputs=%s run=%s mode=%s physics=%s\n',input_identity,run_identity,mode,physics_mode);
     if habit_count==34
@@ -409,8 +427,13 @@ for idx = 1:length(scene_list)
         output_dir=char(java.io.File(experiment_output_dir).getCanonicalPath());
         assert(startsWith(output_dir,[pdir filesep]),'P3:ExperimentOutput','Experiment output must stay inside Pro');
     end
-    TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s_F1065.mat',date,physics_mode,result_suffix));
+    if strcmp(cloud_psd,'gamma')
+        TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s.mat',date,physics_mode,result_suffix));
+    else
+        TB_filename=fullfile(output_dir,sprintf('DOTLRT_TB_%s_%s%s_F1065.mat',date,physics_mode,result_suffix));
+    end
     scene_TB='';if isempty(fov_subset)&&isempty(line_subset),scene_TB=TB_filename;end
+    if flag_save==1&&isfile(TB_filename),fprintf('EXISTING_RESULT_PRESERVED %s\n',TB_filename);continue;end
     store_reused=false;
     if strcmp(mode,'continue')&&reuse_complete_result&&flag_save==1
         store_reused=p3_tb_product('reuse',TB_filename,run_identity);
@@ -476,7 +499,7 @@ for idx = 1:length(scene_list)
     if ~exist(fullfile(pdir,'results'),'dir'), mkdir(fullfile(pdir,'results')); end   % 冻结/结果写入前确保目录存在
     cdir=fullfile(scratchroot,'client');
     if ~exist(cdir,'dir'), mkdir(cdir); end
-    mie_cache_root=fullfile(pdir,'scratch','softmie_tables_v1',p3_file_md5(fullfile(pdir,'mex',[mex_function '.mexa64'])));
+    mie_cache_root=fullfile(pdir,'scratch','softmie_tables_v1',rt_policy.table_cache_identity);
     if ~isfolder(mie_cache_root),mkdir(mie_cache_root);end
     old_mie_env=getenv('P3_SOFTMIE_CACHE_DIR');
     mie_env_guard=onCleanup(@()setenv('P3_SOFTMIE_CACHE_DIR',old_mie_env));
@@ -753,6 +776,9 @@ for idx = 1:length(scene_list)
         else
             names=per_frequency_backend;
         end
+        if strcmp(cloud_psd,'gamma')
+            names=repmat({cloud_kernel},size(names));per_frequency_backend=names;
+        end
         hashes=cellfun(@(n)p3_file_md5(fullfile(pdir,'mex',[n '.mexa64'])),names,'UniformOutput',false);
         backend_choices.(sprintf('ch%d',ch))=struct('frequencies',CH(ci).freqs, ...
             'path',CH(ci).path,'polarization',CH(ci).polarization,'kernels',{names},'md5',{hashes},'streams',rt_num_streams);
@@ -765,7 +791,12 @@ for idx = 1:length(scene_list)
             'frequency_backend',{per_frequency_backend},'kernel_hashes',{hashes},'optical_hashes',{optical_hashes}, ...
             'cache_identity',input_identity,'tb_cache_root',tb_cache_root,'mie_cache_root',mie_cache_root, ...
             'use_tb_cache',logical(use_tb_cache));
-        cache_group=p3_hash_value({grp,CH(ci).path,CH(ci).freqs,names,optical_hashes,physics_mode,rt_num_streams});
+        rtC.cloud_psd=cloud_psd;rtC.trial_kernel=cloud_kernel;
+        if strcmp(cloud_psd,'gamma')
+            [taskIn,cloud_audit]=p3_cloud_gamma_attach(taskIn,D.identity,grp);
+            source_meta.cloud_gamma.(sprintf('g%d',grp))=cloud_audit;
+        end
+        cache_group=p3_hash_value({grp,CH(ci).path,CH(ci).freqs,names,optical_hashes,physics_mode,rt_num_streams,cloud_psd});
         if ~strcmp(cache_group,brightness_group)
             brightness_memory=containers.Map('KeyType','char','ValueType','any');brightness_group=cache_group;
         end
@@ -778,6 +809,7 @@ for idx = 1:length(scene_list)
         nbch=ceil(numel(pend)/CHUNK);
         for b=1:nbch
             b0=(b-1)*CHUNK+1; b1=min(b*CHUNK,numel(pend)); idx=pend(b0:b1);
+            stream=RandStream('mt19937ar','Seed',42);schedule=randperm(stream,numel(idx));idx=idx(schedule);
             ts=tic;
             batchCalls=zeros(numel(idx),1);batchHits=batchCalls;
             batchEntries=cell(numel(idx),1);
@@ -794,6 +826,8 @@ for idx = 1:length(scene_list)
                     [batchRows{k},batchCalls(k),batchHits(k),batchEntries{k}]=mph_rt_px(taskIn{i}, P3.p3inA(min(i,size(P3.p3inA,1)),:,:), P3.seg4ids(:,min(i,size(P3.seg4ids,2))), rtC, tline, twrf);
                 end
             end
+            % Restore original row order before cache merge, diagnostics and output.
+            [~,restore]=sort(schedule);batchRows=batchRows(restore);batchCalls=batchCalls(restore);batchHits=batchHits(restore);batchEntries=batchEntries(restore);
             for ek=1:numel(batchEntries)
                 entries=batchEntries{ek};
                 for ej=1:numel(entries)
@@ -928,7 +962,7 @@ if t.ok
     assert(all(isfinite([t.tsk t.u10 t.v10 t.sss t.zen])),'P3:InvalidSurface','Nonfinite surface/angle');
     for att=1:2
         try
-            [tbv,native_calls,cache_hits,entries]=p3_cached_brightness(t,p3in,seg4id,rtC);
+            [tbv,native_calls,cache_hits,entries]=trial_cached_brightness(t,p3in,seg4id,rtC);
             if att==2,rtry=1;end
             break;
         catch ME
@@ -999,4 +1033,8 @@ else
     hold on;load coastlines;plot(coastlon,coastlat,'-k','LineWidth',1.5);grid on;ylabel('纬度(\circ)');xlabel('经度(\circ)');
 end
 if ~isempty(pngpath),saveas(gcf,pngpath);close(gcf);fprintf('  [图] %s\n',pngpath);end
+end
+
+function h=trial_binary_md5(root)
+q=jsondecode(fileread(fullfile(root,'build_identity.json')));assert(q.compiled);h=q.mex_md5;
 end

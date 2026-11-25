@@ -1,0 +1,212 @@
+{
+  "scope": "seg2_read_only_mass_geometry_and_metadata_audit",
+  "rt_calls": 0,
+  "physical_rules_changed": false,
+  "default_changed": false,
+  "habits": [
+    {
+      "internal_id": 1,
+      "arts_id": 1,
+      "name": "EvansSnowAggregate_Id1",
+      "bins": 35,
+      "metadata": {
+        "STATUS": "WORKING",
+        "HABIT_NAME": "EvansSnowAggregate",
+        "HABIT_IDENT": "1",
+        "DESCRIPTION": "Snowflake aggregate, shape files from Evans 2012",
+        "SOURCE": "Evans 2012.",
+        "N_SIZE": "35",
+        "DMAX_MIN": "3.20000e-05",
+        "DMAX_MAX": "1.17553e-02",
+        "DEQ_MIN": "5.00219e-05",
+        "DEQ_MAX": "2.50628e-03",
+        "N_FREQ": "34",
+        "FREQ_MIN": "1.00000e+09",
+        "FREQ_MAX": "8.86400e+11",
+        "N_T": "3",
+        "T_MIN": "1.90000e+02",
+        "T_MAX": "2.70000e+02",
+        "ALPHA": "2.29562e-01",
+        "BETA": "2.40846e+00",
+        "ORIENT_TYPE": "totally_random"
+      },
+      "raw_Dmax_and_Dveq_exact": true,
+      "Dmax_range_m": [
+        3.2e-05,
+        0.011755325309120539
+      ],
+      "official_ice_density_kgm3_range": [
+        916.6999999999999,
+        916.7000000000003
+      ],
+      "production_ice_density_kgm3": 917,
+      "LUT_mass_relative_to_official_minus_one_range": [
+        0.00032726082687872804,
+        0.00032726082687917213
+      ],
+      "adjacent_node_mass_slope_range": [
+        -0.22032446727517074,
+        61.9649369806732
+      ],
+      "source_files": [
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00032um_Dveq00050um_Mass6.00769e-11kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00045um_Dveq00057um_Mass9.01153e-11kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00072um_Dveq00068um_Mass1.50192e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00101um_Dveq00079um_Mass2.40307e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00143um_Dveq00091um_Mass3.60461e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00172um_Dveq00093um_Mass3.90500e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00218um_Dveq00115um_Mass7.20922e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00258um_Dveq00129um_Mass1.02131e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00329um_Dveq00130um_Mass1.05134e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00445um_Dveq00152um_Mass1.68215e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00477um_Dveq00175um_Mass2.55327e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00548um_Dveq00196um_Mass3.60461e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00692um_Dveq00193um_Mass3.42438e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00746um_Dveq00229um_Mass5.79742e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00844um_Dveq00254um_Mass7.84003e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax00948um_Dveq00271um_Mass9.55222e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01120um_Dveq00308um_Mass1.40279e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01179um_Dveq00320um_Mass1.57101e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01259um_Dveq00369um_Mass2.41809e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01650um_Dveq00402um_Mass3.12099e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01859um_Dveq00464um_Mass4.78813e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax01996um_Dveq00509um_Mass6.33811e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax02375um_Dveq00578um_Mass9.29089e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax02828um_Dveq00663um_Mass1.39889e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax03514um_Dveq00746um_Mass1.99575e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax03817um_Dveq00856um_Mass3.01466e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax04429um_Dveq00944um_Mass4.04137e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax04735um_Dveq01076um_Mass5.98275e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax05230um_Dveq01099um_Mass6.37055e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax05804um_Dveq01317um_Mass1.09748e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax06437um_Dveq01380um_Mass1.26113e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax07328um_Dveq01614um_Mass2.01735e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax07383um_Dveq01885um_Mass3.21486e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax09483um_Dveq02109um_Mass4.50018e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/EvansSnowAggregate_Id1/TotallyRandom/Dmax11755um_Dveq02506um_Mass7.55641e-06kg.nc"
+      ]
+    },
+    {
+      "internal_id": 4,
+      "arts_id": 8,
+      "name": "8ColumnAggregate_Id8",
+      "bins": 39,
+      "metadata": {
+        "STATUS": "WORKING",
+        "HABIT_NAME": "8ColumnAggregate",
+        "HABIT_IDENT": "8",
+        "DESCRIPTION": "Hexagonal column aggregate, using Hong parametrization (Hong 2007).",
+        "SOURCE": "location: Chalmers, software: Snowflake-toolkit (Rathsman 2016), parameterization: Hong 2007.",
+        "N_SIZE": "39",
+        "DMAX_MIN": "1.94287e-05",
+        "DMAX_MAX": "9.71434e-03",
+        "DEQ_MIN": "1.00000e-05",
+        "DEQ_MAX": "5.00000e-03",
+        "N_FREQ": "34",
+        "FREQ_MIN": "1.00000e+09",
+        "FREQ_MAX": "8.86400e+11",
+        "N_T": "3",
+        "T_MIN": "1.90000e+02",
+        "T_MAX": "2.70000e+02",
+        "ALPHA": "6.54480e+01",
+        "BETA": "3.00000e+00",
+        "ORIENT_TYPE": "totally_random"
+      },
+      "raw_Dmax_and_Dveq_exact": true,
+      "Dmax_range_m": [
+        1.9428670866986266e-05,
+        0.009714335433493126
+      ],
+      "official_ice_density_kgm3_range": [
+        916.6999999999999,
+        916.7000000000004
+      ],
+      "production_ice_density_kgm3": 917,
+      "LUT_mass_relative_to_official_minus_one_range": [
+        0.00032726082687872804,
+        0.00032726082687917213
+      ],
+      "adjacent_node_mass_slope_range": [
+        2.9999999999999547,
+        3.00000000000004
+      ],
+      "source_files": [
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00019um_Dveq00010um_Mass4.79983e-13kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00039um_Dveq00020um_Mass3.83986e-12kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00058um_Dveq00030um_Mass1.29595e-11kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00078um_Dveq00040um_Mass3.07189e-11kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00097um_Dveq00050um_Mass5.99979e-11kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00117um_Dveq00060um_Mass1.03676e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00136um_Dveq00070um_Mass1.64634e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00155um_Dveq00080um_Mass2.45751e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00175um_Dveq00090um_Mass3.49908e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00200um_Dveq00103um_Mass5.22362e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00228um_Dveq00118um_Mass7.79811e-10kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00261um_Dveq00134um_Mass1.16415e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00298um_Dveq00154um_Mass1.73790e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00341um_Dveq00175um_Mass2.59444e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00390um_Dveq00201um_Mass3.87312e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00445um_Dveq00229um_Mass5.78201e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00509um_Dveq00262um_Mass8.63171e-09kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00582um_Dveq00299um_Mass1.28859e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00665um_Dveq00342um_Mass1.92368e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00760um_Dveq00391um_Mass2.87178e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00868um_Dveq00447um_Mass4.28715e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax00993um_Dveq00511um_Mass6.40010e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax01134um_Dveq00584um_Mass9.55442e-08kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax01297um_Dveq00667um_Mass1.42634e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax01482um_Dveq00763um_Mass2.12932e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax01694um_Dveq00872um_Mass3.17876e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax01936um_Dveq00996um_Mass4.74544e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax02212um_Dveq01139um_Mass7.08426e-07kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax02528um_Dveq01301um_Mass1.05758e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax02889um_Dveq01487um_Mass1.57881e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax03302um_Dveq01700um_Mass2.35694e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax03774um_Dveq01943um_Mass3.51857e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax04313um_Dveq02220um_Mass5.25272e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax04930um_Dveq02537um_Mass7.84155e-06kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax05634um_Dveq02900um_Mass1.17063e-05kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax06456um_Dveq03323um_Mass1.76136e-05kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax07398um_Dveq03808um_Mass2.65020e-05kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax08478um_Dveq04363um_Mass3.98756e-05kg.nc",
+        "data/arts34_sources_v1/raw/SSD/TotallyRandom/Ice/Aggregates/Pristine/8ColumnAggregate_Id8/TotallyRandom/Dmax09714um_Dveq05000um_Mass5.99979e-05kg.nc"
+      ]
+    }
+  ],
+  "temperature_selection": {
+    "valid_K": [
+      180.0,
+      320.0
+    ],
+    "threshold_K": 253.15,
+    "cold_id": 4,
+    "warm_id": 1,
+    "outside_fallback_id": 1
+  },
+  "P3_seg2_mass_law_SI": {
+    "coefficient": 0.0121,
+    "exponent": 1.9
+  },
+  "ID4_node_mass_law_crossover_m": 0.00040376935183229925,
+  "interpretation": [
+    "Official node dimensions equal current LUT exactly for all 74 bins.",
+    "Production density 917 vs official 916.7 changes mass by only 0.032726 percent, not factors of 4 to 7.",
+    "ID4 has cubic node mass growth vs P3 exponent 1.9; production uses logD-linear Dveq between nodes, not exact cubic interpolation.",
+    "ID1 local irregular slopes are retained official metadata, not automatically errors; no smoothing or replacement performed.",
+    "Neither smaller r nor mass-law similarity establishes better optical or observation agreement."
+  ],
+  "next_proposed_test": {
+    "not_authorized_or_started": true,
+    "scope": "Keep G16 and all other segments; compare only seg2 fixed ID1 and fixed ID4 on the same approved columns before designing an adaptive rule.",
+    "checks": [
+      "mass and number changes",
+      "LUT support and projected-area validity",
+      "frequency-specific optics only after explicit authorization"
+    ],
+    "limits": "No selection thresholds, r clipping, LUT corrections, MEX or RT changes in this audit."
+  },
+  "evidence": [
+    "results/fixed_habit_mass_extremes_20261114_v1/summary.json",
+    "results/fixed_habit_mass_20261114_v3/summary.json"
+  ]
+}

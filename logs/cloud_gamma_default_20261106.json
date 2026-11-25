@@ -1,0 +1,40 @@
+{
+  "status": "production_default_updated",
+  "cloud_psd": "gamma",
+  "rain_psd": "original_exponential",
+  "user_authorization": "\u73b0\u5728\u5c06Pro\u9879\u76ee\u7684\u751f\u4ea7\u9ed8\u8ba4\u6539\u4e3a\u96e8\u6c34\u6307\u6570\u8c31\uff0b\u4e91\u6c34gamma\u8c31",
+  "regression": {
+    "passed": true,
+    "default_cloud_psd": "gamma",
+    "rain_psd": "original_exponential",
+    "gamma_max_delta_K": 0,
+    "legacy_max_delta_K": 0,
+    "mass_relative_error": 3.9824592495278964e-16,
+    "old_new_identity_distinct": true,
+    "storage_roundtrip": true,
+    "complete_result_reuse": true,
+    "cache_isolation": true,
+    "serial_parallel_bitwise": true,
+    "workers": 2,
+    "nfail": 0,
+    "full_scene": false
+  },
+  "baseline_before_exit_code": 0,
+  "MATLAB_regression_exit_code": 0,
+  "analyzer_exit_code": 0,
+  "analyzer_files": 5,
+  "analyzer_messages": 0,
+  "mex_recompiled": false,
+  "full_scene_started": false,
+  "independent_validation_pending": true,
+  "prior_cold_gate_passed": false,
+  "result_template": "DOTLRT_TB_<scene>_MPH_G16_CloudGamma_F1065.mat",
+  "source_sha256": {
+    "DOTLRT_FY3G_MWRI_Main_Ver8.m": "727093388ad7e126a56859cca00a74182e17969173bc2886fd4beb11351f498f",
+    "functions/p3_cached_brightness.m": "ff18314969a99a6c56d2c3e6b1ad189b17be2e250154b62ec97a8a8e26367a98",
+    "functions/p3_rt_native.m": "8b4c957ee8c588685c69cd7fbed97c46eb770e00038c4f2f836ecdfb79584065",
+    "functions/p3_cloud_gamma_parameters.m": "057d7b611c1cd69f1f35e508e7c7774b1934324271cc22a4211173c399793297",
+    "functions/p3_cloud_gamma_attach.m": "0a846cad55783aaf2fdf7257846b42b1fd8a24ad8a3197518f41180e37a9cff8"
+  },
+  "backup": "archive/before_cloud_gamma_default_20261106_v1"
+}

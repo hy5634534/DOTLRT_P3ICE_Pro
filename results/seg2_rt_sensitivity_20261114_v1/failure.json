@@ -1,0 +1,8 @@
+{
+  "status": "control_driver_stopped_before_candidate",
+  "cause": "HG fixture contains one unused ice-input placeholder; driver incorrectly indexed three columns",
+  "candidate_rt_calls": 0,
+  "production_changed": false,
+  "log": "/tmp/pro_seg2_rt_sensitivity_20261114.log",
+  "retry_folder": "results/seg2_rt_sensitivity_20261114_v2"
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "unit_tests": 27,
+  "figures": 52,
+  "folders": {
+    "TA_TB": {
+      "figures": 13,
+      "old_RMSE_and_sample_selection_unchanged": true,
+      "h_present": true
+    },
+    "TA_TB_2d": {
+      "figures": 13,
+      "old_RMSE_and_sample_selection_unchanged": true,
+      "h_present": true
+    },
+    "TB_TB": {
+      "figures": 13,
+      "old_RMSE_and_sample_selection_unchanged": true,
+      "h_present": true
+    },
+    "TB_TB_2d": {
+      "figures": 13,
+      "old_RMSE_and_sample_selection_unchanged": true,
+      "h_present": true
+    }
+  },
+  "RT_calls": 0,
+  "protected_MAT_and_pairs_unchanged": true,
+  "production_mains_and_kernels_not_edited": true,
+  "backup": "/home/heym/Retrieval of an ice water path over the ocean from ISMAR and MARSS millimeter and submillimeter brightness temperatures/TB/archive_before_h_20261104T064348Z",
+  "project_reports": {
+    "DOTLRT_P3ICE_Pro": "/home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/observation_metrics/DOTLRT_TB_20240104_2046_10to160_MPH_G16_20261104T064631598944Z/metrics.json",
+    "DOTLRT_P3ICE_HF": "/home/heym/project/FY3G/DOTLRT_P3ICE_HF/results/observation_metrics/DOTLRT_TB_20240104_1827_1300to1400_MPH_HF_20261104T064629281976Z/metrics.json",
+    "DOTLRT_P3ICE_ISMAR_HF": "/home/heym/project/FY3G/DOTLRT_P3ICE_ISMAR_HF/results/observation_metrics/DOTLRT_TB_B897_MPH_ISMAR_HF_20261104T064628817827Z/metrics.json"
+  },
+  "visual_review": false
+}

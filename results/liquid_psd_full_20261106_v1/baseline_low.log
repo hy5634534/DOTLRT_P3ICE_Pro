@@ -1,0 +1,38 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/usr/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+[selection] fast8: initial 8 um, refine 2 um; trial=1
+20240113_1844_1150to1250
+1150to1250
+ 20240113_1844_1150to1250 |  1151:1250 (n=100) |  [1 2] | =1 (workers=12)
+: S1/S2  492 fov x 100 
+[] /WRF=2024-01-13_18:30:00S1/S2WRF -673.22..-670.42 
+[0] L4 LUT md5=685fa22f3b88571a8ed0c759b4327cba | MPH mex md5=6c9ad939084539bb20d25235f5cf5b79 | v2  md5=60116476458e773b7b0faab123417a3f
+ch1: 492 fov x 100  = 49200  x 1 
+ch2: 492 fov x 100  = 49200  x 1 
+[identity] inputs=7c09552c9ce7fac7a3f71a4a0eb2f9cc run=7726c9249a96957e76868b3cc8c276ce mode=continue physics=MPH
+S1  helper  49200  ( 44, NaN 44,  49156)
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 12).
+[pool] 12 workers; reused=0; native_diag=/dev/shm/tpaeefb5d5_9ebb_409c_a497_23956899525c
+ch1: prep  (49200 ,  49156, )
+ch2: prep  (49200 ,  49156, )
+[] MAT 70 s
+
+=== RT ch1 CH1-10.65V GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  104.0 s (RT  44156,  0,  0,  190 s)
+ch1 :  44156 |  190 s
+
+=== RT ch2 CH2-10.65H GHz (grp1, 49200  x 1 ) ===
+  [ 1/1] 49200  11.9 s (RT  44156,  0,  0,  219 s)
+ch2 :  44156 |  219 s
+
+RT :  44156,  0,  0 |  0 RT  |  3.7 min
+00:30:58 FY3G MWRI  DOTLRT-MPH 
+       Bias         RMSE          
+    1.0000    0.4467    6.5319
+    2.0000    5.4848   12.5303
+
+[] ///home/heym/project/FY3G/DOTLRT_P3ICE_Pro/results/liquid_psd_full_20261106_v1/baseline_low/DOTLRT_TB_20240113_1844_1150to1250_MPH_G16_Liquid_control_F1065.mat
+Parallel pool using the 'Processes' profile is shutting down.
+Elapsed time is 232.369179 seconds.

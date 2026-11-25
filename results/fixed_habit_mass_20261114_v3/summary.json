@@ -1,0 +1,157 @@
+{
+  "scope": "three_frozen_columns_two_geometries_not_full_scene",
+  "fixture": "DOTLRT_P3ICE_Pro/tests/tp2f43f613_f495_49ac_a3f4_570274c20fc9/diagnostic.mat",
+  "rows": 129,
+  "rt_calls": 0,
+  "workers_started": 0,
+  "fixed_saved_ids": true,
+  "default_changed": false,
+  "segments": {
+    "2": {
+      "rows": 57,
+      "r8_min": 1.0248186507469619,
+      "r8_max": 4.687633392327719,
+      "reference_r_min": 1.0211392437688347,
+      "reference_r_max": 4.6033752409267095,
+      "r8_flagged": 42,
+      "reference_flagged": 42,
+      "flag_changed_rows": 0,
+      "max_relative_r_error": {
+        "8": 0.03721801337171837,
+        "4": 0.01633965759806033,
+        "2": 0.010548767527346348
+      },
+      "max_global_edge_effect": 0.0,
+      "max_segment_tail_fraction": 0.0,
+      "habits": [
+        {
+          "habit_id": 1,
+          "rows": 35,
+          "reference_r_min": 1.0211392437688347,
+          "reference_r_max": 1.8787412672500754,
+          "reference_r_median": 1.2202441911023978,
+          "reference_flagged": 20
+        },
+        {
+          "habit_id": 4,
+          "rows": 22,
+          "reference_r_min": 1.8894387093129,
+          "reference_r_max": 4.6033752409267095,
+          "reference_r_median": 2.9472223474894035,
+          "reference_flagged": 22
+        }
+      ]
+    },
+    "4": {
+      "rows": 72,
+      "r8_min": 0.18881398186196352,
+      "r8_max": 1.3530317510461671,
+      "reference_r_min": 0.18880039147876723,
+      "reference_r_max": 1.3524661046343374,
+      "r8_flagged": 27,
+      "reference_flagged": 27,
+      "flag_changed_rows": 0,
+      "max_relative_r_error": {
+        "8": 0.007388380192817512,
+        "4": 0.004213001745484668,
+        "2": 0.002828272189172254
+      },
+      "max_global_edge_effect": 0.0,
+      "max_segment_tail_fraction": 1.0105483116973346e-10,
+      "habits": [
+        {
+          "habit_id": 2,
+          "rows": 27,
+          "reference_r_min": 0.5291089809776263,
+          "reference_r_max": 1.1029093842400313,
+          "reference_r_median": 0.9632866585525173,
+          "reference_flagged": 12
+        },
+        {
+          "habit_id": 3,
+          "rows": 3,
+          "reference_r_min": 0.18880039147876723,
+          "reference_r_max": 1.3524661046343374,
+          "reference_r_median": 0.8183623891600414,
+          "reference_flagged": 2
+        },
+        {
+          "habit_id": 5,
+          "rows": 3,
+          "reference_r_min": 0.9536355866843137,
+          "reference_r_max": 1.01295490482651,
+          "reference_r_median": 1.0066909127934753,
+          "reference_flagged": 0
+        },
+        {
+          "habit_id": 6,
+          "rows": 9,
+          "reference_r_min": 0.6303178949180186,
+          "reference_r_max": 1.3177721360720633,
+          "reference_r_median": 1.2058242881899395,
+          "reference_flagged": 6
+        },
+        {
+          "habit_id": 8,
+          "rows": 7,
+          "reference_r_min": 0.6218126204920182,
+          "reference_r_max": 1.181731211430042,
+          "reference_r_median": 0.914350467443965,
+          "reference_flagged": 3
+        },
+        {
+          "habit_id": 9,
+          "rows": 6,
+          "reference_r_min": 0.9102181415687185,
+          "reference_r_max": 0.9431555497588152,
+          "reference_r_median": 0.9167413051690708,
+          "reference_flagged": 0
+        },
+        {
+          "habit_id": 26,
+          "rows": 10,
+          "reference_r_min": 0.6167248612116409,
+          "reference_r_max": 1.1925748835194396,
+          "reference_r_median": 0.8184843686193359,
+          "reference_flagged": 4
+        },
+        {
+          "habit_id": 28,
+          "rows": 1,
+          "reference_r_min": 0.9636248418396547,
+          "reference_r_max": 0.9636248418396547,
+          "reference_r_median": 0.9636248418396547,
+          "reference_flagged": 0
+        },
+        {
+          "habit_id": 30,
+          "rows": 2,
+          "reference_r_min": 0.9562105197987307,
+          "reference_r_max": 1.0108893018159177,
+          "reference_r_median": 0.9835499108073242,
+          "reference_flagged": 0
+        },
+        {
+          "habit_id": 32,
+          "rows": 4,
+          "reference_r_min": 1.0101902921805581,
+          "reference_r_max": 1.1033256209302948,
+          "reference_r_median": 1.025527460764447,
+          "reference_flagged": 0
+        }
+      ]
+    }
+  },
+  "baseline_keys_complete": true,
+  "reference_quad_relative_tolerances": [
+    1e-08,
+    1e-10
+  ],
+  "diagnostic_reference_convergence_requirement": 1e-06,
+  "max_baseline_r_abs_difference": 0.0,
+  "max_reference_relative_change": 0.0,
+  "max_reference_error_estimate": 1.1102230246251589e-14,
+  "decomposition": "r_grid=(r_grid/r_reference_actual_edges)*(r_reference_actual_edges/r_reference_nominal)*r_reference_nominal",
+  "limits": "Mass diagnostics only; no new optical or brightness results. Fixed-ID m(D) mismatch and LUT support remain in reference_r.",
+  "script_sha256": "d52032f6cee24e74f8a8baf3f61b798a6394c819fe2b5b4f46b1b8875aa48f99"
+}
